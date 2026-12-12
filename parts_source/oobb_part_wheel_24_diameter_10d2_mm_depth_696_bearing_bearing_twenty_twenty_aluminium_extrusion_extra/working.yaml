@@ -1,0 +1,34 @@
+bodies_per_stl: 1
+copies: 2
+name_proper: 24 mm extrusion roller (696)
+oobb_details:
+  bearing: '696'
+  depth: 10.2
+  diameter: 24
+  extra: bearing_twenty_twenty_aluminium_extrusion
+  groove: 0
+  oobb_name: wheel
+  oobb_type: wheel
+  oring_type: ''
+  outside_mm: 24
+  pitch: 15
+  roller: true
+  run_scad: true
+  run_solidcraft: true
+  split: false
+oobb_type: wheel
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 24_diameter
+taxonomy_5: 10d2_mm_depth
+taxonomy_6: 696_bearing
+taxonomy_7: bearing_twenty_twenty_aluminium_extrusion_extra
+taxonomy_8: ''
+taxonomy_9: ''

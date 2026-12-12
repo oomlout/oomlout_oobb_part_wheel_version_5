@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "renders": [
+    {
+      "id": "oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/3dpr_solidcraft.stl",
+      "source_sha256": "650bdbd656f87373dc9c72bcc9e5e5077a8fc1c2f568c948ec74672ca304aa08",
+      "image": "parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/3dpr_presentation.png",
+      "dimensions_mm": [
+        23.75,
+        23.75,
+        6.0
+      ],
+      "key": "d0fe31d51d50dd3a32f6c7a4",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "35690586c4eaee6741a320587cd63fbd7dd053cde6343ac6ec94fa5b57aec0c4"
+    },
+    {
+      "id": "oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/true_solidcraft.stl",
+      "source_sha256": "650bdbd656f87373dc9c72bcc9e5e5077a8fc1c2f568c948ec74672ca304aa08",
+      "image": "parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/true_presentation.png",
+      "dimensions_mm": [
+        23.75,
+        23.75,
+        6.0
+      ],
+      "key": "86982617afabec38f03185f4",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "ea61632c21c2c275795600740b52997eae1e9619da123e7dba58876ddcc7012b"
+    },
+    {
+      "id": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/3dpr_solidcraft.stl",
+      "source_sha256": "eb209b2586aa65a7b82d45f03a0c564715594376c96f66755722e996f54a8039",
+      "image": "parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/3dpr_presentation.png",
+      "dimensions_mm": [
+        25.25,
+        25.25,
+        7.5
+      ],
+      "key": "a296238bec35788ed006203b",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "90e565a0fa21a0fecca0e7c951a5a2c9586a5548291bcceedddbf22900042666"
+    },
+    {
+      "id": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/true_solidcraft.stl",
+      "source_sha256": "e12e5b809cb439819419231f59637dea8014f7decca9308ea099b387d17e491c",
+      "image": "parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/true_presentation.png",
+      "dimensions_mm": [
+        25.25,
+        25.25,
+        7.5
+      ],
+      "key": "42d5df5c44b4b3cdf7bbffef",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "11c31ee8e68c40abb43fbaba9b3199d891d2568fa33b5917784f2a85b2109e56"
+    },
+    {
+      "id": "oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl",
+      "source_sha256": "f431543fb38c7531e648626326c6e9439755e26afe174e11adff8431d2d0bd7e",
+      "image": "parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        24.0,
+        24.0,
+        5.1
+      ],
+      "key": "1263d90231b86fbdc8051029",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "ada20fc0eaeb39ec34caddfa5d38a183840c499ae9771ace3157071196b3faa0"
+    },
+    {
+      "id": "oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true_solidcraft.stl",
+      "source_sha256": "fecc47db3c0036a35474469d31fd41c94f64f0cd5899ea31d57138d9026083bd",
+      "image": "parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true_presentation.png",
+      "dimensions_mm": [
+        24.0,
+        24.0,
+        5.1
+      ],
+      "key": "4f7795477dc7ddf469929184",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "18bdc08a66291eeb64dfba9a88fe8d423b90fbcd92470dac23bf293867305bcb"
+    },
+    {
+      "id": "oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl",
+      "source_sha256": "674eb5b795e9d2d516857ce7087857e7c5fd978c4ecc470ced3705abef068eb3",
+      "image": "parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        24.0,
+        24.0,
+        6.853
+      ],
+      "key": "79e9065a017ee5556158f15f",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "856482c65d0e277553d82e904d9e12fe18c4c3492671b31cdcaacb9182b8a290"
+    },
+    {
+      "id": "oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true_solidcraft.stl",
+      "source_sha256": "29ea1f53f2b0b60f51d3d71a8f108b2d5d600b3dd4f5e5c82145500d494b0f9a",
+      "image": "parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true_presentation.png",
+      "dimensions_mm": [
+        24.0,
+        24.0,
+        6.938
+      ],
+      "key": "3b8a4fb6ed9e32332d7e6a84",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "6893d0591217880f10374cf468e34fc641d201c2bf3154266bbc74cfebb0db9b"
+    },
+    {
+      "id": "oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl",
+      "source_sha256": "d67ce23c6d165f2cf6537f8264dc5ef3ab240db2dbe28bd33efdf9ac2a76d2c0",
+      "image": "parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        29.0,
+        7.5
+      ],
+      "key": "606bed117a095c60f1fa39e3",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "ce9d70b073f44138dad1f73f214ec65254952edd7e14e5e54815e23afd4b22af"
+    },
+    {
+      "id": "oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true_solidcraft.stl",
+      "source_sha256": "c0d6dfe775acf30fade758e43f72b2d512e4a4ba52329a2990149a8a0b7248c0",
+      "image": "parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        29.0,
+        7.5
+      ],
+      "key": "f360f0be786afd14d17b0a17",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "7fa9572823bbdae6e68a358411b60d45f8978c60a78949491fea6b2a8a2ec502"
+    },
+    {
+      "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl",
+      "source_sha256": "9bf5749d888f54c37b196f70b989990219f061b783f319329fe1cda1077025da",
+      "image": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        44.0,
+        4.5
+      ],
+      "key": "e1b253e42d09986eaa0562d3",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "bfbfea9872b9c1b8e635f35109ac62eef62540f8cf54680c2a261e370305c140"
+    },
+    {
+      "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/true_solidcraft.stl",
+      "source_sha256": "b1df31f84e9ee0c8c995f0d31c99acafd2ab1fa5e647cdfc0a33023e35412902",
+      "image": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/true_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        44.0,
+        4.5
+      ],
+      "key": "f92a3290e587d8c04210855a",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "697a4e43ab6437e6ff05115ad3aa716b38e8ca0b7aceef53fe14e0b410a1dd32"
+    },
+    {
+      "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl",
+      "source_sha256": "9e8bd181568562ff94e5cf4374dee6c3cf11ee9e8a2c6e7a6ce45d6c8d7e7a7a",
+      "image": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        44.0,
+        4.5
+      ],
+      "key": "ee00dd1ab8faa8a3fc5b0b5c",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "b8a17f88e004f15bb6778f401a8253e029ca4d2b60a38804f1b28e379d1fad0e"
+    },
+    {
+      "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/true_solidcraft.stl",
+      "source_sha256": "b402eea2f45c03a3cbb544fbc0d8b67111a04eb23b61c2f28e8567be1e341aca",
+      "image": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/true_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        44.0,
+        4.5
+      ],
+      "key": "14b8cae0752eabb9870616e0",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "14a5b05ef3e75fc83f01fcd473a8ba82858acaa999f35cd0a580636a29eac361"
+    },
+    {
+      "id": "oobb_part_wheel_5_diameter_9_mm_depth_606_bearing",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl",
+      "source_sha256": "fce0c7004e78d0a4e9dd881565fc905f439461721ebe0dfb421590cfb230631a",
+      "image": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/3dpr_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        74.0,
+        4.5
+      ],
+      "key": "73a714fb74d47ab5abb3136f",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "5085abb100b9d35d65721b48284e25d4e07b2335062982e0610e36a72e190e0c"
+    },
+    {
+      "id": "oobb_part_wheel_5_diameter_9_mm_depth_606_bearing",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/true_solidcraft.stl",
+      "source_sha256": "a1f02dd468cf1f9e34ac8fea4acd395a992ef649f1ac957692ee0691805fa7c9",
+      "image": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/true_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        74.0,
+        4.5
+      ],
+      "key": "92e5390a11b59406202563a4",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "e82acf39cd736d1d0069c8898767648d446f4d7561f1f28301da241aac4a0ce6"
+    },
+    {
+      "id": "oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl",
+      "source_sha256": "447a74bffff4ea4ffc5b46502f4e00d412b342ac700f1a9be7320fe50d2e7ef3",
+      "image": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        74.0,
+        4.5
+      ],
+      "key": "d9f3496eba9e94b17fa89593",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "b6f996e17025201c65363dab39cebf2e777f7db89290de1aa75cda3b2976b3e0"
+    },
+    {
+      "id": "oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra",
+      "variant": "true",
+      "source": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/true_solidcraft.stl",
+      "source_sha256": "871a16f51129c18e789b98694c2b4ff27ecfa474f94545bda5257ced7bc48ab3",
+      "image": "parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/true_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        74.0,
+        4.5
+      ],
+      "key": "c10e5cb0563c050fc23a4e1e",
+      "sheet_version": 5,
+      "renderer_sha256": "2cdf42efd4e16efa5dea1c04d6b09990740930281f9e13bfa9730c13680794ad",
+      "blender": "Blender 5.2.2 LTS",
+      "image_sha256": "ef85d157eba629a79cd61224e9014d23c4b9c7043805a12a0b4387aaaf997f4d"
+    }
+  ]
+}

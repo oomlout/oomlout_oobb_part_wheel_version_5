@@ -1,0 +1,2745 @@
+{
+  "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "components": [
+    {
+      "type": "positive",
+      "shape": "cylinder",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "r": 22.0,
+      "h": 4.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "r": 22.0,
+        "h": 4.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0,
+        0,
+        -1
+      ],
+      "r": 7.25,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "r": 7.25,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0,
+        0,
+        1.5
+      ],
+      "r": 8.5,
+      "h": 4.0,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          1.5
+        ],
+        "r": 8.5,
+        "h": 4.0
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "polyg",
+      "pos": [
+        -15.0,
+        -7.5,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        30
+      ],
+      "intent": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -7.5,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          30
+        ]
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        15.0,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          15.0,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        -15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0.0,
+          15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        -15.0,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -15.0,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          7.5,
+          15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          15.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          15.0,
+          0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          15.0,
+          7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "polyg",
+      "pos": [
+        15.0,
+        7.5,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        30
+      ],
+      "intent": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          15.0,
+          7.5,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          30
+        ]
+      }
+    },
+    {
+      "type": "positive",
+      "shape": "cylinder",
+      "pos": [
+        60.0,
+        0,
+        0
+      ],
+      "r": 22.0,
+      "h": 4.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          60.0,
+          0,
+          0
+        ],
+        "r": 22.0,
+        "h": 4.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        60.0,
+        0,
+        -1
+      ],
+      "r": 7.25,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          0,
+          -1
+        ],
+        "r": 7.25,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        60.0,
+        0,
+        1.5
+      ],
+      "r": 8.5,
+      "h": 4.0,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          0,
+          1.5
+        ],
+        "r": 8.5,
+        "h": 4.0
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        45.0,
+        7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        45.0,
+        7.5,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          7.5,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        45.0,
+        -0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          -0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        45.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        52.5,
+        15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          52.5,
+          15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        52.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          52.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "polyg",
+      "pos": [
+        52.5,
+        -15.0,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "intent": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          52.5,
+          -15.0,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        60.0,
+        15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        60.0,
+        -15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          -15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        67.5,
+        15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          67.5,
+          15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "polyg",
+      "pos": [
+        67.5,
+        15.0,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "intent": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          67.5,
+          15.0,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        67.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          67.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        75.0,
+        7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        75.0,
+        -0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          -0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        75.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        75.0,
+        -7.5,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          -7.5,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      }
+    }
+  ],
+  "components_objects": [
+    {
+      "shape": "cylinder",
+      "type": "positive",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "r": 22.0,
+      "h": 4.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        0,
+        0,
+        -1
+      ],
+      "r": 7.25,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        0,
+        0,
+        1.5
+      ],
+      "r": 8.5,
+      "h": 4.0
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "polyg",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        -7.5,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        15.0,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        0.0,
+        -15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        0.0,
+        15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        7.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        7.5,
+        -15.0,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        7.5,
+        15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        15.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        15.0,
+        0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        15.0,
+        7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "polyg",
+      "type": "negative",
+      "pos": [
+        15.0,
+        7.5,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "shape": "cylinder",
+      "type": "positive",
+      "pos": [
+        60.0,
+        0,
+        0
+      ],
+      "r": 22.0,
+      "h": 4.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        60.0,
+        0,
+        -1
+      ],
+      "r": 7.25,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        60.0,
+        0,
+        1.5
+      ],
+      "r": 8.5,
+      "h": 4.0
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        45.0,
+        7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        45.0,
+        7.5,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        45.0,
+        -0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        45.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        52.5,
+        15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        52.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "polyg",
+      "type": "negative",
+      "pos": [
+        52.5,
+        -15.0,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        60.0,
+        15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        60.0,
+        -15.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        67.5,
+        15.0,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "polyg",
+      "type": "negative",
+      "pos": [
+        67.5,
+        15.0,
+        -0.1
+      ],
+      "r": 3.1735,
+      "sides": 6,
+      "h": 2.6,
+      "rot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        67.5,
+        -15.0,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        75.0,
+        7.5,
+        -1
+      ],
+      "r": 1.5,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        75.0,
+        -0.0,
+        -1
+      ],
+      "r": 3,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        75.0,
+        -7.5,
+        -1
+      ],
+      "r": 1.8,
+      "h": 6.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        75.0,
+        -7.5,
+        -0.1
+      ],
+      "r1": 2.9823529411764707,
+      "r2": 1.3352941176470587,
+      "h": 2.0
+    }
+  ],
+  "components_string": [
+    "{'shape': 'cylinder', 'type': 'positive', 'pos': [0, 0, 0], 'r': 22.0, 'h': 4.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [0, 0, -1], 'r': 7.25, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [0, 0, 1.5], 'r': 8.5, 'h': 4.0}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [-15.0, -7.5, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'polyg', 'type': 'negative', 'pos': [-15.0, -7.5, -0.1], 'r': 3.1735, 'sides': 6, 'h': 2.6, 'rot': [0, 0, 30]}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [-15.0, 0.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [-15.0, 7.5, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [-7.5, -15.0, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [-7.5, 15.0, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [-7.5, 15.0, -0.1], 'r1': 2.9823529411764707, 'r2': 1.3352941176470587, 'h': 2.0}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [0.0, -15.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [0.0, 15.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [7.5, -15.0, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [7.5, -15.0, -0.1], 'r1': 2.9823529411764707, 'r2': 1.3352941176470587, 'h': 2.0}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [7.5, 15.0, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [15.0, -7.5, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [15.0, 0.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [15.0, 7.5, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'polyg', 'type': 'negative', 'pos': [15.0, 7.5, -0.1], 'r': 3.1735, 'sides': 6, 'h': 2.6, 'rot': [0, 0, 30]}",
+    "{'shape': 'cylinder', 'type': 'positive', 'pos': [60.0, 0, 0], 'r': 22.0, 'h': 4.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [60.0, 0, -1], 'r': 7.25, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [60.0, 0, 1.5], 'r': 8.5, 'h': 4.0}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [45.0, 7.5, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [45.0, 7.5, -0.1], 'r1': 2.9823529411764707, 'r2': 1.3352941176470587, 'h': 2.0}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [45.0, -0.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [45.0, -7.5, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [52.5, 15.0, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [52.5, -15.0, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'polyg', 'type': 'negative', 'pos': [52.5, -15.0, -0.1], 'r': 3.1735, 'sides': 6, 'h': 2.6, 'rot': [0, 0, 0]}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [60.0, 15.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [60.0, -15.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [67.5, 15.0, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'polyg', 'type': 'negative', 'pos': [67.5, 15.0, -0.1], 'r': 3.1735, 'sides': 6, 'h': 2.6, 'rot': [0, 0, 0]}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [67.5, -15.0, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [75.0, 7.5, -1], 'r': 1.5, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [75.0, -0.0, -1], 'r': 3, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [75.0, -7.5, -1], 'r': 1.8, 'h': 6.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [75.0, -7.5, -0.1], 'r1': 2.9823529411764707, 'r2': 1.3352941176470587, 'h': 2.0}"
+  ],
+  "bip_39_2_word_array": [
+    "fatal",
+    "network"
+  ],
+  "bip_39_2_word_no_space": "fatalnetwork",
+  "bip_39_2_word_space": "fatal network",
+  "bip_39_2_word_underscore": "fatal_network",
+  "bip_39_3_word_array": [
+    "fatal",
+    "network",
+    "story"
+  ],
+  "bip_39_3_word_no_space": "fatalnetworkstory",
+  "bip_39_3_word_space": "fatal network story",
+  "bip_39_3_word_underscore": "fatal_network_story",
+  "bip_39_full_array": [
+    "fatal",
+    "network",
+    "story",
+    "fall",
+    "erosion",
+    "comic",
+    "royal",
+    "note",
+    "coast",
+    "napkin",
+    "reject",
+    "brave"
+  ],
+  "bip_39_full_no_space": "fatalnetworkstoryfallerosioncomicroyalnotecoastnapkinrejectbrave",
+  "bip_39_full_space": "fatal network story fall erosion comic royal note coast napkin reject brave",
+  "bip_39_full_underscore": "fatal_network_story_fall_erosion_comic_royal_note_coast_napkin_reject_brave",
+  "bodies_per_stl": 2,
+  "copies": 1,
+  "directory": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "id_no_class": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "id_no_size": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "id_no_type": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "link_github": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "link_main": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "md5": "53929b5a2914ca5caf2cb52cd25ed38d",
+  "md5_10": "53929b5a29",
+  "md5_10_upper": "53929B5A29",
+  "md5_5": "53929",
+  "md5_5_upper": "53929",
+  "md5_6": "53929b",
+  "md5_6_alpha": "39e3f",
+  "md5_6_alpha_upper": "39E3F",
+  "md5_6_upper": "53929B",
+  "name": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+  "name_no_class": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+  "name_no_size": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+  "name_no_type": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+  "name_proper": "44 mm plain wheel",
+  "oobb_details": {
+    "bearing": "606",
+    "depth": 9,
+    "diameter": 3,
+    "extra": "no_tire",
+    "groove": 0,
+    "oobb_name": "wheel",
+    "oobb_type": "wheel",
+    "oring_type": "",
+    "outside_mm": 44,
+    "pitch": 15,
+    "roller": false,
+    "run_scad": true,
+    "run_solidcraft": true,
+    "split": true
+  },
+  "oobb_type": "wheel",
+  "oomp_key": "oomp_oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+  "taxonomy_1": "oobb",
+  "taxonomy_10": "",
+  "taxonomy_11": "",
+  "taxonomy_12": "",
+  "taxonomy_13": "",
+  "taxonomy_14": "",
+  "taxonomy_15": "",
+  "taxonomy_1_capital": "Oobb",
+  "taxonomy_1_first_letter": "o",
+  "taxonomy_1_first_letter_upper": "O",
+  "taxonomy_1_length_1": "o",
+  "taxonomy_1_length_2": "oo",
+  "taxonomy_1_length_3": "oob",
+  "taxonomy_1_length_4": "oobb",
+  "taxonomy_1_length_5": "oobb",
+  "taxonomy_1_upper": "OOBB",
+  "taxonomy_1_upper_length_1": "O",
+  "taxonomy_1_upper_length_2": "OO",
+  "taxonomy_1_upper_length_3": "OOB",
+  "taxonomy_1_upper_length_4": "OOBB",
+  "taxonomy_1_upper_length_5": "OOBB",
+  "taxonomy_2": "part",
+  "taxonomy_2_capital": "Part",
+  "taxonomy_2_first_letter": "p",
+  "taxonomy_2_first_letter_upper": "P",
+  "taxonomy_2_length_1": "p",
+  "taxonomy_2_length_2": "pa",
+  "taxonomy_2_length_3": "par",
+  "taxonomy_2_length_4": "part",
+  "taxonomy_2_length_5": "part",
+  "taxonomy_2_upper": "PART",
+  "taxonomy_2_upper_length_1": "P",
+  "taxonomy_2_upper_length_2": "PA",
+  "taxonomy_2_upper_length_3": "PAR",
+  "taxonomy_2_upper_length_4": "PART",
+  "taxonomy_2_upper_length_5": "PART",
+  "taxonomy_3": "wheel",
+  "taxonomy_3_capital": "Wheel",
+  "taxonomy_3_first_letter": "w",
+  "taxonomy_3_first_letter_upper": "W",
+  "taxonomy_3_length_1": "w",
+  "taxonomy_3_length_2": "wh",
+  "taxonomy_3_length_3": "whe",
+  "taxonomy_3_length_4": "whee",
+  "taxonomy_3_length_5": "wheel",
+  "taxonomy_3_upper": "WHEEL",
+  "taxonomy_3_upper_length_1": "W",
+  "taxonomy_3_upper_length_2": "WH",
+  "taxonomy_3_upper_length_3": "WHE",
+  "taxonomy_3_upper_length_4": "WHEE",
+  "taxonomy_3_upper_length_5": "WHEEL",
+  "taxonomy_4": "3_diameter",
+  "taxonomy_4_capital": "3 Diameter",
+  "taxonomy_4_first_letter": "3",
+  "taxonomy_4_first_letter_upper": "3",
+  "taxonomy_4_length_1": "3",
+  "taxonomy_4_length_2": "3_",
+  "taxonomy_4_length_3": "3_d",
+  "taxonomy_4_length_4": "3_di",
+  "taxonomy_4_length_5": "3_dia",
+  "taxonomy_4_upper": "3_DIAMETER",
+  "taxonomy_4_upper_length_1": "3",
+  "taxonomy_4_upper_length_2": "3_",
+  "taxonomy_4_upper_length_3": "3_D",
+  "taxonomy_4_upper_length_4": "3_DI",
+  "taxonomy_4_upper_length_5": "3_DIA",
+  "taxonomy_5": "9_mm_depth",
+  "taxonomy_5_capital": "9 mm Depth",
+  "taxonomy_5_first_letter": "9",
+  "taxonomy_5_first_letter_upper": "9",
+  "taxonomy_5_length_1": "9",
+  "taxonomy_5_length_2": "9_",
+  "taxonomy_5_length_3": "9_m",
+  "taxonomy_5_length_4": "9_mm",
+  "taxonomy_5_length_5": "9_mm_",
+  "taxonomy_5_upper": "9_MM_DEPTH",
+  "taxonomy_5_upper_length_1": "9",
+  "taxonomy_5_upper_length_2": "9_",
+  "taxonomy_5_upper_length_3": "9_M",
+  "taxonomy_5_upper_length_4": "9_MM",
+  "taxonomy_5_upper_length_5": "9_MM_",
+  "taxonomy_6": "606_bearing",
+  "taxonomy_6_capital": "606 Bearing",
+  "taxonomy_6_first_letter": "6",
+  "taxonomy_6_first_letter_upper": "6",
+  "taxonomy_6_length_1": "6",
+  "taxonomy_6_length_2": "60",
+  "taxonomy_6_length_3": "606",
+  "taxonomy_6_length_4": "606_",
+  "taxonomy_6_length_5": "606_b",
+  "taxonomy_6_upper": "606_BEARING",
+  "taxonomy_6_upper_length_1": "6",
+  "taxonomy_6_upper_length_2": "60",
+  "taxonomy_6_upper_length_3": "606",
+  "taxonomy_6_upper_length_4": "606_",
+  "taxonomy_6_upper_length_5": "606_B",
+  "taxonomy_7": "no_tire_extra",
+  "taxonomy_7_capital": "No Tire Extra",
+  "taxonomy_7_first_letter": "n",
+  "taxonomy_7_first_letter_upper": "N",
+  "taxonomy_7_length_1": "n",
+  "taxonomy_7_length_2": "no",
+  "taxonomy_7_length_3": "no_",
+  "taxonomy_7_length_4": "no_t",
+  "taxonomy_7_length_5": "no_ti",
+  "taxonomy_7_upper": "NO_TIRE_EXTRA",
+  "taxonomy_7_upper_length_1": "N",
+  "taxonomy_7_upper_length_2": "NO",
+  "taxonomy_7_upper_length_3": "NO_",
+  "taxonomy_7_upper_length_4": "NO_T",
+  "taxonomy_7_upper_length_5": "NO_TI",
+  "taxonomy_8": "",
+  "taxonomy_9": "",
+  "part_metadata": {
+    "bip_39_2_word_array": [
+      "fatal",
+      "network"
+    ],
+    "bip_39_2_word_no_space": "fatalnetwork",
+    "bip_39_2_word_space": "fatal network",
+    "bip_39_2_word_underscore": "fatal_network",
+    "bip_39_3_word_array": [
+      "fatal",
+      "network",
+      "story"
+    ],
+    "bip_39_3_word_no_space": "fatalnetworkstory",
+    "bip_39_3_word_space": "fatal network story",
+    "bip_39_3_word_underscore": "fatal_network_story",
+    "bip_39_full_array": [
+      "fatal",
+      "network",
+      "story",
+      "fall",
+      "erosion",
+      "comic",
+      "royal",
+      "note",
+      "coast",
+      "napkin",
+      "reject",
+      "brave"
+    ],
+    "bip_39_full_no_space": "fatalnetworkstoryfallerosioncomicroyalnotecoastnapkinrejectbrave",
+    "bip_39_full_space": "fatal network story fall erosion comic royal note coast napkin reject brave",
+    "bip_39_full_underscore": "fatal_network_story_fall_erosion_comic_royal_note_coast_napkin_reject_brave",
+    "bodies_per_stl": 2,
+    "copies": 1,
+    "directory": "parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "id_no_class": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "id_no_size": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "id_no_type": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "link_github": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "link_main": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "md5": "53929b5a2914ca5caf2cb52cd25ed38d",
+    "md5_10": "53929b5a29",
+    "md5_10_upper": "53929B5A29",
+    "md5_5": "53929",
+    "md5_5_upper": "53929",
+    "md5_6": "53929b",
+    "md5_6_alpha": "39e3f",
+    "md5_6_alpha_upper": "39E3F",
+    "md5_6_upper": "53929B",
+    "name": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+    "name_no_class": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+    "name_no_size": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+    "name_no_type": "Oobb Part Wheel 3 Diameter 9 Mm Depth 606 Bearing No Tire Extra",
+    "name_proper": "44 mm plain wheel",
+    "oobb_details": {
+      "bearing": "606",
+      "depth": 9,
+      "diameter": 3,
+      "extra": "no_tire",
+      "groove": 0,
+      "oobb_name": "wheel",
+      "oobb_type": "wheel",
+      "oring_type": "",
+      "outside_mm": 44,
+      "pitch": 15,
+      "roller": false,
+      "run_scad": true,
+      "run_solidcraft": true,
+      "split": true
+    },
+    "oobb_type": "wheel",
+    "oomp_key": "oomp_oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra",
+    "taxonomy_1": "oobb",
+    "taxonomy_10": "",
+    "taxonomy_11": "",
+    "taxonomy_12": "",
+    "taxonomy_13": "",
+    "taxonomy_14": "",
+    "taxonomy_15": "",
+    "taxonomy_1_capital": "Oobb",
+    "taxonomy_1_first_letter": "o",
+    "taxonomy_1_first_letter_upper": "O",
+    "taxonomy_1_length_1": "o",
+    "taxonomy_1_length_2": "oo",
+    "taxonomy_1_length_3": "oob",
+    "taxonomy_1_length_4": "oobb",
+    "taxonomy_1_length_5": "oobb",
+    "taxonomy_1_upper": "OOBB",
+    "taxonomy_1_upper_length_1": "O",
+    "taxonomy_1_upper_length_2": "OO",
+    "taxonomy_1_upper_length_3": "OOB",
+    "taxonomy_1_upper_length_4": "OOBB",
+    "taxonomy_1_upper_length_5": "OOBB",
+    "taxonomy_2": "part",
+    "taxonomy_2_capital": "Part",
+    "taxonomy_2_first_letter": "p",
+    "taxonomy_2_first_letter_upper": "P",
+    "taxonomy_2_length_1": "p",
+    "taxonomy_2_length_2": "pa",
+    "taxonomy_2_length_3": "par",
+    "taxonomy_2_length_4": "part",
+    "taxonomy_2_length_5": "part",
+    "taxonomy_2_upper": "PART",
+    "taxonomy_2_upper_length_1": "P",
+    "taxonomy_2_upper_length_2": "PA",
+    "taxonomy_2_upper_length_3": "PAR",
+    "taxonomy_2_upper_length_4": "PART",
+    "taxonomy_2_upper_length_5": "PART",
+    "taxonomy_3": "wheel",
+    "taxonomy_3_capital": "Wheel",
+    "taxonomy_3_first_letter": "w",
+    "taxonomy_3_first_letter_upper": "W",
+    "taxonomy_3_length_1": "w",
+    "taxonomy_3_length_2": "wh",
+    "taxonomy_3_length_3": "whe",
+    "taxonomy_3_length_4": "whee",
+    "taxonomy_3_length_5": "wheel",
+    "taxonomy_3_upper": "WHEEL",
+    "taxonomy_3_upper_length_1": "W",
+    "taxonomy_3_upper_length_2": "WH",
+    "taxonomy_3_upper_length_3": "WHE",
+    "taxonomy_3_upper_length_4": "WHEE",
+    "taxonomy_3_upper_length_5": "WHEEL",
+    "taxonomy_4": "3_diameter",
+    "taxonomy_4_capital": "3 Diameter",
+    "taxonomy_4_first_letter": "3",
+    "taxonomy_4_first_letter_upper": "3",
+    "taxonomy_4_length_1": "3",
+    "taxonomy_4_length_2": "3_",
+    "taxonomy_4_length_3": "3_d",
+    "taxonomy_4_length_4": "3_di",
+    "taxonomy_4_length_5": "3_dia",
+    "taxonomy_4_upper": "3_DIAMETER",
+    "taxonomy_4_upper_length_1": "3",
+    "taxonomy_4_upper_length_2": "3_",
+    "taxonomy_4_upper_length_3": "3_D",
+    "taxonomy_4_upper_length_4": "3_DI",
+    "taxonomy_4_upper_length_5": "3_DIA",
+    "taxonomy_5": "9_mm_depth",
+    "taxonomy_5_capital": "9 mm Depth",
+    "taxonomy_5_first_letter": "9",
+    "taxonomy_5_first_letter_upper": "9",
+    "taxonomy_5_length_1": "9",
+    "taxonomy_5_length_2": "9_",
+    "taxonomy_5_length_3": "9_m",
+    "taxonomy_5_length_4": "9_mm",
+    "taxonomy_5_length_5": "9_mm_",
+    "taxonomy_5_upper": "9_MM_DEPTH",
+    "taxonomy_5_upper_length_1": "9",
+    "taxonomy_5_upper_length_2": "9_",
+    "taxonomy_5_upper_length_3": "9_M",
+    "taxonomy_5_upper_length_4": "9_MM",
+    "taxonomy_5_upper_length_5": "9_MM_",
+    "taxonomy_6": "606_bearing",
+    "taxonomy_6_capital": "606 Bearing",
+    "taxonomy_6_first_letter": "6",
+    "taxonomy_6_first_letter_upper": "6",
+    "taxonomy_6_length_1": "6",
+    "taxonomy_6_length_2": "60",
+    "taxonomy_6_length_3": "606",
+    "taxonomy_6_length_4": "606_",
+    "taxonomy_6_length_5": "606_b",
+    "taxonomy_6_upper": "606_BEARING",
+    "taxonomy_6_upper_length_1": "6",
+    "taxonomy_6_upper_length_2": "60",
+    "taxonomy_6_upper_length_3": "606",
+    "taxonomy_6_upper_length_4": "606_",
+    "taxonomy_6_upper_length_5": "606_B",
+    "taxonomy_7": "no_tire_extra",
+    "taxonomy_7_capital": "No Tire Extra",
+    "taxonomy_7_first_letter": "n",
+    "taxonomy_7_first_letter_upper": "N",
+    "taxonomy_7_length_1": "n",
+    "taxonomy_7_length_2": "no",
+    "taxonomy_7_length_3": "no_",
+    "taxonomy_7_length_4": "no_t",
+    "taxonomy_7_length_5": "no_ti",
+    "taxonomy_7_upper": "NO_TIRE_EXTRA",
+    "taxonomy_7_upper_length_1": "N",
+    "taxonomy_7_upper_length_2": "NO",
+    "taxonomy_7_upper_length_3": "NO_",
+    "taxonomy_7_upper_length_4": "NO_T",
+    "taxonomy_7_upper_length_5": "NO_TI",
+    "taxonomy_8": "",
+    "taxonomy_9": ""
+  },
+  "geometric_initializer_id": "default_wheel",
+  "effective_parameters": {
+    "bearing": "606",
+    "depth": 9,
+    "diameter": 3,
+    "extra": "no_tire",
+    "groove": 0,
+    "oobb_name": "wheel",
+    "oring_type": "",
+    "outside_mm": 44,
+    "pitch": 15,
+    "roller": false,
+    "split": true,
+    "mode": "true",
+    "type": "default_wheel"
+  },
+  "mode": "true",
+  "trace": [
+    {
+      "depth_policy": null,
+      "logical_id": "request_000",
+      "request": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "r": 22.0,
+        "h": 4.5
+      },
+      "component_range": [
+        0,
+        1
+      ],
+      "semantic_range": [
+        0,
+        1
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_001",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "r": 7.25,
+        "h": 6.5
+      },
+      "component_range": [
+        1,
+        2
+      ],
+      "semantic_range": [
+        1,
+        2
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_002",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          1.5
+        ],
+        "r": 8.5,
+        "h": 4.0
+      },
+      "component_range": [
+        2,
+        3
+      ],
+      "semantic_range": [
+        2,
+        3
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_003",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        3,
+        4
+      ],
+      "semantic_range": [
+        3,
+        4
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_004",
+      "request": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -7.5,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          30
+        ]
+      },
+      "component_range": [
+        4,
+        5
+      ],
+      "semantic_range": [
+        4,
+        5
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_005",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        5,
+        6
+      ],
+      "semantic_range": [
+        5,
+        6
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_006",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        6,
+        7
+      ],
+      "semantic_range": [
+        6,
+        7
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_007",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        7,
+        8
+      ],
+      "semantic_range": [
+        7,
+        8
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_008",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        8,
+        9
+      ],
+      "semantic_range": [
+        8,
+        9
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_009",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          15.0,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      },
+      "component_range": [
+        9,
+        10
+      ],
+      "semantic_range": [
+        9,
+        10
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_010",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        10,
+        11
+      ],
+      "semantic_range": [
+        10,
+        11
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_011",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0.0,
+          15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        11,
+        12
+      ],
+      "semantic_range": [
+        11,
+        12
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_012",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        12,
+        13
+      ],
+      "semantic_range": [
+        12,
+        13
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_013",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -15.0,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      },
+      "component_range": [
+        13,
+        14
+      ],
+      "semantic_range": [
+        13,
+        14
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_014",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          7.5,
+          15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        14,
+        15
+      ],
+      "semantic_range": [
+        14,
+        15
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_015",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          15.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        15,
+        16
+      ],
+      "semantic_range": [
+        15,
+        16
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_016",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          15.0,
+          0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        16,
+        17
+      ],
+      "semantic_range": [
+        16,
+        17
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_017",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          15.0,
+          7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        17,
+        18
+      ],
+      "semantic_range": [
+        17,
+        18
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_018",
+      "request": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          15.0,
+          7.5,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          30
+        ]
+      },
+      "component_range": [
+        18,
+        19
+      ],
+      "semantic_range": [
+        18,
+        19
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_019",
+      "request": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          60.0,
+          0,
+          0
+        ],
+        "r": 22.0,
+        "h": 4.5
+      },
+      "component_range": [
+        19,
+        20
+      ],
+      "semantic_range": [
+        19,
+        20
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_020",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          0,
+          -1
+        ],
+        "r": 7.25,
+        "h": 6.5
+      },
+      "component_range": [
+        20,
+        21
+      ],
+      "semantic_range": [
+        20,
+        21
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_021",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          0,
+          1.5
+        ],
+        "r": 8.5,
+        "h": 4.0
+      },
+      "component_range": [
+        21,
+        22
+      ],
+      "semantic_range": [
+        21,
+        22
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_022",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        22,
+        23
+      ],
+      "semantic_range": [
+        22,
+        23
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_023",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          7.5,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      },
+      "component_range": [
+        23,
+        24
+      ],
+      "semantic_range": [
+        23,
+        24
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_024",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          -0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        24,
+        25
+      ],
+      "semantic_range": [
+        24,
+        25
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_025",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          45.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        25,
+        26
+      ],
+      "semantic_range": [
+        25,
+        26
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_026",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          52.5,
+          15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        26,
+        27
+      ],
+      "semantic_range": [
+        26,
+        27
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_027",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          52.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        27,
+        28
+      ],
+      "semantic_range": [
+        27,
+        28
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_028",
+      "request": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          52.5,
+          -15.0,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "component_range": [
+        28,
+        29
+      ],
+      "semantic_range": [
+        28,
+        29
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_029",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        29,
+        30
+      ],
+      "semantic_range": [
+        29,
+        30
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_030",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          60.0,
+          -15.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        30,
+        31
+      ],
+      "semantic_range": [
+        30,
+        31
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_031",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          67.5,
+          15.0,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        31,
+        32
+      ],
+      "semantic_range": [
+        31,
+        32
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_032",
+      "request": {
+        "shape": "polyg",
+        "type": "negative",
+        "pos": [
+          67.5,
+          15.0,
+          -0.1
+        ],
+        "r": 3.1735,
+        "sides": 6,
+        "h": 2.6,
+        "rot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "component_range": [
+        32,
+        33
+      ],
+      "semantic_range": [
+        32,
+        33
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_033",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          67.5,
+          -15.0,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        33,
+        34
+      ],
+      "semantic_range": [
+        33,
+        34
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_034",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          7.5,
+          -1
+        ],
+        "r": 1.5,
+        "h": 6.5
+      },
+      "component_range": [
+        34,
+        35
+      ],
+      "semantic_range": [
+        34,
+        35
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_035",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          -0.0,
+          -1
+        ],
+        "r": 3,
+        "h": 6.5
+      },
+      "component_range": [
+        35,
+        36
+      ],
+      "semantic_range": [
+        35,
+        36
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_036",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          -7.5,
+          -1
+        ],
+        "r": 1.8,
+        "h": 6.5
+      },
+      "component_range": [
+        36,
+        37
+      ],
+      "semantic_range": [
+        36,
+        37
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_037",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          75.0,
+          -7.5,
+          -0.1
+        ],
+        "r1": 2.9823529411764707,
+        "r2": 1.3352941176470587,
+        "h": 2.0
+      },
+      "component_range": [
+        37,
+        38
+      ],
+      "semantic_range": [
+        37,
+        38
+      ],
+      "resolutions": []
+    }
+  ],
+  "dimensions": [],
+  "legacy_fallback": {},
+  "variable_catalog": {
+    "sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90",
+    "key_count": 7044,
+    "lookup_source": "yaml",
+    "lookups": {}
+  },
+  "catalog": {
+    "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+    "version": "legacy_oobb_v5.sample.1",
+    "profile": {
+      "schema_version": 1,
+      "fits": {},
+      "overrides": {}
+    },
+    "variables_sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90"
+  },
+  "builder": {
+    "path": "working_scad.py",
+    "sha256": "198bdc44f64b80ac36262a12f9146d74c32b0a7c3259aea0eab3b3302712030f",
+    "function": "get_wheel",
+    "api": "solidcraft",
+    "recipe_source": "working_scad"
+  },
+  "warnings": []
+}

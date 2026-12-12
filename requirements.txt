@@ -1,0 +1,2 @@
+-r components/print_profiles/requirements.txt
+qrcode>=7

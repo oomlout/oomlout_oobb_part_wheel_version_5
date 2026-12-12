@@ -1,2 +1,11 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+*.stl binary
+*.solidcraft binary
+*.3mf binary
+*.png binary
+*.step text eol=lf
+# The native manifest records hashes of these exact Windows build inputs and exports.
+working_scad.py text eol=crlf
+parts/*/working.yaml text eol=crlf
+parts/*/*_solidcraft_*.json text eol=crlf
+presentation/scripts/render_catalogue.py text eol=crlf

@@ -1,0 +1,247 @@
+project: OOBB wheels
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 9
+files:
+- file: working.3mf
+  sha256: 706100e5fb8f94057d49605626831d46dd4a0ef9f88736a7b9e8088808aeea66
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type
+    name: 23.75 mm O-ring wheel (314)
+    source_stls:
+    - parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 650bdbd656f87373dc9c72bcc9e5e5077a8fc1c2f568c948ec74672ca304aa08
+    objects:
+    - name: 23.75 mm O-ring wheel (314) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing
+    name: 25.25 mm grooved wheel
+    source_stls:
+    - parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/3dpr_solidcraft.stl
+    source_sha256:
+    - eb209b2586aa65a7b82d45f03a0c564715594376c96f66755722e996f54a8039
+    objects:
+    - name: 25.25 mm grooved wheel · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Keep the open bearing seat facing up.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_wheel_3_diameter_9_mm_depth_606_bearing
+    name: 44 mm grooved wheel
+    source_stls:
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl
+    source_sha256:
+    - 9bf5749d888f54c37b196f70b989990219f061b783f319329fe1cda1077025da
+    objects:
+    - name: 44 mm grooved wheel · 1
+      filament: 2
+    - name: 44 mm grooved wheel · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print the matched pair with the bearing pockets facing up.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra
+    name: 44 mm plain wheel
+    source_stls:
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl
+    source_sha256:
+    - 9e8bd181568562ff94e5cf4374dee6c3cf11ee9e8a2c6e7a6ce45d6c8d7e7a7a
+    objects:
+    - name: 44 mm plain wheel · 1
+      filament: 2
+    - name: 44 mm plain wheel · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print the matched pair with the bearing pockets facing up.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_wheel_5_diameter_9_mm_depth_606_bearing
+    name: 74 mm grooved wheel
+    source_stls:
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl
+    source_sha256:
+    - fce0c7004e78d0a4e9dd881565fc905f439461721ebe0dfb421590cfb230631a
+    objects:
+    - name: 74 mm grooved wheel · 1
+      filament: 2
+    - name: 74 mm grooved wheel · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print the matched pair with the bearing pockets facing up.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra
+    name: 74 mm plain wheel
+    source_stls:
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl
+    source_sha256:
+    - 447a74bffff4ea4ffc5b46502f4e00d412b342ac700f1a9be7320fe50d2e7ef3
+    objects:
+    - name: 74 mm plain wheel · 1
+      filament: 2
+    - name: 74 mm plain wheel · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print the matched pair with the bearing pockets facing up.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+    name: 24 mm extrusion roller (696)
+    source_stls:
+    - parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    source_sha256:
+    - f431543fb38c7531e648626326c6e9439755e26afe174e11adff8431d2d0bd7e
+    objects:
+    - name: 24 mm extrusion roller (696) · 1
+      filament: 2
+    - name: 24 mm extrusion roller (696) · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print both copies with the wide faces down.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+    name: 24 mm extrusion roller (606)
+    source_stls:
+    - parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    source_sha256:
+    - 674eb5b795e9d2d516857ce7087857e7c5fd978c4ecc470ced3705abef068eb3
+    objects:
+    - name: 24 mm extrusion roller (606) · 1
+      filament: 2
+    - name: 24 mm extrusion roller (606) · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print both copies with the wide faces down.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+    name: 29 mm extrusion roller (606)
+    source_stls:
+    - parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    source_sha256:
+    - d67ce23c6d165f2cf6537f8264dc5ef3ab240db2dbe28bd33efdf9ac2a76d2c0
+    objects:
+    - name: 29 mm extrusion roller (606) · 1
+      filament: 2
+    - name: 29 mm extrusion roller (606) · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print both copies with the wide faces down.
+makerworld:
+  design_type: Original
+  model_name: OOBB wheels
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB wheels · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: One wheel per plate, including both halves of each split wheel or extrusion
+  roller.
+slice_validation:
+- file: working.3mf
+  sha256: 706100e5fb8f94057d49605626831d46dd4a0ef9f88736a7b9e8088808aeea66
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 134861
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 554191
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1663726
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1511988
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 6159792
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5989899
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 264372
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 294350
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 417237
+    warnings: ''
+    pause_after_mm: []

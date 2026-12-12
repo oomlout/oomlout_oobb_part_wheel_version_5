@@ -1,0 +1,57 @@
+project: 24 mm extrusion roller (696)
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: fa06fca21f3e9107df306b7ae185b6bef28698057c95c69b55dc5f966089addf
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+    name: 24 mm extrusion roller (696)
+    source_stls:
+    - parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    source_sha256:
+    - f431543fb38c7531e648626326c6e9439755e26afe174e11adff8431d2d0bd7e
+    objects:
+    - name: 24 mm extrusion roller (696) · 1
+      filament: 2
+    - name: 24 mm extrusion roller (696) · 2
+      filament: 2
+    printed_pieces: 2
+    notes: Print both copies with the wide faces down.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: fa06fca21f3e9107df306b7ae185b6bef28698057c95c69b55dc5f966089addf
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 264118
+    warnings: ''
+    pause_after_mm: []

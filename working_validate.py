@@ -1,0 +1,111 @@
+"""Check generated CAD, catalogue links and editable print projects offline."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+from urllib.parse import unquote
+from xml.etree import ElementTree
+from zipfile import ZipFile
+
+from PIL import Image
+import trimesh
+import yaml
+
+from working_navigation import leaf_path
+from working_oomp import records
+
+
+def verify_hash(path, expected):
+    if sha256(path.read_bytes()).hexdigest() != expected:
+        raise ValueError(f"Hash mismatch for {path}")
+
+
+def check_index(folder, expected, **kwargs):
+    sliced = kwargs.get("slice_profiles", False)
+    data = yaml.safe_load((folder / "plates.yaml").read_bytes())
+    verify_hash(Path(data["template"]), data["template_sha256"])
+    seen = []
+    checks = {row["file"]: row for row in data.get("slice_validation", [])}
+    for volume in data["files"]:
+        file = folder / volume["file"]
+        verify_hash(file, volume["sha256"])
+        with ZipFile(file) as archive:
+            if archive.testzip():
+                raise ValueError(f"Corrupt 3MF {file}")
+        check = checks.get(file.name)
+        if sliced and not check:
+            raise ValueError(f"No slice results for {file}")
+        if check and (check["sha256"] != volume["sha256"] or len(check["plates"]) != len(volume["plates"])):
+            raise ValueError(f"Stale slice results for {file}")
+        for number, plate in enumerate(volume["plates"], 1):
+            identity = plate["part_id"]
+            seen.append(identity)
+            count = expected[identity]
+            if number != plate["plate"] or count != len(plate["objects"]) or count != plate["printed_pieces"]:
+                raise ValueError(f"Wrong plate or quantity in {file} for {identity}")
+            source = Path("parts") / identity / "3dpr_solidcraft.stl"
+            if plate["source_stls"] != [source.as_posix()]:
+                raise ValueError(f"Wrong source for {identity}")
+            verify_hash(source, plate["source_sha256"][0])
+            if check:
+                result = check["plates"][number - 1]
+                if (result["objects"] != count or result["warnings"] or result["plate"] != number
+                        or result["gcode_bytes"] <= 0 or result["filament_slots"] != [2]):
+                    raise ValueError(f"Review slice results for {identity}")
+    if seen != list(expected) or len(seen) != data["total_plates"]:
+        raise ValueError(f"Plate order or selection differs from populate in {folder}")
+
+
+def main(**kwargs):
+    part_filter = kwargs.get("filter", "")
+    expected = {}
+    renders = json.loads(Path("presentation/catalogue.json").read_bytes())["renders"]
+    images = {(render["id"], render["variant"]): render for render in renders}
+    pages = []
+    for folder, part in records(filter=part_filter):
+        identity = part["id"]
+        expected[identity] = part["copies"] * part["bodies_per_stl"]
+        check_index(folder, {identity: expected[identity]}, **kwargs)
+        ElementTree.parse(folder / "label_oomp.svg")
+        leaf = leaf_path(part)
+        pages.extend((folder / "README.md", leaf / "README.md"))
+        if (leaf / "oomp_id.txt").read_text().strip() != identity:
+            raise ValueError(f"Wrong navigation ID at {leaf}")
+        for mode in ("true", "3dpr"):
+            manifest = json.loads((folder / f"{mode}_solidcraft_manifest.json").read_bytes())
+            for entry in manifest["published_files"]:
+                verify_hash(folder / entry["file"], entry["sha256"])
+            render = images[identity, mode]
+            source = folder / f"{mode}_solidcraft.stl"
+            verify_hash(source, render["source_sha256"])
+            verify_hash(Path(render["image"]), render["image_sha256"])
+            with Image.open(render["image"]) as image:
+                image.verify()
+            if mode == "3dpr":
+                verify_hash(leaf / source.name, render["source_sha256"])
+            mesh = trimesh.load_mesh(source)
+            if (not mesh.is_volume or mesh.body_count != part["bodies_per_stl"]
+                    or abs(mesh.extents[1] - part["oobb_details"]["outside_mm"]) > 0.05):
+                raise ValueError(f"Check wheel geometry in {source}")
+            if not (folder / f"{mode}.scad").stat().st_size:
+                raise ValueError(f"Empty SCAD in {folder}")
+    if not part_filter:
+        check_index(Path("output/main"), expected, **kwargs)
+        pages.extend((Path("README.md"), Path("output/main/README.md")))
+        pages.extend(Path("navigation_oobb").rglob("README.md"))
+        ids = [p.read_text().strip() for p in Path("navigation_oobb").rglob("oomp_id.txt")]
+        if sorted(ids) != sorted(expected):
+            raise ValueError("Navigation leaves differ from the active catalogue")
+    for page in set(pages):
+        for link in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
+            if not link.startswith(("https://", "#")) and not (page.parent / unquote(link)).exists():
+                raise ValueError(f"Broken link in {page}: {link}")
+    print(f"Validated {len(expected)} designs, {sum(expected.values())} pieces and {len(set(pages))} pages.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--slice", action="store_true", dest="slice_profiles", help="Require saved slice results")
+    parser.add_argument("--filter", default="")
+    main(**vars(parser.parse_args()))

@@ -1,0 +1,55 @@
+project: 25.25 mm grooved wheel
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 586d92b22d35cd55e49fb10d501d45a2854ccc9e8d813379eed06fde698be27f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing
+    name: 25.25 mm grooved wheel
+    source_stls:
+    - parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/3dpr_solidcraft.stl
+    source_sha256:
+    - eb209b2586aa65a7b82d45f03a0c564715594376c96f66755722e996f54a8039
+    objects:
+    - name: 25.25 mm grooved wheel · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Keep the open bearing seat facing up.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 586d92b22d35cd55e49fb10d501d45a2854ccc9e8d813379eed06fde698be27f
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 554189
+    warnings: ''
+    pause_after_mm: []

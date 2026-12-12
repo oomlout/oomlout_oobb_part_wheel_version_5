@@ -1,0 +1,633 @@
+{
+  "id": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "components": [
+    {
+      "type": "positive",
+      "shape": "cylinder",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "r": 12.625,
+      "h": 7.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "r": 12.625,
+        "h": 7.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0,
+        0,
+        -1
+      ],
+      "r": 7.25,
+      "h": 9.5,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "r": 7.25,
+        "h": 9.5
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0,
+        0,
+        0.75
+      ],
+      "r": 8.5,
+      "h": 7.75,
+      "intent": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          0.75
+        ],
+        "r": 8.5,
+        "h": 7.75
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "oring",
+      "pos": [
+        0,
+        0,
+        3.75
+      ],
+      "id": 10.125,
+      "depth": 5,
+      "intent": {
+        "shape": "oring",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          3.75
+        ],
+        "id": 10.125,
+        "depth": 5
+      }
+    }
+  ],
+  "components_objects": [
+    {
+      "shape": "cylinder",
+      "type": "positive",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "r": 12.625,
+      "h": 7.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        0,
+        0,
+        -1
+      ],
+      "r": 7.25,
+      "h": 9.5
+    },
+    {
+      "shape": "cylinder",
+      "type": "negative",
+      "pos": [
+        0,
+        0,
+        0.75
+      ],
+      "r": 8.5,
+      "h": 7.75
+    },
+    {
+      "shape": "oring",
+      "type": "negative",
+      "pos": [
+        0,
+        0,
+        3.75
+      ],
+      "id": 10.125,
+      "depth": 5
+    }
+  ],
+  "components_string": [
+    "{'shape': 'cylinder', 'type': 'positive', 'pos': [0, 0, 0], 'r': 12.625, 'h': 7.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [0, 0, -1], 'r': 7.25, 'h': 9.5}",
+    "{'shape': 'cylinder', 'type': 'negative', 'pos': [0, 0, 0.75], 'r': 8.5, 'h': 7.75}",
+    "{'shape': 'oring', 'type': 'negative', 'pos': [0, 0, 3.75], 'id': 10.125, 'depth': 5}"
+  ],
+  "bip_39_2_word_array": [
+    "first",
+    "long"
+  ],
+  "bip_39_2_word_no_space": "firstlong",
+  "bip_39_2_word_space": "first long",
+  "bip_39_2_word_underscore": "first_long",
+  "bip_39_3_word_array": [
+    "first",
+    "long",
+    "chronic"
+  ],
+  "bip_39_3_word_no_space": "firstlongchronic",
+  "bip_39_3_word_space": "first long chronic",
+  "bip_39_3_word_underscore": "first_long_chronic",
+  "bip_39_full_array": [
+    "first",
+    "long",
+    "chronic",
+    "busy",
+    "model",
+    "rescue",
+    "drill",
+    "clap",
+    "trouble",
+    "develop",
+    "boy",
+    "gather"
+  ],
+  "bip_39_full_no_space": "firstlongchronicbusymodelrescuedrillclaptroubledevelopboygather",
+  "bip_39_full_space": "first long chronic busy model rescue drill clap trouble develop boy gather",
+  "bip_39_full_underscore": "first_long_chronic_busy_model_rescue_drill_clap_trouble_develop_boy_gather",
+  "bodies_per_stl": 1,
+  "copies": 1,
+  "directory": "parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "id_no_class": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "id_no_size": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "id_no_type": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "link_github": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "link_main": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "md5": "577078a18f98e96e50b94ee907906ab0",
+  "md5_10": "577078a18f",
+  "md5_10_upper": "577078A18F",
+  "md5_5": "57707",
+  "md5_5_upper": "57707",
+  "md5_6": "577078",
+  "md5_6_alpha": "3etmg",
+  "md5_6_alpha_upper": "3ETMG",
+  "md5_6_upper": "577078",
+  "name": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+  "name_no_class": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+  "name_no_size": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+  "name_no_type": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+  "name_proper": "25.25 mm grooved wheel",
+  "oobb_details": {
+    "bearing": "606",
+    "depth": 7.5,
+    "diameter": 1.75,
+    "extra": "",
+    "groove": 5,
+    "oobb_name": "wheel",
+    "oobb_type": "wheel",
+    "oring_type": "",
+    "outside_mm": 25.25,
+    "pitch": 15,
+    "roller": false,
+    "run_scad": true,
+    "run_solidcraft": true,
+    "split": false
+  },
+  "oobb_type": "wheel",
+  "oomp_key": "oomp_oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+  "taxonomy_1": "oobb",
+  "taxonomy_10": "",
+  "taxonomy_11": "",
+  "taxonomy_12": "",
+  "taxonomy_13": "",
+  "taxonomy_14": "",
+  "taxonomy_15": "",
+  "taxonomy_1_capital": "Oobb",
+  "taxonomy_1_first_letter": "o",
+  "taxonomy_1_first_letter_upper": "O",
+  "taxonomy_1_length_1": "o",
+  "taxonomy_1_length_2": "oo",
+  "taxonomy_1_length_3": "oob",
+  "taxonomy_1_length_4": "oobb",
+  "taxonomy_1_length_5": "oobb",
+  "taxonomy_1_upper": "OOBB",
+  "taxonomy_1_upper_length_1": "O",
+  "taxonomy_1_upper_length_2": "OO",
+  "taxonomy_1_upper_length_3": "OOB",
+  "taxonomy_1_upper_length_4": "OOBB",
+  "taxonomy_1_upper_length_5": "OOBB",
+  "taxonomy_2": "part",
+  "taxonomy_2_capital": "Part",
+  "taxonomy_2_first_letter": "p",
+  "taxonomy_2_first_letter_upper": "P",
+  "taxonomy_2_length_1": "p",
+  "taxonomy_2_length_2": "pa",
+  "taxonomy_2_length_3": "par",
+  "taxonomy_2_length_4": "part",
+  "taxonomy_2_length_5": "part",
+  "taxonomy_2_upper": "PART",
+  "taxonomy_2_upper_length_1": "P",
+  "taxonomy_2_upper_length_2": "PA",
+  "taxonomy_2_upper_length_3": "PAR",
+  "taxonomy_2_upper_length_4": "PART",
+  "taxonomy_2_upper_length_5": "PART",
+  "taxonomy_3": "wheel",
+  "taxonomy_3_capital": "Wheel",
+  "taxonomy_3_first_letter": "w",
+  "taxonomy_3_first_letter_upper": "W",
+  "taxonomy_3_length_1": "w",
+  "taxonomy_3_length_2": "wh",
+  "taxonomy_3_length_3": "whe",
+  "taxonomy_3_length_4": "whee",
+  "taxonomy_3_length_5": "wheel",
+  "taxonomy_3_upper": "WHEEL",
+  "taxonomy_3_upper_length_1": "W",
+  "taxonomy_3_upper_length_2": "WH",
+  "taxonomy_3_upper_length_3": "WHE",
+  "taxonomy_3_upper_length_4": "WHEE",
+  "taxonomy_3_upper_length_5": "WHEEL",
+  "taxonomy_4": "1d75_diameter",
+  "taxonomy_4_capital": "1D75 Diameter",
+  "taxonomy_4_first_letter": "1",
+  "taxonomy_4_first_letter_upper": "1",
+  "taxonomy_4_length_1": "1",
+  "taxonomy_4_length_2": "1d",
+  "taxonomy_4_length_3": "1d7",
+  "taxonomy_4_length_4": "1d75",
+  "taxonomy_4_length_5": "1d75_",
+  "taxonomy_4_upper": "1D75_DIAMETER",
+  "taxonomy_4_upper_length_1": "1",
+  "taxonomy_4_upper_length_2": "1D",
+  "taxonomy_4_upper_length_3": "1D7",
+  "taxonomy_4_upper_length_4": "1D75",
+  "taxonomy_4_upper_length_5": "1D75_",
+  "taxonomy_5": "7d5_mm_depth",
+  "taxonomy_5_capital": "7D5 mm Depth",
+  "taxonomy_5_first_letter": "7",
+  "taxonomy_5_first_letter_upper": "7",
+  "taxonomy_5_length_1": "7",
+  "taxonomy_5_length_2": "7d",
+  "taxonomy_5_length_3": "7d5",
+  "taxonomy_5_length_4": "7d5_",
+  "taxonomy_5_length_5": "7d5_m",
+  "taxonomy_5_upper": "7D5_MM_DEPTH",
+  "taxonomy_5_upper_length_1": "7",
+  "taxonomy_5_upper_length_2": "7D",
+  "taxonomy_5_upper_length_3": "7D5",
+  "taxonomy_5_upper_length_4": "7D5_",
+  "taxonomy_5_upper_length_5": "7D5_M",
+  "taxonomy_6": "606_bearing",
+  "taxonomy_6_capital": "606 Bearing",
+  "taxonomy_6_first_letter": "6",
+  "taxonomy_6_first_letter_upper": "6",
+  "taxonomy_6_length_1": "6",
+  "taxonomy_6_length_2": "60",
+  "taxonomy_6_length_3": "606",
+  "taxonomy_6_length_4": "606_",
+  "taxonomy_6_length_5": "606_b",
+  "taxonomy_6_upper": "606_BEARING",
+  "taxonomy_6_upper_length_1": "6",
+  "taxonomy_6_upper_length_2": "60",
+  "taxonomy_6_upper_length_3": "606",
+  "taxonomy_6_upper_length_4": "606_",
+  "taxonomy_6_upper_length_5": "606_B",
+  "taxonomy_7": "",
+  "taxonomy_8": "",
+  "taxonomy_9": "",
+  "part_metadata": {
+    "bip_39_2_word_array": [
+      "first",
+      "long"
+    ],
+    "bip_39_2_word_no_space": "firstlong",
+    "bip_39_2_word_space": "first long",
+    "bip_39_2_word_underscore": "first_long",
+    "bip_39_3_word_array": [
+      "first",
+      "long",
+      "chronic"
+    ],
+    "bip_39_3_word_no_space": "firstlongchronic",
+    "bip_39_3_word_space": "first long chronic",
+    "bip_39_3_word_underscore": "first_long_chronic",
+    "bip_39_full_array": [
+      "first",
+      "long",
+      "chronic",
+      "busy",
+      "model",
+      "rescue",
+      "drill",
+      "clap",
+      "trouble",
+      "develop",
+      "boy",
+      "gather"
+    ],
+    "bip_39_full_no_space": "firstlongchronicbusymodelrescuedrillclaptroubledevelopboygather",
+    "bip_39_full_space": "first long chronic busy model rescue drill clap trouble develop boy gather",
+    "bip_39_full_underscore": "first_long_chronic_busy_model_rescue_drill_clap_trouble_develop_boy_gather",
+    "bodies_per_stl": 1,
+    "copies": 1,
+    "directory": "parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "id": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "id_no_class": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "id_no_size": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "id_no_type": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "link_github": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "link_main": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "md5": "577078a18f98e96e50b94ee907906ab0",
+    "md5_10": "577078a18f",
+    "md5_10_upper": "577078A18F",
+    "md5_5": "57707",
+    "md5_5_upper": "57707",
+    "md5_6": "577078",
+    "md5_6_alpha": "3etmg",
+    "md5_6_alpha_upper": "3ETMG",
+    "md5_6_upper": "577078",
+    "name": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+    "name_no_class": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+    "name_no_size": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+    "name_no_type": "Oobb Part Wheel 1D75 Diameter 7D5 Mm Depth 606 Bearing",
+    "name_proper": "25.25 mm grooved wheel",
+    "oobb_details": {
+      "bearing": "606",
+      "depth": 7.5,
+      "diameter": 1.75,
+      "extra": "",
+      "groove": 5,
+      "oobb_name": "wheel",
+      "oobb_type": "wheel",
+      "oring_type": "",
+      "outside_mm": 25.25,
+      "pitch": 15,
+      "roller": false,
+      "run_scad": true,
+      "run_solidcraft": true,
+      "split": false
+    },
+    "oobb_type": "wheel",
+    "oomp_key": "oomp_oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "taxonomy_1": "oobb",
+    "taxonomy_10": "",
+    "taxonomy_11": "",
+    "taxonomy_12": "",
+    "taxonomy_13": "",
+    "taxonomy_14": "",
+    "taxonomy_15": "",
+    "taxonomy_1_capital": "Oobb",
+    "taxonomy_1_first_letter": "o",
+    "taxonomy_1_first_letter_upper": "O",
+    "taxonomy_1_length_1": "o",
+    "taxonomy_1_length_2": "oo",
+    "taxonomy_1_length_3": "oob",
+    "taxonomy_1_length_4": "oobb",
+    "taxonomy_1_length_5": "oobb",
+    "taxonomy_1_upper": "OOBB",
+    "taxonomy_1_upper_length_1": "O",
+    "taxonomy_1_upper_length_2": "OO",
+    "taxonomy_1_upper_length_3": "OOB",
+    "taxonomy_1_upper_length_4": "OOBB",
+    "taxonomy_1_upper_length_5": "OOBB",
+    "taxonomy_2": "part",
+    "taxonomy_2_capital": "Part",
+    "taxonomy_2_first_letter": "p",
+    "taxonomy_2_first_letter_upper": "P",
+    "taxonomy_2_length_1": "p",
+    "taxonomy_2_length_2": "pa",
+    "taxonomy_2_length_3": "par",
+    "taxonomy_2_length_4": "part",
+    "taxonomy_2_length_5": "part",
+    "taxonomy_2_upper": "PART",
+    "taxonomy_2_upper_length_1": "P",
+    "taxonomy_2_upper_length_2": "PA",
+    "taxonomy_2_upper_length_3": "PAR",
+    "taxonomy_2_upper_length_4": "PART",
+    "taxonomy_2_upper_length_5": "PART",
+    "taxonomy_3": "wheel",
+    "taxonomy_3_capital": "Wheel",
+    "taxonomy_3_first_letter": "w",
+    "taxonomy_3_first_letter_upper": "W",
+    "taxonomy_3_length_1": "w",
+    "taxonomy_3_length_2": "wh",
+    "taxonomy_3_length_3": "whe",
+    "taxonomy_3_length_4": "whee",
+    "taxonomy_3_length_5": "wheel",
+    "taxonomy_3_upper": "WHEEL",
+    "taxonomy_3_upper_length_1": "W",
+    "taxonomy_3_upper_length_2": "WH",
+    "taxonomy_3_upper_length_3": "WHE",
+    "taxonomy_3_upper_length_4": "WHEE",
+    "taxonomy_3_upper_length_5": "WHEEL",
+    "taxonomy_4": "1d75_diameter",
+    "taxonomy_4_capital": "1D75 Diameter",
+    "taxonomy_4_first_letter": "1",
+    "taxonomy_4_first_letter_upper": "1",
+    "taxonomy_4_length_1": "1",
+    "taxonomy_4_length_2": "1d",
+    "taxonomy_4_length_3": "1d7",
+    "taxonomy_4_length_4": "1d75",
+    "taxonomy_4_length_5": "1d75_",
+    "taxonomy_4_upper": "1D75_DIAMETER",
+    "taxonomy_4_upper_length_1": "1",
+    "taxonomy_4_upper_length_2": "1D",
+    "taxonomy_4_upper_length_3": "1D7",
+    "taxonomy_4_upper_length_4": "1D75",
+    "taxonomy_4_upper_length_5": "1D75_",
+    "taxonomy_5": "7d5_mm_depth",
+    "taxonomy_5_capital": "7D5 mm Depth",
+    "taxonomy_5_first_letter": "7",
+    "taxonomy_5_first_letter_upper": "7",
+    "taxonomy_5_length_1": "7",
+    "taxonomy_5_length_2": "7d",
+    "taxonomy_5_length_3": "7d5",
+    "taxonomy_5_length_4": "7d5_",
+    "taxonomy_5_length_5": "7d5_m",
+    "taxonomy_5_upper": "7D5_MM_DEPTH",
+    "taxonomy_5_upper_length_1": "7",
+    "taxonomy_5_upper_length_2": "7D",
+    "taxonomy_5_upper_length_3": "7D5",
+    "taxonomy_5_upper_length_4": "7D5_",
+    "taxonomy_5_upper_length_5": "7D5_M",
+    "taxonomy_6": "606_bearing",
+    "taxonomy_6_capital": "606 Bearing",
+    "taxonomy_6_first_letter": "6",
+    "taxonomy_6_first_letter_upper": "6",
+    "taxonomy_6_length_1": "6",
+    "taxonomy_6_length_2": "60",
+    "taxonomy_6_length_3": "606",
+    "taxonomy_6_length_4": "606_",
+    "taxonomy_6_length_5": "606_b",
+    "taxonomy_6_upper": "606_BEARING",
+    "taxonomy_6_upper_length_1": "6",
+    "taxonomy_6_upper_length_2": "60",
+    "taxonomy_6_upper_length_3": "606",
+    "taxonomy_6_upper_length_4": "606_",
+    "taxonomy_6_upper_length_5": "606_B",
+    "taxonomy_7": "",
+    "taxonomy_8": "",
+    "taxonomy_9": ""
+  },
+  "geometric_initializer_id": "default_wheel",
+  "effective_parameters": {
+    "bearing": "606",
+    "depth": 7.5,
+    "diameter": 1.75,
+    "extra": "",
+    "groove": 5,
+    "oobb_name": "wheel",
+    "oring_type": "",
+    "outside_mm": 25.25,
+    "pitch": 15,
+    "roller": false,
+    "split": false,
+    "mode": "true",
+    "type": "default_wheel"
+  },
+  "mode": "true",
+  "trace": [
+    {
+      "depth_policy": null,
+      "logical_id": "request_000",
+      "request": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "r": 12.625,
+        "h": 7.5
+      },
+      "component_range": [
+        0,
+        1
+      ],
+      "semantic_range": [
+        0,
+        1
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_001",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "r": 7.25,
+        "h": 9.5
+      },
+      "component_range": [
+        1,
+        2
+      ],
+      "semantic_range": [
+        1,
+        2
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_002",
+      "request": {
+        "shape": "cylinder",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          0.75
+        ],
+        "r": 8.5,
+        "h": 7.75
+      },
+      "component_range": [
+        2,
+        3
+      ],
+      "semantic_range": [
+        2,
+        3
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_003",
+      "request": {
+        "shape": "oring",
+        "type": "negative",
+        "pos": [
+          0,
+          0,
+          3.75
+        ],
+        "id": 10.125,
+        "depth": 5
+      },
+      "component_range": [
+        3,
+        4
+      ],
+      "semantic_range": [
+        3,
+        4
+      ],
+      "resolutions": []
+    }
+  ],
+  "dimensions": [],
+  "legacy_fallback": {},
+  "variable_catalog": {
+    "sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90",
+    "key_count": 7044,
+    "lookup_source": "yaml",
+    "lookups": {}
+  },
+  "catalog": {
+    "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+    "version": "legacy_oobb_v5.sample.1",
+    "profile": {
+      "schema_version": 1,
+      "fits": {},
+      "overrides": {}
+    },
+    "variables_sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90"
+  },
+  "builder": {
+    "path": "working_scad.py",
+    "sha256": "198bdc44f64b80ac36262a12f9146d74c32b0a7c3259aea0eab3b3302712030f",
+    "function": "get_wheel",
+    "api": "solidcraft",
+    "recipe_source": "working_scad"
+  },
+  "warnings": []
+}
