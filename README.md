@@ -1,35 +1,56 @@
 <!-- oobb-presentation:start -->
 # OOBB wheels
 
-Printable wheels for the 15 mm OOBB grid and tapered rollers for 20 × 20 mm aluminium extrusion. Choose a grooved rim for a round tyre, a plain rim for direct contact or a roller to follow an extrusion.
+[![Turquoise OOBB wheels with smooth rims, O-ring tyres and a split bearing wheel](presentation/wheels.png)](presentation/wheels.png)
 
-Ported from [Oomlout’s v4 wheel designs](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_get_items_oobb_wheel.py) with the original part IDs.
+[Browse all 37 designs](navigation_oobb/oobb/part/wheel/) · [Print guide](output/main/README.md) · [Editable Blender scene](presentation/wheels.blend) · [Build guide](CAD_BUILDING.md)
 
-This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+## Bearing-free wheels
+
+Choose a **smooth** rim for direct contact or a **grooved** rim for a rubber tyre. Both versions are 6 mm thick and share the same mounting holes. The M6 grid starts at the axle and repeats every 15 mm, with M3 holes at the intermediate 7.5 mm positions. Even sizes keep the grid centred. The smallest wheel has one M6 hole surrounded by eight M3 holes.
+
+Open either rim for its STL, STEP, OpenSCAD and individual printer project. All dimensions below are in millimetres.
+
+| Units | Rim Ø | Smooth | Grooved | O-ring | Free ID | Groove root Ø | ID stretch |
+| ---: | ---: | --- | --- | --- | ---: | ---: | ---: |
+| **2** | 29 | [Smooth](parts/oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_319_oring_type/) | AS568-319 | 26.34 | 27.00 | 2.51% |
+| **3** | 44 | [Smooth](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_326_oring_type/) | AS568-326 | 40.64 | 41.50 | 2.12% |
+| **4** | 59 | [Smooth](parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_330_oring_type/) | AS568-330 | 53.34 | 55.00 | 3.11% |
+| **5** | 74 | [Smooth](parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type/) | AS568-335 | 69.22 | 70.67 | 2.09% |
+| **6** | 89 | [Smooth](parts/oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_339_oring_type/) | AS568-339 | 81.92 | 85.00 | 3.76% |
+| **7** | 104 | [Smooth](parts/oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type/) | AS568-344 | 97.79 | 100.67 | 2.95% |
+| **8** | 119 | [Smooth](parts/oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_349_oring_type/) | AS568-349 | 113.67 | 115.67 | 1.76% |
+| **9** | 134 | [Smooth](parts/oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_353_oring_type/) | AS568-353 | 126.37 | 130.67 | 3.40% |
+| **10** | 149 | [Smooth](parts/oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type/) | AS568-358 | 142.24 | 145.67 | 2.41% |
+| **11** | 164 | [Smooth](parts/oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type/) | AS568-362 | 158.12 | 160.67 | 1.61% |
+| **12** | 179 | [Smooth](parts/oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_364_oring_type/) | AS568-364 | 170.82 | 175.67 | 2.84% |
+| **13** | 194 | [Smooth](parts/oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_366_oring_type/) | AS568-366 | 183.52 | 190.67 | 3.90% |
+| **14** | 209 | [Smooth](parts/oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_369_oring_type/) | AS568-369 | 202.57 | 205.67 | 1.53% |
+| **15** | 224 | [Smooth](parts/oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_smooth/) | [Grooved](parts/oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_371_oring_type/) | AS568-371 | 215.27 | 220.67 | 2.51% |
+
+### Choosing a tyre
+
+The new wheels use the same **5.33 mm** round section as the original AS568-314. Match the dash number and the unstretched inside diameter (ID) in the table. The rim diameter excludes the tyre. Ring dimensions come from the [Parker O-Ring Guide, 2-3xx series](https://www.parker.com/content/dam/Parker-com/Literature/Praedifa/Catalogs/Catalog_O-Ring-Guide_PTD5712-EN.pdf#page=45).
+
+ID stretch is `100 × (groove root diameter / free ID − 1)`. The selections use the [Parker O-Ring Handbook](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/ORD-5700.pdf#page=53) 5% seal stretch guideline as a starting point for tyres. Check retention and rolling clearance on a test print. These fits have not been physically tested.
+
+## Bearing wheels, rollers and the original 314
+
+The [full catalogue](navigation_oobb/oobb/part/wheel/) also includes the nine [v4 designs](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_get_items_oobb_wheel.py) with their original IDs. The 23.75 mm wheel retains its solid centre and original 314 groove. The compact 25.25 mm wheel accepts a 606 bearing from one side. The 44 and 74 mm bearing wheels print in matched halves. The tapered rollers for 20 × 20 mm extrusion need two copies of the same half.
+
+[![23.75 mm O-ring wheel (314)](parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/thumbnail.png)](parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/) [![74 mm grooved wheel](parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/thumbnail.png)](parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/) [![29 mm extrusion roller (606)](parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/thumbnail.png)](parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/)
+
+## 3D print
+
+The [plate guide](output/main/README.md) lists one plate per design, including all printed pieces. The editable projects use a Bambu Lab P1S, a 0.4 mm nozzle and PLA. For other printers, use the print-adjusted STL in each part folder.
+
+[Plates 1–9](output/main/working.3mf) · [Plates 10–18](output/main/working_2.3mf) · [Plates 19–27](output/main/working_3.3mf) · [Plates 28–36](output/main/working_4.3mf) · [Plate 37](output/main/working_5.3mf)
+
+## Rebuild
+
+Run `python action_make_all.py` to regenerate the CAD, print projects, Blender scene and documentation. The [build guide](CAD_BUILDING.md) covers setup, editing and verification.
 
 AI-generated CAD images and instructions. Errors possible.
 
-[![74 mm grooved wheel and its print layout](parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/3dpr_presentation.png)](parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/)
-
-[74 mm grooved wheel](parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/) · [Browse all 9 wheels](navigation_oobb/oobb/part/wheel/)
-
-## Details
-
-The 44 mm and 74 mm wheels use a 606 bearing. The compact 25.25 mm wheel takes the same bearing from one side. The 23.75 mm O-ring wheel has a solid centre. For extrusion rollers, choose the bearing size as well as the rim diameter.
-
-Each folder includes editable OpenSCAD and SolidCraft files, STEP models and STLs. Run `python action_make_all.py` to rebuild the catalogue. See the [build guide](CAD_BUILDING.md) for setup and checks.
-
-## Parts
-
-The larger wheels print as matched halves. Roller STLs contain a single half, so print two copies. The printer projects include the full quantity for one wheel. Supply the bearings, fasteners and tyres separately.
-
-## 3D Print
-
-[Download the combined 3MF](output/main/working.3mf) · [Plate guide](output/main/README.md) · [Printer files](output/main/)
-
-The editable project uses a Bambu Lab P1S, a 0.4 mm nozzle and PLA. Select one plate per design. For other printers, use the print-adjusted STL in the part folder.
-
-## Assembly
-
-Open a wheel in the [catalogue](navigation_oobb/oobb/part/wheel/) for its hardware and fitting notes. Check the bearing fit and tyre clearance on a test print. These designs have not been physically tested here.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 <!-- oobb-presentation:end -->

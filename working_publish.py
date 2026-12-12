@@ -6,6 +6,7 @@ def main(**kwargs):
     import working_svg
     import working_3mf
     import working_presentation
+    import working_hero
     import working_navigation
     import working_validate
 
@@ -13,6 +14,8 @@ def main(**kwargs):
     working_svg.main(**kwargs)
     working_3mf.main(**kwargs)
     working_presentation.main(**kwargs)
+    if not kwargs.get("filter"):
+        working_hero.main(**kwargs)
     working_navigation.main(**kwargs)
     working_validate.main(**kwargs)
 

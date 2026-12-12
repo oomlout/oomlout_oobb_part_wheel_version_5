@@ -1,0 +1,11 @@
+<!-- oobb-presentation:start -->
+# 11 unit grooved wheel (164 mm)
+
+[![11 unit grooved wheel (164 mm)](../../../../../../../../../parts/oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type/thumbnail.png)](../../../../../../../../../parts/oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type/)
+
+[Part folder and fitting notes](../../../../../../../../../parts/oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type/) · [Print STL](3dpr_solidcraft.stl)
+
+One printed wheel and an M6 axle. Choose an AS568-362 ring with a 158.12 mm inside diameter and a 5.33 mm section.
+
+`oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type`
+<!-- oobb-presentation:end -->

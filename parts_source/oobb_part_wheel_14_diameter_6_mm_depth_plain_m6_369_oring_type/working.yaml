@@ -1,0 +1,39 @@
+bodies_per_stl: 1
+copies: 1
+name_proper: 14 unit grooved wheel (209 mm)
+oobb_details:
+  bearing: ''
+  centred: true
+  depth: 6
+  diameter: 14
+  extra: plain
+  grid_limit_mm: 101.835
+  groove: 5.33
+  groove_root_mm: 205.67
+  oobb_name: wheel
+  oobb_type: wheel
+  oring_type: '369'
+  outside_mm: 209
+  pitch: 15
+  ring_id_mm: 202.57
+  roller: false
+  run_scad: true
+  run_solidcraft: true
+  split: false
+  stretch_percent: 1.53
+oobb_type: wheel
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 14_diameter
+taxonomy_5: 6_mm_depth
+taxonomy_6: plain_m6
+taxonomy_7: 369_oring_type
+taxonomy_8: ''
+taxonomy_9: ''

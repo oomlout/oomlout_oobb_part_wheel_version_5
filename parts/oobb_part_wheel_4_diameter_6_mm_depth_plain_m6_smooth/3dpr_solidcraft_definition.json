@@ -1,0 +1,4527 @@
+{
+  "id": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "components": [
+    {
+      "type": "positive",
+      "shape": "cylinder",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "r": 29.5,
+      "h": 6,
+      "intent": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "r": 29.5,
+        "h": 6
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -22.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -22.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -22.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -22.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -22.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -22.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -15.0,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        -22.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        -7.5,
+        22.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        -22.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        0.0,
+        22.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        -22.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        7.5,
+        22.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        15.0,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 3.25,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        22.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          22.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        22.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          22.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    },
+    {
+      "type": "negative",
+      "shape": "cylinder",
+      "pos": [
+        22.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "inclusion": "3dpr",
+      "h": 6,
+      "r": 1.8,
+      "intent": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          22.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      }
+    }
+  ],
+  "components_objects": [
+    {
+      "shape": "cylinder",
+      "type": "positive",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "r": 29.5,
+      "h": 6
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -22.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -22.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -22.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -15.0,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        -22.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        -7.5,
+        22.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        0.0,
+        -22.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        0.0,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        0.0,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        0.0,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        0.0,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        0.0,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        0.0,
+        22.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        7.5,
+        -22.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        7.5,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        7.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        7.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        7.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        7.5,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        7.5,
+        22.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        15.0,
+        -15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        15.0,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        15.0,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        15.0,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        15.0,
+        15.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m6",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        22.5,
+        -7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        22.5,
+        0.0,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    },
+    {
+      "shape": "oobb_hole",
+      "type": "negative",
+      "pos": [
+        22.5,
+        7.5,
+        0
+      ],
+      "depth": 6,
+      "radius_name": "m3",
+      "native_hole_array": true,
+      "mode": "3dpr"
+    }
+  ],
+  "components_string": [
+    "{'shape': 'cylinder', 'type': 'positive', 'pos': [0, 0, 0], 'r': 29.5, 'h': 6}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-22.5, -7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-22.5, 0.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-22.5, 7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-15.0, -15.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-15.0, -7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-15.0, 0.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-15.0, 7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-15.0, 15.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-7.5, -22.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-7.5, -15.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-7.5, -7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-7.5, 0.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-7.5, 7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-7.5, 15.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [-7.5, 22.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [0.0, -22.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [0.0, -15.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [0.0, -7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [0.0, 0.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [0.0, 7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [0.0, 15.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [0.0, 22.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [7.5, -22.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [7.5, -15.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [7.5, -7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [7.5, 0.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [7.5, 7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [7.5, 15.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [7.5, 22.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [15.0, -15.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [15.0, -7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [15.0, 0.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [15.0, 7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [15.0, 15.0, 0], 'depth': 6, 'radius_name': 'm6', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [22.5, -7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [22.5, 0.0, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}",
+    "{'shape': 'oobb_hole', 'type': 'negative', 'pos': [22.5, 7.5, 0], 'depth': 6, 'radius_name': 'm3', 'native_hole_array': True, 'mode': '3dpr'}"
+  ],
+  "bip_39_2_word_array": [
+    "ghost",
+    "shine"
+  ],
+  "bip_39_2_word_no_space": "ghostshine",
+  "bip_39_2_word_space": "ghost shine",
+  "bip_39_2_word_underscore": "ghost_shine",
+  "bip_39_3_word_array": [
+    "ghost",
+    "shine",
+    "valve"
+  ],
+  "bip_39_3_word_no_space": "ghostshinevalve",
+  "bip_39_3_word_space": "ghost shine valve",
+  "bip_39_3_word_underscore": "ghost_shine_valve",
+  "bip_39_full_array": [
+    "ghost",
+    "shine",
+    "valve",
+    "mushroom",
+    "input",
+    "garden",
+    "dice",
+    "endless",
+    "cave",
+    "dove",
+    "shaft",
+    "option"
+  ],
+  "bip_39_full_no_space": "ghostshinevalvemushroominputgardendiceendlesscavedoveshaftoption",
+  "bip_39_full_space": "ghost shine valve mushroom input garden dice endless cave dove shaft option",
+  "bip_39_full_underscore": "ghost_shine_valve_mushroom_input_garden_dice_endless_cave_dove_shaft_option",
+  "bodies_per_stl": 1,
+  "copies": 1,
+  "directory": "parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "id_no_class": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "id_no_size": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "id_no_type": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "link_github": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "link_main": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "md5": "6198bfc448e74abf4f5a4d24c83b13cd",
+  "md5_10": "6198bfc448",
+  "md5_10_upper": "6198BFC448",
+  "md5_5": "6198b",
+  "md5_5_upper": "6198B",
+  "md5_6": "6198bf",
+  "md5_6_alpha": "3t39b",
+  "md5_6_alpha_upper": "3T39B",
+  "md5_6_upper": "6198BF",
+  "name": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+  "name_no_class": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+  "name_no_size": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+  "name_no_type": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+  "name_proper": "4 unit smooth wheel (59 mm)",
+  "oobb_details": {
+    "bearing": "",
+    "centred": true,
+    "depth": 6,
+    "diameter": 4,
+    "extra": "plain",
+    "grid_limit_mm": 26.5,
+    "groove": 0,
+    "oobb_name": "wheel",
+    "oobb_type": "wheel",
+    "oring_type": "",
+    "outside_mm": 59,
+    "pitch": 15,
+    "roller": false,
+    "run_scad": true,
+    "run_solidcraft": true,
+    "split": false
+  },
+  "oobb_type": "wheel",
+  "oomp_key": "oomp_oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+  "taxonomy_1": "oobb",
+  "taxonomy_10": "",
+  "taxonomy_11": "",
+  "taxonomy_12": "",
+  "taxonomy_13": "",
+  "taxonomy_14": "",
+  "taxonomy_15": "",
+  "taxonomy_1_capital": "Oobb",
+  "taxonomy_1_first_letter": "o",
+  "taxonomy_1_first_letter_upper": "O",
+  "taxonomy_1_length_1": "o",
+  "taxonomy_1_length_2": "oo",
+  "taxonomy_1_length_3": "oob",
+  "taxonomy_1_length_4": "oobb",
+  "taxonomy_1_length_5": "oobb",
+  "taxonomy_1_upper": "OOBB",
+  "taxonomy_1_upper_length_1": "O",
+  "taxonomy_1_upper_length_2": "OO",
+  "taxonomy_1_upper_length_3": "OOB",
+  "taxonomy_1_upper_length_4": "OOBB",
+  "taxonomy_1_upper_length_5": "OOBB",
+  "taxonomy_2": "part",
+  "taxonomy_2_capital": "Part",
+  "taxonomy_2_first_letter": "p",
+  "taxonomy_2_first_letter_upper": "P",
+  "taxonomy_2_length_1": "p",
+  "taxonomy_2_length_2": "pa",
+  "taxonomy_2_length_3": "par",
+  "taxonomy_2_length_4": "part",
+  "taxonomy_2_length_5": "part",
+  "taxonomy_2_upper": "PART",
+  "taxonomy_2_upper_length_1": "P",
+  "taxonomy_2_upper_length_2": "PA",
+  "taxonomy_2_upper_length_3": "PAR",
+  "taxonomy_2_upper_length_4": "PART",
+  "taxonomy_2_upper_length_5": "PART",
+  "taxonomy_3": "wheel",
+  "taxonomy_3_capital": "Wheel",
+  "taxonomy_3_first_letter": "w",
+  "taxonomy_3_first_letter_upper": "W",
+  "taxonomy_3_length_1": "w",
+  "taxonomy_3_length_2": "wh",
+  "taxonomy_3_length_3": "whe",
+  "taxonomy_3_length_4": "whee",
+  "taxonomy_3_length_5": "wheel",
+  "taxonomy_3_upper": "WHEEL",
+  "taxonomy_3_upper_length_1": "W",
+  "taxonomy_3_upper_length_2": "WH",
+  "taxonomy_3_upper_length_3": "WHE",
+  "taxonomy_3_upper_length_4": "WHEE",
+  "taxonomy_3_upper_length_5": "WHEEL",
+  "taxonomy_4": "4_diameter",
+  "taxonomy_4_capital": "4 Diameter",
+  "taxonomy_4_first_letter": "4",
+  "taxonomy_4_first_letter_upper": "4",
+  "taxonomy_4_length_1": "4",
+  "taxonomy_4_length_2": "4_",
+  "taxonomy_4_length_3": "4_d",
+  "taxonomy_4_length_4": "4_di",
+  "taxonomy_4_length_5": "4_dia",
+  "taxonomy_4_upper": "4_DIAMETER",
+  "taxonomy_4_upper_length_1": "4",
+  "taxonomy_4_upper_length_2": "4_",
+  "taxonomy_4_upper_length_3": "4_D",
+  "taxonomy_4_upper_length_4": "4_DI",
+  "taxonomy_4_upper_length_5": "4_DIA",
+  "taxonomy_5": "6_mm_depth",
+  "taxonomy_5_capital": "6 mm Depth",
+  "taxonomy_5_first_letter": "6",
+  "taxonomy_5_first_letter_upper": "6",
+  "taxonomy_5_length_1": "6",
+  "taxonomy_5_length_2": "6_",
+  "taxonomy_5_length_3": "6_m",
+  "taxonomy_5_length_4": "6_mm",
+  "taxonomy_5_length_5": "6_mm_",
+  "taxonomy_5_upper": "6_MM_DEPTH",
+  "taxonomy_5_upper_length_1": "6",
+  "taxonomy_5_upper_length_2": "6_",
+  "taxonomy_5_upper_length_3": "6_M",
+  "taxonomy_5_upper_length_4": "6_MM",
+  "taxonomy_5_upper_length_5": "6_MM_",
+  "taxonomy_6": "plain_m6",
+  "taxonomy_6_capital": "Plain M6",
+  "taxonomy_6_first_letter": "p",
+  "taxonomy_6_first_letter_upper": "P",
+  "taxonomy_6_length_1": "p",
+  "taxonomy_6_length_2": "pl",
+  "taxonomy_6_length_3": "pla",
+  "taxonomy_6_length_4": "plai",
+  "taxonomy_6_length_5": "plain",
+  "taxonomy_6_upper": "PLAIN_M6",
+  "taxonomy_6_upper_length_1": "P",
+  "taxonomy_6_upper_length_2": "PL",
+  "taxonomy_6_upper_length_3": "PLA",
+  "taxonomy_6_upper_length_4": "PLAI",
+  "taxonomy_6_upper_length_5": "PLAIN",
+  "taxonomy_7": "smooth",
+  "taxonomy_7_capital": "Smooth",
+  "taxonomy_7_first_letter": "s",
+  "taxonomy_7_first_letter_upper": "S",
+  "taxonomy_7_length_1": "s",
+  "taxonomy_7_length_2": "sm",
+  "taxonomy_7_length_3": "smo",
+  "taxonomy_7_length_4": "smoo",
+  "taxonomy_7_length_5": "smoot",
+  "taxonomy_7_upper": "SMOOTH",
+  "taxonomy_7_upper_length_1": "S",
+  "taxonomy_7_upper_length_2": "SM",
+  "taxonomy_7_upper_length_3": "SMO",
+  "taxonomy_7_upper_length_4": "SMOO",
+  "taxonomy_7_upper_length_5": "SMOOT",
+  "taxonomy_8": "",
+  "taxonomy_9": "",
+  "part_metadata": {
+    "bip_39_2_word_array": [
+      "ghost",
+      "shine"
+    ],
+    "bip_39_2_word_no_space": "ghostshine",
+    "bip_39_2_word_space": "ghost shine",
+    "bip_39_2_word_underscore": "ghost_shine",
+    "bip_39_3_word_array": [
+      "ghost",
+      "shine",
+      "valve"
+    ],
+    "bip_39_3_word_no_space": "ghostshinevalve",
+    "bip_39_3_word_space": "ghost shine valve",
+    "bip_39_3_word_underscore": "ghost_shine_valve",
+    "bip_39_full_array": [
+      "ghost",
+      "shine",
+      "valve",
+      "mushroom",
+      "input",
+      "garden",
+      "dice",
+      "endless",
+      "cave",
+      "dove",
+      "shaft",
+      "option"
+    ],
+    "bip_39_full_no_space": "ghostshinevalvemushroominputgardendiceendlesscavedoveshaftoption",
+    "bip_39_full_space": "ghost shine valve mushroom input garden dice endless cave dove shaft option",
+    "bip_39_full_underscore": "ghost_shine_valve_mushroom_input_garden_dice_endless_cave_dove_shaft_option",
+    "bodies_per_stl": 1,
+    "copies": 1,
+    "directory": "parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "id": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "id_no_class": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "id_no_size": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "id_no_type": "oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "link_github": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "link_main": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "md5": "6198bfc448e74abf4f5a4d24c83b13cd",
+    "md5_10": "6198bfc448",
+    "md5_10_upper": "6198BFC448",
+    "md5_5": "6198b",
+    "md5_5_upper": "6198B",
+    "md5_6": "6198bf",
+    "md5_6_alpha": "3t39b",
+    "md5_6_alpha_upper": "3T39B",
+    "md5_6_upper": "6198BF",
+    "name": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+    "name_no_class": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+    "name_no_size": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+    "name_no_type": "Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth",
+    "name_proper": "4 unit smooth wheel (59 mm)",
+    "oobb_details": {
+      "bearing": "",
+      "centred": true,
+      "depth": 6,
+      "diameter": 4,
+      "extra": "plain",
+      "grid_limit_mm": 26.5,
+      "groove": 0,
+      "oobb_name": "wheel",
+      "oobb_type": "wheel",
+      "oring_type": "",
+      "outside_mm": 59,
+      "pitch": 15,
+      "roller": false,
+      "run_scad": true,
+      "run_solidcraft": true,
+      "split": false
+    },
+    "oobb_type": "wheel",
+    "oomp_key": "oomp_oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth",
+    "taxonomy_1": "oobb",
+    "taxonomy_10": "",
+    "taxonomy_11": "",
+    "taxonomy_12": "",
+    "taxonomy_13": "",
+    "taxonomy_14": "",
+    "taxonomy_15": "",
+    "taxonomy_1_capital": "Oobb",
+    "taxonomy_1_first_letter": "o",
+    "taxonomy_1_first_letter_upper": "O",
+    "taxonomy_1_length_1": "o",
+    "taxonomy_1_length_2": "oo",
+    "taxonomy_1_length_3": "oob",
+    "taxonomy_1_length_4": "oobb",
+    "taxonomy_1_length_5": "oobb",
+    "taxonomy_1_upper": "OOBB",
+    "taxonomy_1_upper_length_1": "O",
+    "taxonomy_1_upper_length_2": "OO",
+    "taxonomy_1_upper_length_3": "OOB",
+    "taxonomy_1_upper_length_4": "OOBB",
+    "taxonomy_1_upper_length_5": "OOBB",
+    "taxonomy_2": "part",
+    "taxonomy_2_capital": "Part",
+    "taxonomy_2_first_letter": "p",
+    "taxonomy_2_first_letter_upper": "P",
+    "taxonomy_2_length_1": "p",
+    "taxonomy_2_length_2": "pa",
+    "taxonomy_2_length_3": "par",
+    "taxonomy_2_length_4": "part",
+    "taxonomy_2_length_5": "part",
+    "taxonomy_2_upper": "PART",
+    "taxonomy_2_upper_length_1": "P",
+    "taxonomy_2_upper_length_2": "PA",
+    "taxonomy_2_upper_length_3": "PAR",
+    "taxonomy_2_upper_length_4": "PART",
+    "taxonomy_2_upper_length_5": "PART",
+    "taxonomy_3": "wheel",
+    "taxonomy_3_capital": "Wheel",
+    "taxonomy_3_first_letter": "w",
+    "taxonomy_3_first_letter_upper": "W",
+    "taxonomy_3_length_1": "w",
+    "taxonomy_3_length_2": "wh",
+    "taxonomy_3_length_3": "whe",
+    "taxonomy_3_length_4": "whee",
+    "taxonomy_3_length_5": "wheel",
+    "taxonomy_3_upper": "WHEEL",
+    "taxonomy_3_upper_length_1": "W",
+    "taxonomy_3_upper_length_2": "WH",
+    "taxonomy_3_upper_length_3": "WHE",
+    "taxonomy_3_upper_length_4": "WHEE",
+    "taxonomy_3_upper_length_5": "WHEEL",
+    "taxonomy_4": "4_diameter",
+    "taxonomy_4_capital": "4 Diameter",
+    "taxonomy_4_first_letter": "4",
+    "taxonomy_4_first_letter_upper": "4",
+    "taxonomy_4_length_1": "4",
+    "taxonomy_4_length_2": "4_",
+    "taxonomy_4_length_3": "4_d",
+    "taxonomy_4_length_4": "4_di",
+    "taxonomy_4_length_5": "4_dia",
+    "taxonomy_4_upper": "4_DIAMETER",
+    "taxonomy_4_upper_length_1": "4",
+    "taxonomy_4_upper_length_2": "4_",
+    "taxonomy_4_upper_length_3": "4_D",
+    "taxonomy_4_upper_length_4": "4_DI",
+    "taxonomy_4_upper_length_5": "4_DIA",
+    "taxonomy_5": "6_mm_depth",
+    "taxonomy_5_capital": "6 mm Depth",
+    "taxonomy_5_first_letter": "6",
+    "taxonomy_5_first_letter_upper": "6",
+    "taxonomy_5_length_1": "6",
+    "taxonomy_5_length_2": "6_",
+    "taxonomy_5_length_3": "6_m",
+    "taxonomy_5_length_4": "6_mm",
+    "taxonomy_5_length_5": "6_mm_",
+    "taxonomy_5_upper": "6_MM_DEPTH",
+    "taxonomy_5_upper_length_1": "6",
+    "taxonomy_5_upper_length_2": "6_",
+    "taxonomy_5_upper_length_3": "6_M",
+    "taxonomy_5_upper_length_4": "6_MM",
+    "taxonomy_5_upper_length_5": "6_MM_",
+    "taxonomy_6": "plain_m6",
+    "taxonomy_6_capital": "Plain M6",
+    "taxonomy_6_first_letter": "p",
+    "taxonomy_6_first_letter_upper": "P",
+    "taxonomy_6_length_1": "p",
+    "taxonomy_6_length_2": "pl",
+    "taxonomy_6_length_3": "pla",
+    "taxonomy_6_length_4": "plai",
+    "taxonomy_6_length_5": "plain",
+    "taxonomy_6_upper": "PLAIN_M6",
+    "taxonomy_6_upper_length_1": "P",
+    "taxonomy_6_upper_length_2": "PL",
+    "taxonomy_6_upper_length_3": "PLA",
+    "taxonomy_6_upper_length_4": "PLAI",
+    "taxonomy_6_upper_length_5": "PLAIN",
+    "taxonomy_7": "smooth",
+    "taxonomy_7_capital": "Smooth",
+    "taxonomy_7_first_letter": "s",
+    "taxonomy_7_first_letter_upper": "S",
+    "taxonomy_7_length_1": "s",
+    "taxonomy_7_length_2": "sm",
+    "taxonomy_7_length_3": "smo",
+    "taxonomy_7_length_4": "smoo",
+    "taxonomy_7_length_5": "smoot",
+    "taxonomy_7_upper": "SMOOTH",
+    "taxonomy_7_upper_length_1": "S",
+    "taxonomy_7_upper_length_2": "SM",
+    "taxonomy_7_upper_length_3": "SMO",
+    "taxonomy_7_upper_length_4": "SMOO",
+    "taxonomy_7_upper_length_5": "SMOOT",
+    "taxonomy_8": "",
+    "taxonomy_9": ""
+  },
+  "geometric_initializer_id": "default_wheel",
+  "effective_parameters": {
+    "bearing": "",
+    "centred": true,
+    "depth": 6,
+    "diameter": 4,
+    "extra": "plain",
+    "grid_limit_mm": 26.5,
+    "groove": 0,
+    "oobb_name": "wheel",
+    "oring_type": "",
+    "outside_mm": 59,
+    "pitch": 15,
+    "roller": false,
+    "split": false,
+    "mode": "3dpr",
+    "type": "default_wheel"
+  },
+  "mode": "3dpr",
+  "trace": [
+    {
+      "depth_policy": null,
+      "logical_id": "request_000",
+      "request": {
+        "shape": "cylinder",
+        "type": "positive",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "r": 29.5,
+        "h": 6
+      },
+      "component_range": [
+        0,
+        1
+      ],
+      "semantic_range": [
+        0,
+        1
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_001",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -22.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        1,
+        2
+      ],
+      "semantic_range": [
+        1,
+        2
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_002",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -22.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        2,
+        3
+      ],
+      "semantic_range": [
+        2,
+        3
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_003",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -22.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        3,
+        4
+      ],
+      "semantic_range": [
+        3,
+        4
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_004",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        4,
+        5
+      ],
+      "semantic_range": [
+        4,
+        5
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_005",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        5,
+        6
+      ],
+      "semantic_range": [
+        5,
+        6
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_006",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        6,
+        7
+      ],
+      "semantic_range": [
+        6,
+        7
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_007",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        7,
+        8
+      ],
+      "semantic_range": [
+        7,
+        8
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_008",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -15.0,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        8,
+        9
+      ],
+      "semantic_range": [
+        8,
+        9
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_009",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        9,
+        10
+      ],
+      "semantic_range": [
+        9,
+        10
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_010",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        10,
+        11
+      ],
+      "semantic_range": [
+        10,
+        11
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_011",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        11,
+        12
+      ],
+      "semantic_range": [
+        11,
+        12
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_012",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        12,
+        13
+      ],
+      "semantic_range": [
+        12,
+        13
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_013",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        13,
+        14
+      ],
+      "semantic_range": [
+        13,
+        14
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_014",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        14,
+        15
+      ],
+      "semantic_range": [
+        14,
+        15
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_015",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          -7.5,
+          22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        15,
+        16
+      ],
+      "semantic_range": [
+        15,
+        16
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_016",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        16,
+        17
+      ],
+      "semantic_range": [
+        16,
+        17
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_017",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        17,
+        18
+      ],
+      "semantic_range": [
+        17,
+        18
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_018",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        18,
+        19
+      ],
+      "semantic_range": [
+        18,
+        19
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_019",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        19,
+        20
+      ],
+      "semantic_range": [
+        19,
+        20
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_020",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        20,
+        21
+      ],
+      "semantic_range": [
+        20,
+        21
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_021",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        21,
+        22
+      ],
+      "semantic_range": [
+        21,
+        22
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_022",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          0.0,
+          22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        22,
+        23
+      ],
+      "semantic_range": [
+        22,
+        23
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_023",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        23,
+        24
+      ],
+      "semantic_range": [
+        23,
+        24
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_024",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        24,
+        25
+      ],
+      "semantic_range": [
+        24,
+        25
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_025",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        25,
+        26
+      ],
+      "semantic_range": [
+        25,
+        26
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_026",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        26,
+        27
+      ],
+      "semantic_range": [
+        26,
+        27
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_027",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        27,
+        28
+      ],
+      "semantic_range": [
+        27,
+        28
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_028",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        28,
+        29
+      ],
+      "semantic_range": [
+        28,
+        29
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_029",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          7.5,
+          22.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        29,
+        30
+      ],
+      "semantic_range": [
+        29,
+        30
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_030",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          -15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        30,
+        31
+      ],
+      "semantic_range": [
+        30,
+        31
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_031",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        31,
+        32
+      ],
+      "semantic_range": [
+        31,
+        32
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_032",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        32,
+        33
+      ],
+      "semantic_range": [
+        32,
+        33
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_033",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        33,
+        34
+      ],
+      "semantic_range": [
+        33,
+        34
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_034",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          15.0,
+          15.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m6",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        34,
+        35
+      ],
+      "semantic_range": [
+        34,
+        35
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m6",
+          "value": 3.25,
+          "resolved": {
+            "diameter_mm": 6.5,
+            "radius_mm": 3.25,
+            "provenance": {
+              "requested_size": "m6",
+              "size": "m6",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_035",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          22.5,
+          -7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        35,
+        36
+      ],
+      "semantic_range": [
+        35,
+        36
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_036",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          22.5,
+          0.0,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        36,
+        37
+      ],
+      "semantic_range": [
+        36,
+        37
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_037",
+      "request": {
+        "shape": "oobb_hole",
+        "type": "negative",
+        "pos": [
+          22.5,
+          7.5,
+          0
+        ],
+        "depth": 6,
+        "radius_name": "m3",
+        "native_hole_array": true,
+        "mode": "3dpr"
+      },
+      "component_range": [
+        37,
+        38
+      ],
+      "semantic_range": [
+        37,
+        38
+      ],
+      "resolutions": [
+        {
+          "lookup": "hole_radius_m3",
+          "value": 1.8,
+          "resolved": {
+            "diameter_mm": 3.6,
+            "radius_mm": 1.8,
+            "provenance": {
+              "requested_size": "m3",
+              "size": "m3",
+              "family": "holes",
+              "mode": "3dpr",
+              "units": "mm",
+              "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+              "catalog_version": "legacy_oobb_v5.sample.1",
+              "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+              "fit": null,
+              "overrides": {},
+              "included_allowances_applied_again": false
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m6",
+      "value": 3.25,
+      "resolved": {
+        "diameter_mm": 6.5,
+        "radius_mm": 3.25,
+        "provenance": {
+          "requested_size": "m6",
+          "size": "m6",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    },
+    {
+      "lookup": "hole_radius_m3",
+      "value": 1.8,
+      "resolved": {
+        "diameter_mm": 3.6,
+        "radius_mm": 1.8,
+        "provenance": {
+          "requested_size": "m3",
+          "size": "m3",
+          "family": "holes",
+          "mode": "3dpr",
+          "units": "mm",
+          "source": "oobb_variables.py:initialize_variables; nominal is legacy true reference, not an independent standards claim",
+          "catalog_version": "legacy_oobb_v5.sample.1",
+          "catalog_sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+          "fit": null,
+          "overrides": {},
+          "included_allowances_applied_again": false
+        }
+      }
+    }
+  ],
+  "legacy_fallback": {},
+  "variable_catalog": {
+    "sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90",
+    "key_count": 7044,
+    "lookup_source": "yaml",
+    "lookups": {}
+  },
+  "catalog": {
+    "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
+    "version": "legacy_oobb_v5.sample.1",
+    "profile": {
+      "schema_version": 1,
+      "fits": {},
+      "overrides": {}
+    },
+    "variables_sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90"
+  },
+  "builder": {
+    "path": "working_scad.py",
+    "sha256": "b9a403ad942e2104d166388031fbdb79d12541da32b333bf5b39323def2a1932",
+    "function": "get_wheel",
+    "api": "solidcraft",
+    "recipe_source": "working_scad"
+  },
+  "warnings": []
+}

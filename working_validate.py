@@ -9,16 +9,62 @@ from xml.etree import ElementTree
 from zipfile import ZipFile
 
 from PIL import Image
+import numpy as np
 import trimesh
 import yaml
 
 from working_navigation import leaf_path
 from working_oomp import records
+from working_scad import centred_grid
 
 
 def verify_hash(path, expected):
     if sha256(path.read_bytes()).hexdigest() != expected:
         raise ValueError(f"Hash mismatch for {path}")
+
+
+def check_grid(mesh, details, mode, source, **kwargs):
+    """Measure the tyre seat and every bore in a section of the exported STL."""
+    tolerance = kwargs.get("tolerance", 0.09)
+    pitch = details["pitch"] / 2
+    depth = details["depth"]
+    root = details.get("groove_root_mm", details["outside_mm"]) / 2
+    expected = {(x, y): size for x, y, size in centred_grid(**details)}
+    if (mesh.euler_number != 2 - 2 * len(expected)
+            or not np.allclose(mesh.bounds[:, 2], (0, depth), atol=tolerance)):
+        raise ValueError(f"Check thickness and through-hole count in {source}")
+    # Sample just off the mid-plane to avoid coincident groove tessellation edges.
+    section = trimesh.intersections.mesh_plane(mesh, [0, 0, 1], [0, 0, depth / 2 + .03])
+    xy = section[:, :, :2].reshape(-1, 2)
+    distance = np.linalg.norm(xy, axis=1)
+    rim = distance > details["grid_limit_mm"] + tolerance
+    if not rim.any() or np.max(np.abs(distance[rim] - root)) > tolerance:
+        raise ValueError(f"Wrong rim or groove root in {source}")
+    points = xy[~rim]
+    centres = np.round(points / pitch) * pitch
+    measured = set(map(tuple, np.unique(centres, axis=0)))
+    if measured != set(expected) or expected.get((0, 0)) != "m6":
+        raise ValueError(f"Check centred mounting grid in {source}")
+    m6, m3 = (3.25, 1.8) if mode == "3dpr" else (3, 1.5)
+    radii = np.where(np.all(centres % (2 * pitch) == 0, axis=1), m6, m3)
+    if np.max(np.abs(np.linalg.norm(points - centres, axis=1) - radii)) > tolerance:
+        raise ValueError(f"Check hole diameters in {source}")
+
+
+def check_studio():
+    folder = Path("presentation")
+    data = json.loads((folder / "studio.json").read_bytes())
+    inputs = data["inputs"]
+    verify_hash(folder / "wheels.blend", data["scene"])
+    verify_hash(folder / "wheels.png", data["image"])
+    verify_hash(folder / "scripts/wheel_studio.py", inputs["script_sha256"])
+    verify_hash(Path("working_hero.py"), inputs["adapter_sha256"])
+    for model in inputs["models"].values():
+        verify_hash(Path(model["source"]), model["sha256"])
+    with Image.open(folder / "wheels.png") as image:
+        if image.width != inputs["width"]:
+            raise ValueError("Cover image width differs from the Blender job")
+        image.verify()
 
 
 def check_index(folder, expected, **kwargs):
@@ -88,9 +134,12 @@ def main(**kwargs):
             if (not mesh.is_volume or mesh.body_count != part["bodies_per_stl"]
                     or abs(mesh.extents[1] - part["oobb_details"]["outside_mm"]) > 0.05):
                 raise ValueError(f"Check wheel geometry in {source}")
+            if part["oobb_details"].get("centred"):
+                check_grid(mesh, part["oobb_details"], mode, source)
             if not (folder / f"{mode}.scad").stat().st_size:
                 raise ValueError(f"Empty SCAD in {folder}")
     if not part_filter:
+        check_studio()
         check_index(Path("output/main"), expected, **kwargs)
         pages.extend((Path("README.md"), Path("output/main/README.md")))
         pages.extend(Path("navigation_oobb").rglob("README.md"))
@@ -99,7 +148,7 @@ def main(**kwargs):
             raise ValueError("Navigation leaves differ from the active catalogue")
     for page in set(pages):
         for link in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
-            if not link.startswith(("https://", "#")) and not (page.parent / unquote(link)).exists():
+            if not link.startswith(("https://", "#")) and not (page.parent / unquote(link.split("#", 1)[0])).exists():
                 raise ValueError(f"Broken link in {page}: {link}")
     print(f"Validated {len(expected)} designs, {sum(expected.values())} pieces and {len(set(pages))} pages.")
 

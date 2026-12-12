@@ -50,6 +50,21 @@ def join_holes(**kwargs):
                     r2=m3 - slope * 0.2, h=sink + 0.3)
 
 
+def centred_grid(**kwargs):
+    """Generate integer half-pitch offsets from the axle, even on even wheels."""
+    pitch = kwargs.get("pitch", 15)
+    limit = kwargs.get("grid_limit_mm", 12.5)
+    step = pitch / 2
+    count = math.floor(limit / step)
+    for i in range(-count, count + 1):
+        for j in range(-count, count + 1):
+            large = i % 2 == 0 and j % 2 == 0
+            # Clip using print radii for both modes so the pattern stays identical.
+            radius = 3.25 if large else 1.8
+            if math.hypot(i, j) * step + radius <= limit:
+                yield i * step, j * step, "m6" if large else "m3"
+
+
 def get_wheel(thing, **kwargs):
     mode = kwargs.get("mode", "3dpr")
     depth = kwargs.get("depth", 9)
@@ -62,6 +77,8 @@ def get_wheel(thing, **kwargs):
     pitch = kwargs.get("pitch", 15)
     land = kwargs.get("land", 6)
     taper = kwargs.get("taper", 4)
+    centred = kwargs.get("centred", False)
+    groove_root = kwargs.get("groove_root_mm", 2 * radius - groove + 2)
     printing = mode == "3dpr"
 
     def add(shape, pos, typ="negative", **fields):
@@ -81,7 +98,7 @@ def get_wheel(thing, **kwargs):
         seat = 7.55 if printing else 7.5
         bore = 5.775 if printing else 5.75
         width = 5
-    elif bearing or not ring:
+    elif bearing or (not ring and not centred):
         raise ValueError(f"Unsupported bearing {bearing!r}")
 
     for side in ((1, -1) if split else (1,)):
@@ -93,6 +110,10 @@ def get_wheel(thing, **kwargs):
                 r1=radius, r2=radius - taper, h=height - land / 2)
         else:
             add("cylinder", [x, 0, 0], "positive", r=radius, h=height)
+        if centred:
+            for hx, hy, size in centred_grid(**kwargs):
+                add("oobb_hole", [hx, hy, 0], depth=depth, radius_name=size,
+                    native_hole_array=True, mode=mode)
         if bearing:
             shoulder = height - width if roller else (depth - width) / 2
             add("cylinder", [x, 0, -1], r=bore, h=height + 2)
@@ -101,7 +122,7 @@ def get_wheel(thing, **kwargs):
             join_holes(add=add, x0=x, side=side, pitch=pitch, height=height, radius=radius, mode=mode)
         # Cut the rim last so the small bridge tools meet a cylindrical wall.
         if groove and not roller:
-            add("oring", [x, 0, depth / 2], id=radius - groove / 2 + (1 if ring else 0), depth=groove)
+            add("oring", [x, 0, depth / 2], id=groove_root / 2 if ring else radius - groove / 2, depth=groove)
 
 
 def scad_line(item):
@@ -109,6 +130,10 @@ def scad_line(item):
     prefix = f"translate({item['pos']}) "
     if "rot" in item:
         prefix += f"rotate({item['rot']}) "
+    if shape == "oobb_hole":
+        printing = item["mode"] == "3dpr"
+        radius = (3.25 if printing else 3) if item["radius_name"] == "m6" else (1.8 if printing else 1.5)
+        return prefix + f"translate([0,0,-1]) cylinder(h={item['depth'] + 2}, r={radius}, $fn=64);"
     if shape == "oring":
         minor = item["depth"] / 2
         return prefix + f"rotate_extrude() translate([{item['id'] + minor}, 0]) circle(r={minor}, $fn=96);"
@@ -150,4 +175,3 @@ def main(**kwargs):
 
 if __name__ == "__main__":
     main()
-

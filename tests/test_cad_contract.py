@@ -29,7 +29,7 @@ class CadContractTests(unittest.TestCase):
             with TemporaryDirectory() as project, chdir(project):
                 populate.main()
         options=writer.call_args.args[0]
-        self.assertEqual(len(options), 9)
+        self.assertEqual(len(options), 37)
         for option in options:
             self.assertEqual(option['oobb_details']['oobb_type'],option['oobb_type'])
             self.assertTrue(option['oobb_type'])
@@ -47,12 +47,49 @@ class CadContractTests(unittest.TestCase):
             source = Path("working_manual.yaml")
             source.write_text("options:\n- {diameter: 7, depth: 9}\n")
             first = catalogue(filter="7_diameter")
-            self.assertEqual(len(first), 1)
+            self.assertEqual(len(first), 3)
             with source.open("a") as handle:
                 handle.write("- {diameter: 7, depth: 12}\n")
             saved = source.read_bytes()
-            self.assertEqual(len(catalogue(filter="7_diameter")), 2)
+            self.assertEqual(len(catalogue(filter="7_diameter")), 4)
             self.assertEqual(source.read_bytes(), saved)
+
+    def test_bearing_free_pairs_and_ring_stretch(self):
+        from working_oomp_populate import catalogue, plain_wheel
+        from working_scad import centred_grid
+        wheels = catalogue(filter="plain_m6")
+        self.assertEqual(len(wheels), 28)
+        for units in range(2, 16):
+            pair = [w["oobb_details"] for w in wheels.values() if w["oobb_details"]["diameter"] == units]
+            self.assertEqual(len(pair), 2)
+            smooth, grooved = sorted(pair, key=lambda d: d["groove"])
+            for d in pair:
+                self.assertFalse(d["bearing"] or d["roller"] or d["split"])
+                self.assertEqual(d["outside_mm"], units*15-1)
+                self.assertEqual(d["depth"], 6)
+            self.assertEqual(smooth["groove"], 0)
+            self.assertEqual(grooved["groove"], 5.33)
+            self.assertRegex(grooved["oring_type"], r"^3[0-9]{2}$")
+            stretch = 100*(grooved["groove_root_mm"] / grooved["ring_id_mm"] - 1)
+            self.assertTrue(0 < stretch <= 5)
+            self.assertEqual(round(stretch, 2), grooved["stretch_percent"])
+            holes = list(centred_grid(**grooved))
+            self.assertEqual(holes, list(centred_grid(**smooth)))
+            positions = {(x, y): size for x, y, size in holes}
+            self.assertEqual(len(positions), len(holes))
+            self.assertEqual(positions[0, 0], "m6")
+            for x, y, size in holes:
+                self.assertEqual(positions[-y, x], size)
+                self.assertEqual(positions[-x, y], size)
+                self.assertEqual(size, "m6" if x % 15 == y % 15 == 0 else "m3")
+                radius = 3.25 if size == "m6" else 1.8
+                self.assertLessEqual((x*x+y*y)**.5 + radius + 1, grooved["groove_root_mm"]/2)
+            if units == 2:
+                self.assertEqual(grooved["oring_type"], "319")
+                self.assertEqual(set(positions), {(x, y) for x in (-7.5, 0, 7.5) for y in (-7.5, 0, 7.5)})
+                self.assertEqual(list(positions.values()).count("m3"), 8)
+        with self.assertRaises(ValueError):
+            plain_wheel(diameter=2, oring_type="314", ring_id=18.42)
 
     def test_scad_dispatches_type_instead_of_variant_and_skips_disabled(self):
         selected=Mock(side_effect=RuntimeError('selected type'))

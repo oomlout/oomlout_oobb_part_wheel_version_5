@@ -3,6 +3,9 @@
 *.solidcraft binary
 *.3mf binary
 *.png binary
+*.blend binary
+working_hero.py text eol=crlf
+presentation/scripts/wheel_studio.py text eol=crlf
 *.step text eol=lf
 # The native manifest records hashes of these exact Windows build inputs and exports.
 working_scad.py text eol=crlf

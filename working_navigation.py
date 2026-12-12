@@ -9,6 +9,7 @@ from PIL import Image
 import yaml
 
 from working_oomp import records
+from working_scad import centred_grid
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent / "components/print_profiles"))
 from print_project_readmes import render_part_print_summary, catalogue_readme
@@ -65,6 +66,17 @@ def describe(part):
         hardware = "One 606 bearing, four M3 countersunk screws and four M3 nuts. Both wheel halves share one STL."
         fit = ("Set the bearing into one half. Turn the second half over and align each countersink with a hexagonal recess "
                "on the other side. Fit the nuts and screws, then check the wheel turns freely.")
+    elif d.get("centred"):
+        summary = "A one-piece wheel with a centred M6 axle hole and no bearings. "
+        hardware = "One printed wheel and an M6 axle."
+        fit = "Print flat and check the axle clearance."
+        if d["groove"]:
+            ring = f'AS568-{d["oring_type"]}'
+            summary += f"The grooved rim takes an {ring} O-ring."
+            hardware += f' Choose an {ring} ring with a {d["ring_id_mm"]:.2f} mm inside diameter and a {d["groove"]:.2f} mm section.'
+            fit += " Roll the O-ring into the groove without twisting it. Check retention and tyre clearance as the wheel turns."
+        else:
+            summary += "The smooth rim runs directly on its printed surface."
     elif d["oring_type"]:
         summary = "A solid wheel with a circumferential groove sized for a 314 O-ring. The original design has no axle hole."
         hardware = "One printed wheel and one 314 O-ring."
@@ -92,6 +104,17 @@ def part_page(folder, part, leaf):
              f'| Pieces per wheel | {part["copies"] * part["bodies_per_stl"]} |']
     if d["groove"]:
         lines.append(f'| Groove section | {d["groove"]:g} mm |')
+    if d.get("centred"):
+        sizes = [size for x, y, size in centred_grid(**d)]
+        lines += [f'| M6 holes, including axle | {sizes.count("m6")} |',
+                  f'| M3 holes | {sizes.count("m3")} |',
+                  f'| Grid pitch / half pitch | {d["pitch"]:g} / {d["pitch"]/2:g} mm |']
+        if d["groove"]:
+            lines += [f'| O-ring | AS568-{d["oring_type"]} |',
+                      f'| Free inside diameter | {d["ring_id_mm"]:.2f} mm |',
+                      f'| Groove root diameter | {d["groove_root_mm"]:.2f} mm |',
+                      f'| Calculated ID stretch | {d["stretch_percent"]:.2f}% |']
+        lines += ["", f'[Both rims and O-ring sizes]({relative(ROOT, folder)}/#bearing-free-wheels)']
     lines += ["", "Use the [print-adjusted STL](3dpr_solidcraft.stl) for printing. "
               "The [nominal model](true.step) and [nominal views](true_presentation.png) show the design without print allowances.",
               "", "<details>", "<summary>Full OOMP metadata</summary>", "", "```yaml", metadata, "```", "", "</details>",
@@ -102,32 +125,64 @@ def part_page(folder, part, leaf):
 
 
 def root_page(items):
-    folder, part = next(((folder, p) for folder, p in items if p["oobb_details"]["outside_mm"] == 74
-                         and p["oobb_details"]["groove"]), items[0])
-    title = part["name_proper"]
-    path = folder.as_posix()
+    guide = yaml.safe_load(Path("output/main/plates.yaml").read_bytes())
+    pairs = defaultdict(dict)
+    for folder, part in items:
+        d = part["oobb_details"]
+        if d.get("centred"):
+            pairs[d["diameter"]][bool(d["groove"])] = (folder.as_posix(), d)
+    examples = []
+    for folder, part in items:
+        d = part["oobb_details"]
+        if (d["oring_type"] == "314" or (d["split"] and d["diameter"] == 5 and d["groove"])
+                or (d["roller"] and d["outside_mm"] == 29)):
+            path = folder.as_posix()
+            examples.append(f'[![{part["name_proper"]}]({path}/thumbnail.png)]({path}/)')
     lines = ["# OOBB wheels", "",
-             "Printable wheels for the 15 mm OOBB grid and tapered rollers for 20 × 20 mm aluminium extrusion. "
-             "Choose a grooved rim for a round tyre, a plain rim for direct contact or a roller to follow an extrusion.", "",
-             "Ported from [Oomlout’s v4 wheel designs](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_get_items_oobb_wheel.py) "
-             "with the original part IDs.", "", ORIGIN, "", NOTICE, "",
-             f"[![{title} and its print layout]({path}/3dpr_presentation.png)]({path}/)", "",
-             f"[{title}]({path}/) · [Browse all {len(items)} wheels]({INDEX.as_posix()}/)", "",
-             "## Details", "",
-             "The 44 mm and 74 mm wheels use a 606 bearing. The compact 25.25 mm wheel takes the same bearing from one side. "
-             "The 23.75 mm O-ring wheel has a solid centre. For extrusion rollers, choose the bearing size as well as the rim diameter.", "",
-             "Each folder includes editable OpenSCAD and SolidCraft files, STEP models and STLs. "
-             "Run `python action_make_all.py` to rebuild the catalogue. See the [build guide](CAD_BUILDING.md) for setup and checks.", "",
-             "## Parts", "",
-             "The larger wheels print as matched halves. Roller STLs contain a single half, so print two copies. "
-             "The printer projects include the full quantity for one wheel. Supply the bearings, fasteners and tyres separately.", "",
-             "## 3D Print", "",
-             "[Download the combined 3MF](output/main/working.3mf) · [Plate guide](output/main/README.md) · [Printer files](output/main/)", "",
-             "The editable project uses a Bambu Lab P1S, a 0.4 mm nozzle and PLA. Select one plate per design. "
-             "For other printers, use the print-adjusted STL in the part folder.", "",
-             "## Assembly", "",
-             "Open a wheel in the [catalogue](navigation_oobb/oobb/part/wheel/) for its hardware and fitting notes. "
-             "Check the bearing fit and tyre clearance on a test print. These designs have not been physically tested here."]
+             "[![Turquoise OOBB wheels with smooth rims, O-ring tyres and a split bearing wheel](presentation/wheels.png)](presentation/wheels.png)", "",
+             f"[Browse all {len(items)} designs]({INDEX.as_posix()}/) · [Print guide](output/main/README.md) · "
+             "[Editable Blender scene](presentation/wheels.blend) · [Build guide](CAD_BUILDING.md)", "",
+             "## Bearing-free wheels", "",
+             "Choose a **smooth** rim for direct contact or a **grooved** rim for a rubber tyre. "
+             "Both versions are 6 mm thick and share the same mounting holes. "
+             "The M6 grid starts at the axle and repeats every 15 mm, with M3 holes at the intermediate 7.5 mm positions. "
+             "Even sizes keep the grid centred. The smallest wheel has one M6 hole surrounded by eight M3 holes.", "",
+             "Open either rim for its STL, STEP, OpenSCAD and individual printer project. All dimensions below are in millimetres.", "",
+             "| Units | Rim Ø | Smooth | Grooved | O-ring | Free ID | Groove root Ø | ID stretch |",
+             "| ---: | ---: | --- | --- | --- | ---: | ---: | ---: |"]
+    for size, rims in sorted(pairs.items()):
+        smooth, _ = rims[False]
+        grooved, d = rims[True]
+        lines.append(f'| **{size}** | {d["outside_mm"]} | [Smooth]({smooth}/) | [Grooved]({grooved}/) | '
+                     f'AS568-{d["oring_type"]} | {d["ring_id_mm"]:.2f} | {d["groove_root_mm"]:.2f} | {d["stretch_percent"]:.2f}% |')
+    lines += ["", "### Choosing a tyre", "",
+              "The new wheels use the same **5.33 mm** round section as the original AS568-314. "
+              "Match the dash number and the unstretched inside diameter (ID) in the table. "
+              "The rim diameter excludes the tyre. Ring dimensions come from the "
+              "[Parker O-Ring Guide, 2-3xx series](https://www.parker.com/content/dam/Parker-com/Literature/Praedifa/Catalogs/Catalog_O-Ring-Guide_PTD5712-EN.pdf#page=45).", "",
+              "ID stretch is `100 × (groove root diameter / free ID − 1)`. "
+              "The selections use the [Parker O-Ring Handbook](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/ORD-5700.pdf#page=53) "
+              "5% seal stretch guideline as a starting point for tyres. Check retention and rolling clearance on a test print. "
+              "These fits have not been physically tested.", "",
+              "## Bearing wheels, rollers and the original 314", "",
+              "The [full catalogue](" + INDEX.as_posix() + "/) also includes the nine "
+              "[v4 designs](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_get_items_oobb_wheel.py) with their original IDs. "
+              "The 23.75 mm wheel retains its solid centre and original 314 groove. "
+              "The compact 25.25 mm wheel accepts a 606 bearing from one side. "
+              "The 44 and 74 mm bearing wheels print in matched halves. The tapered rollers for 20 × 20 mm extrusion need two copies of the same half.", "",
+              " ".join(examples), "", "## 3D print", "",
+              "The [plate guide](output/main/README.md) lists one plate per design, including all printed pieces. "
+              "The editable projects use a Bambu Lab P1S, a 0.4 mm nozzle and PLA. For other printers, use the print-adjusted STL in each part folder.", ""]
+    links = []
+    for volume in guide["files"]:
+        plates = volume["plates"]
+        first = plates[0]["catalogue_plate"]
+        last = plates[-1]["catalogue_plate"]
+        label = f"Plates {first}–{last}" if first != last else f"Plate {first}"
+        links.append(f'[{label}](output/main/{volume["file"]})')
+    lines += [" · ".join(links), "", "## Rebuild", "",
+              "Run `python action_make_all.py` to regenerate the CAD, print projects, Blender scene and documentation. "
+              "The [build guide](CAD_BUILDING.md) covers setup, editing and verification.", "", NOTICE, "", ORIGIN]
     write_page(Path("."), lines)
 
 

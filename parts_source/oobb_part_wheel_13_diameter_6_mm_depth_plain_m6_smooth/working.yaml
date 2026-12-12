@@ -1,0 +1,36 @@
+bodies_per_stl: 1
+copies: 1
+name_proper: 13 unit smooth wheel (194 mm)
+oobb_details:
+  bearing: ''
+  centred: true
+  depth: 6
+  diameter: 13
+  extra: plain
+  grid_limit_mm: 94.335
+  groove: 0
+  oobb_name: wheel
+  oobb_type: wheel
+  oring_type: ''
+  outside_mm: 194
+  pitch: 15
+  roller: false
+  run_scad: true
+  run_solidcraft: true
+  split: false
+oobb_type: wheel
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 13_diameter
+taxonomy_5: 6_mm_depth
+taxonomy_6: plain_m6
+taxonomy_7: smooth
+taxonomy_8: ''
+taxonomy_9: ''

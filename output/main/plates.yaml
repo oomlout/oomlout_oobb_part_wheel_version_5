@@ -1,10 +1,10 @@
 project: OOBB wheels
 source_paths_relative_to: repository root
 max_plates_per_file: 9
-total_plates: 9
+total_plates: 37
 files:
 - file: working.3mf
-  sha256: 706100e5fb8f94057d49605626831d46dd4a0ef9f88736a7b9e8088808aeea66
+  sha256: 46e38526452428a5d0ec6e9913050c0bc59a1badb03d5c56db21f3487eea107a
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -137,6 +137,384 @@ files:
       filament: 2
     printed_pieces: 2
     notes: Print both copies with the wide faces down.
+- file: working_2.3mf
+  sha256: 289d93a60f71806bc8693da98f55751ef15227c1c0c3d943ef6ba0e884d267d5
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_smooth
+    name: 2 unit smooth wheel (29 mm)
+    source_stls:
+    - parts/oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - a8d0127591c183c19db2d82ced7bc52e365c481f2c844772fc9f082f1252febc
+    objects:
+    - name: 2 unit smooth wheel (29 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_319_oring_type
+    name: 2 unit grooved wheel (29 mm)
+    source_stls:
+    - parts/oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_319_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 787f6d1f22e097fc6a3de6cbb433693c58f5cd7f113536dc8b04c107b9720813
+    objects:
+    - name: 2 unit grooved wheel (29 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth
+    name: 3 unit smooth wheel (44 mm)
+    source_stls:
+    - parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - c656362c838b38e5d840c549278450e7012e052c27275866397cf0e61c69b5e6
+    objects:
+    - name: 3 unit smooth wheel (44 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_326_oring_type
+    name: 3 unit grooved wheel (44 mm)
+    source_stls:
+    - parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_326_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 456b53f3f3290779e3a2fca021232862a77042ed9de8558285942767ecad9688
+    objects:
+    - name: 3 unit grooved wheel (44 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth
+    name: 4 unit smooth wheel (59 mm)
+    source_stls:
+    - parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - f8a57d5dbc74b2967e52e430f4fd1709f9f424b8fdfc4a84468a2e2b184313ac
+    objects:
+    - name: 4 unit smooth wheel (59 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_330_oring_type
+    name: 4 unit grooved wheel (59 mm)
+    source_stls:
+    - parts/oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_330_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - c23e0b112ee4c06aedcda1b6426d044cc8506448fe8cef23bb61dea46631cb61
+    objects:
+    - name: 4 unit grooved wheel (59 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_smooth
+    name: 5 unit smooth wheel (74 mm)
+    source_stls:
+    - parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 699fbb7b4a4418e7c29c37b57bda89c280352cab1b684cdcd12df69026dc1d48
+    objects:
+    - name: 5 unit smooth wheel (74 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+    name: 5 unit grooved wheel (74 mm)
+    source_stls:
+    - parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 0c9f986d1b82bcfe14ce16c9f537e27701f9663bf30a02a8d7abc1901a1dea1b
+    objects:
+    - name: 5 unit grooved wheel (74 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_smooth
+    name: 6 unit smooth wheel (89 mm)
+    source_stls:
+    - parts/oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1c4daf9a1e52c9c1293d077e6adca0a003b3a78268447ea5c149dbba18df9d7d
+    objects:
+    - name: 6 unit smooth wheel (89 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+- file: working_3.3mf
+  sha256: 76d3b1d9cbd4e5c9c475b6fdaac729ef824b256982adf88d6798100022d9c964
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_339_oring_type
+    name: 6 unit grooved wheel (89 mm)
+    source_stls:
+    - parts/oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_339_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 6b5ee0cfa5005b5d6051a51bc0d586f4102e6a5bb205bb910c067212c6156387
+    objects:
+    - name: 6 unit grooved wheel (89 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_smooth
+    name: 7 unit smooth wheel (104 mm)
+    source_stls:
+    - parts/oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 93ed9fa5f689393a4462b916a20795472567a8b4895b24479c2e7487454d23da
+    objects:
+    - name: 7 unit smooth wheel (104 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type
+    name: 7 unit grooved wheel (104 mm)
+    source_stls:
+    - parts/oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 96072e298ad135871b29f819d8a297a997ee53bb2b624a26296202938e0f6efa
+    objects:
+    - name: 7 unit grooved wheel (104 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth
+    name: 8 unit smooth wheel (119 mm)
+    source_stls:
+    - parts/oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 3d48fc89f724128c3ba2fe7bf79f3d0a38dc2bd5360d1842f124bd08fd521477
+    objects:
+    - name: 8 unit smooth wheel (119 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_349_oring_type
+    name: 8 unit grooved wheel (119 mm)
+    source_stls:
+    - parts/oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_349_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - a6507b824fc0fe815af73ac2b437f18742ecf252fd3570c13c60121bed24ad1d
+    objects:
+    - name: 8 unit grooved wheel (119 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_smooth
+    name: 9 unit smooth wheel (134 mm)
+    source_stls:
+    - parts/oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 4e6b2664b5b0f591b927b6b5017973d203a4af216a9d98db6d9787fe676038f1
+    objects:
+    - name: 9 unit smooth wheel (134 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_353_oring_type
+    name: 9 unit grooved wheel (134 mm)
+    source_stls:
+    - parts/oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_353_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 822829141c1c2e1f7d9618fce4344cded036f0880fdfc36a82f76c6f08e8abae
+    objects:
+    - name: 9 unit grooved wheel (134 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_smooth
+    name: 10 unit smooth wheel (149 mm)
+    source_stls:
+    - parts/oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - ce6b3063952fa9f52bc6236ac924d30bfc7522a6a6d1f683845fd72d447de254
+    objects:
+    - name: 10 unit smooth wheel (149 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type
+    name: 10 unit grooved wheel (149 mm)
+    source_stls:
+    - parts/oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 9a2c3f78e2d6c6a93b80854c5fbc9996af1bb3d10dec27c1ab22a22265ea4c4b
+    objects:
+    - name: 10 unit grooved wheel (149 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+- file: working_4.3mf
+  sha256: f700bb8a47119a083d3df2451d312e5b90020d541fd8ccbd65c8df5764265bad
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_smooth
+    name: 11 unit smooth wheel (164 mm)
+    source_stls:
+    - parts/oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 46c37f7606d3c4cfbd7d5d01a578be4a2b0c7b35302281521c099345bde59827
+    objects:
+    - name: 11 unit smooth wheel (164 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type
+    name: 11 unit grooved wheel (164 mm)
+    source_stls:
+    - parts/oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 83ef895476e74af0469d2128deb222784e94a0853738639eae3566a7682f5608
+    objects:
+    - name: 11 unit grooved wheel (164 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_smooth
+    name: 12 unit smooth wheel (179 mm)
+    source_stls:
+    - parts/oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - d476eb85aadb9c1f057e13ae34bac962d1c3a5b6d8be1038c5f2175220dc5eed
+    objects:
+    - name: 12 unit smooth wheel (179 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_364_oring_type
+    name: 12 unit grooved wheel (179 mm)
+    source_stls:
+    - parts/oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_364_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 00db3f2135c60a8926b6eee9dff311d6d84d75300ce4cbb17ff1ae7860001ab0
+    objects:
+    - name: 12 unit grooved wheel (179 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_smooth
+    name: 13 unit smooth wheel (194 mm)
+    source_stls:
+    - parts/oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8e1bace2d69b4a651f2c893b4062a547d4e7de92a2ea48480245b9ee08900566
+    objects:
+    - name: 13 unit smooth wheel (194 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_366_oring_type
+    name: 13 unit grooved wheel (194 mm)
+    source_stls:
+    - parts/oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_366_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 5c1cba8643e4fd6a16f37fcc8f6f5403a4780d465120c15a8bd3751f64ccd901
+    objects:
+    - name: 13 unit grooved wheel (194 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_smooth
+    name: 14 unit smooth wheel (209 mm)
+    source_stls:
+    - parts/oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9b8cdbe6daf1eb234241461c79737d3d61ca7dbb040d3e2c59f2e29ecc12a7bd
+    objects:
+    - name: 14 unit smooth wheel (209 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_369_oring_type
+    name: 14 unit grooved wheel (209 mm)
+    source_stls:
+    - parts/oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_369_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - a201669f6d0a23a55ed8c308efeb979b4370505afc99017e572e21ee5907bef1
+    objects:
+    - name: 14 unit grooved wheel (209 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_smooth
+    name: 15 unit smooth wheel (224 mm)
+    source_stls:
+    - parts/oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl
+    source_sha256:
+    - fb7b22cc792436c5d69e5ce32627d9dfedf3060039e59ed2cbbe4bf3e189bd02
+    objects:
+    - name: 15 unit smooth wheel (224 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down. Keep the supplied offset to clear
+      the P1S exclusion area.
+- file: working_5.3mf
+  sha256: 53caab340c003a30d391ba69cba21effad92e4a33c972706e64a8a701ae60fb9
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_371_oring_type
+    name: 15 unit grooved wheel (224 mm)
+    source_stls:
+    - parts/oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_371_oring_type/3dpr_solidcraft.stl
+    source_sha256:
+    - 155e44dd9bf2720117470e3eb45f00c2b9232aacafada880f38c8642a4cb7660
+    objects:
+    - name: 15 unit grooved wheel (224 mm) · 1
+      filament: 2
+    printed_pieces: 1
+    notes: Print one wheel with the flat face down. Keep the supplied offset to clear
+      the P1S exclusion area.
 makerworld:
   design_type: Original
   model_name: OOBB wheels
@@ -162,6 +540,22 @@ makerworld:
     name: OOBB wheels · 1–9
     description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
+  - file: working_2.3mf
+    name: OOBB wheels · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB wheels · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB wheels · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB wheels · 37
+    description: Catalogue plate 37. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
 format: oobb-print-projects-v1
 scope: catalogue
 template: source_file/print_profiles/default.3mf
@@ -170,7 +564,7 @@ description: One wheel per plate, including both halves of each split wheel or e
   roller.
 slice_validation:
 - file: working.3mf
-  sha256: 706100e5fb8f94057d49605626831d46dd4a0ef9f88736a7b9e8088808aeea66
+  sha256: 46e38526452428a5d0ec6e9913050c0bc59a1badb03d5c56db21f3487eea107a
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -210,7 +604,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6159792
+    gcode_bytes: 6159919
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -218,7 +612,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5989899
+    gcode_bytes: 5989514
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -243,5 +637,245 @@ slice_validation:
     filament_slots:
     - 2
     gcode_bytes: 417237
+    warnings: ''
+    pause_after_mm: []
+- file: working_2.3mf
+  sha256: 289d93a60f71806bc8693da98f55751ef15227c1c0c3d943ef6ba0e884d267d5
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 500513
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 551746
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 956821
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1002306
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2301285
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2976014
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3799435
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3803969
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5621723
+    warnings: ''
+    pause_after_mm: []
+- file: working_3.3mf
+  sha256: 76d3b1d9cbd4e5c9c475b6fdaac729ef824b256982adf88d6798100022d9c964
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 6549587
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 8836087
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 8745080
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 12074858
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 12228796
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 14985361
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 15101722
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 19458803
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 19620163
+    warnings: ''
+    pause_after_mm: []
+- file: working_4.3mf
+  sha256: f700bb8a47119a083d3df2451d312e5b90020d541fd8ccbd65c8df5764265bad
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 23615363
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 23855699
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 26461762
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 26556420
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 31032084
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 18151904
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 32723863
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 21156797
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 38972983
+    warnings: ''
+    pause_after_mm: []
+- file: working_5.3mf
+  sha256: 53caab340c003a30d391ba69cba21effad92e4a33c972706e64a8a701ae60fb9
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 25363135
     warnings: ''
     pause_after_mm: []

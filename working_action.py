@@ -31,6 +31,11 @@ def main(**kwargs):
                     definition["builder"]["path"] = "working_scad.py"
                     file.write_text(json.dumps(definition, indent=2) + "\n", encoding="utf-8")
                     item["sha256"] = sha256(file.read_bytes()).hexdigest()
+            # The default export facets flatten part of the tyre groove at 13 units and up.
+            details = part["oobb_details"]
+            if details.get("centred") and details["groove"] and details["diameter"] >= 13:
+                import working_mesh
+                working_mesh.refine(folder, mode, manifest, **kwargs)
             path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
 

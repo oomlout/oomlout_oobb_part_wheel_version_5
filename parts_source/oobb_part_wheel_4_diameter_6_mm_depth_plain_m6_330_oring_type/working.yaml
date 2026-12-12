@@ -1,0 +1,39 @@
+bodies_per_stl: 1
+copies: 1
+name_proper: 4 unit grooved wheel (59 mm)
+oobb_details:
+  bearing: ''
+  centred: true
+  depth: 6
+  diameter: 4
+  extra: plain
+  grid_limit_mm: 26.5
+  groove: 5.33
+  groove_root_mm: 55
+  oobb_name: wheel
+  oobb_type: wheel
+  oring_type: '330'
+  outside_mm: 59
+  pitch: 15
+  ring_id_mm: 53.34
+  roller: false
+  run_scad: true
+  run_solidcraft: true
+  split: false
+  stretch_percent: 3.11
+oobb_type: wheel
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 4_diameter
+taxonomy_5: 6_mm_depth
+taxonomy_6: plain_m6
+taxonomy_7: 330_oring_type
+taxonomy_8: ''
+taxonomy_9: ''

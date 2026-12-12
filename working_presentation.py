@@ -76,6 +76,9 @@ def sheet(cache, destination, label, size, details):
     draw.text((48, 904), f"STL dimensions    {extent} mm", fill="#243a3b", font=font(26))
     bearing = details["bearing"]
     fit = f"{bearing} bearing" if bearing else "314 O-ring"
+    if details.get("centred"):
+        tyre = f'AS568-{details["oring_type"]}' if details["groove"] else "smooth rim"
+        fit = f"M6 axle    /    {tyre}"
     draw.text((848, 904), f'{details["outside_mm"]:g} mm rim    /    {fit}', fill="#243a3b", font=font(26))
     draw.text((48, 955), "AI-generated CAD illustration. Errors possible.", fill="#616966", font=font(21))
     temporary = destination.with_suffix(".tmp")

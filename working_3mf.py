@@ -16,6 +16,7 @@ from project_summary import SummaryPlate
 def print_plate(folder, part, **kwargs):
     filename = kwargs.get("filename", "3dpr_solidcraft.stl")
     filament = kwargs.get("filament", 2)  # Teal in the shared P1S template.
+    large_centre = kwargs.get("large_centre", (133, 128, 0))
     source = folder / filename
     mesh = trimesh.load_mesh(source)
     bodies = sorted(mesh.split(only_watertight=False), key=lambda body: body.centroid[0])
@@ -34,10 +35,17 @@ def print_plate(folder, part, **kwargs):
         note = "Print the matched pair with the bearing pockets facing up."
     elif details["bearing"]:
         note = "Keep the open bearing seat facing up."
+    # At 224 mm the centred bounding box overlaps the P1S front-left exclusion.
+    # Move the unscaled STL 5 mm right, retaining the normal bed checks.
+    offset = details.get("centred", False) and details["outside_mm"] > 220
+    if offset:
+        pieces[0][1].apply_translation(large_centre)
+        note += " Keep the supplied offset to clear the P1S exclusion area."
     return SummaryPlate(
         part_id=part["id"], name=title, pieces=pieces,
         source_stls=[source.as_posix()], notes=note,
-        filaments=[filament] * len(pieces), keep_layout=details["split"],
+        filaments=[filament] * len(pieces), keep_layout=details["split"] or offset,
+        center_layout=not offset,
     )
 
 

@@ -1,0 +1,257 @@
+<!-- oobb-presentation:start -->
+# 5 unit grooved wheel (74 mm)
+
+AI-generated CAD images and instructions. Errors possible.
+
+## Summary
+
+A one-piece wheel with a centred M6 axle hole and no bearings. The grooved rim takes an AS568-335 O-ring.
+
+[![5 unit grooved wheel (74 mm) in profile and in print orientation](3dpr_presentation.png)](3dpr_presentation.png)
+
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+
+## Details
+
+Full OOMP ID `oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type`
+
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/wheel/) · [Taxonomy leaf](../../navigation_oobb/oobb/part/wheel/5_diameter/6_mm_depth/plain_m6/335_oring_type/part/)
+
+| Dimension | Value |
+| --- | --- |
+| Outside diameter | 74 mm |
+| Nominal wheel depth | 6 mm |
+| Bearing | None |
+| Pieces per wheel | 1 |
+| Groove section | 5.33 mm |
+| M6 holes, including axle | 13 |
+| M3 holes | 48 |
+| Grid pitch / half pitch | 15 / 7.5 mm |
+| O-ring | AS568-335 |
+| Free inside diameter | 69.22 mm |
+| Groove root diameter | 70.67 mm |
+| Calculated ID stretch | 2.09% |
+
+[Both rims and O-ring sizes](../../#bearing-free-wheels)
+
+Use the [print-adjusted STL](3dpr_solidcraft.stl) for printing. The [nominal model](true.step) and [nominal views](true_presentation.png) show the design without print allowances.
+
+<details>
+<summary>Full OOMP metadata</summary>
+
+```yaml
+bip_39_2_word_array:
+- forward
+- relax
+bip_39_2_word_no_space: forwardrelax
+bip_39_2_word_space: forward relax
+bip_39_2_word_underscore: forward_relax
+bip_39_3_word_array:
+- forward
+- relax
+- perfect
+bip_39_3_word_no_space: forwardrelaxperfect
+bip_39_3_word_space: forward relax perfect
+bip_39_3_word_underscore: forward_relax_perfect
+bip_39_full_array:
+- forward
+- relax
+- perfect
+- document
+- depend
+- orphan
+- cargo
+- truly
+- topple
+- manage
+- dentist
+- water
+bip_39_full_no_space: forwardrelaxperfectdocumentdependorphancargotrulytopplemanagedentistwater
+bip_39_full_space: forward relax perfect document depend orphan cargo truly topple
+  manage dentist water
+bip_39_full_underscore: forward_relax_perfect_document_depend_orphan_cargo_truly_topple_manage_dentist_water
+bodies_per_stl: 1
+copies: 1
+directory: parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+id: oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+id_no_class: oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+id_no_size: oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+id_no_type: oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+link_github: https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+link_main: https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+md5: 5bd6a28c2033af3988af4be530dcea7b
+md5_10: 5bd6a28c20
+md5_10_upper: 5BD6A28C20
+md5_5: 5bd6a
+md5_5_upper: 5BD6A
+md5_6: 5bd6a2
+md5_6_alpha: 3l02q
+md5_6_alpha_upper: 3L02Q
+md5_6_upper: 5BD6A2
+name: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 335 Oring Type
+name_no_class: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 335 Oring Type
+name_no_size: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 335 Oring Type
+name_no_type: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 335 Oring Type
+name_proper: 5 unit grooved wheel (74 mm)
+oobb_details:
+  bearing: ''
+  centred: true
+  depth: 6
+  diameter: 5
+  extra: plain
+  grid_limit_mm: 34.335
+  groove: 5.33
+  groove_root_mm: 70.67
+  oobb_name: wheel
+  oobb_type: wheel
+  oring_type: '335'
+  outside_mm: 74
+  pitch: 15
+  ring_id_mm: 69.22
+  roller: false
+  run_scad: true
+  run_solidcraft: true
+  split: false
+  stretch_percent: 2.09
+oobb_type: wheel
+oomp_key: oomp_oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: wheel
+taxonomy_3_capital: Wheel
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wh
+taxonomy_3_length_3: whe
+taxonomy_3_length_4: whee
+taxonomy_3_length_5: wheel
+taxonomy_3_upper: WHEEL
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WH
+taxonomy_3_upper_length_3: WHE
+taxonomy_3_upper_length_4: WHEE
+taxonomy_3_upper_length_5: WHEEL
+taxonomy_4: 5_diameter
+taxonomy_4_capital: 5 Diameter
+taxonomy_4_first_letter: '5'
+taxonomy_4_first_letter_upper: '5'
+taxonomy_4_length_1: '5'
+taxonomy_4_length_2: '5_'
+taxonomy_4_length_3: 5_d
+taxonomy_4_length_4: 5_di
+taxonomy_4_length_5: 5_dia
+taxonomy_4_upper: 5_DIAMETER
+taxonomy_4_upper_length_1: '5'
+taxonomy_4_upper_length_2: '5_'
+taxonomy_4_upper_length_3: 5_D
+taxonomy_4_upper_length_4: 5_DI
+taxonomy_4_upper_length_5: 5_DIA
+taxonomy_5: 6_mm_depth
+taxonomy_5_capital: 6 mm Depth
+taxonomy_5_first_letter: '6'
+taxonomy_5_first_letter_upper: '6'
+taxonomy_5_length_1: '6'
+taxonomy_5_length_2: '6_'
+taxonomy_5_length_3: 6_m
+taxonomy_5_length_4: 6_mm
+taxonomy_5_length_5: 6_mm_
+taxonomy_5_upper: 6_MM_DEPTH
+taxonomy_5_upper_length_1: '6'
+taxonomy_5_upper_length_2: '6_'
+taxonomy_5_upper_length_3: 6_M
+taxonomy_5_upper_length_4: 6_MM
+taxonomy_5_upper_length_5: 6_MM_
+taxonomy_6: plain_m6
+taxonomy_6_capital: Plain M6
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: pl
+taxonomy_6_length_3: pla
+taxonomy_6_length_4: plai
+taxonomy_6_length_5: plain
+taxonomy_6_upper: PLAIN_M6
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PL
+taxonomy_6_upper_length_3: PLA
+taxonomy_6_upper_length_4: PLAI
+taxonomy_6_upper_length_5: PLAIN
+taxonomy_7: 335_oring_type
+taxonomy_7_capital: 335 Oring Type
+taxonomy_7_first_letter: '3'
+taxonomy_7_first_letter_upper: '3'
+taxonomy_7_length_1: '3'
+taxonomy_7_length_2: '33'
+taxonomy_7_length_3: '335'
+taxonomy_7_length_4: '335_'
+taxonomy_7_length_5: 335_o
+taxonomy_7_upper: 335_ORING_TYPE
+taxonomy_7_upper_length_1: '3'
+taxonomy_7_upper_length_2: '33'
+taxonomy_7_upper_length_3: '335'
+taxonomy_7_upper_length_4: '335_'
+taxonomy_7_upper_length_5: 335_O
+taxonomy_8: ''
+taxonomy_9: ''
+```
+
+</details>
+
+## Parts
+
+One printed wheel and an M6 axle. Choose an AS568-335 ring with a 69.22 mm inside diameter and a 5.33 mm section.
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | 5 unit grooved wheel (74 mm) | 1 | Print one wheel with the flat face down. |
+
+[Plate details (YAML)](plates.yaml)
+
+## Assembly
+
+Print flat and check the axle clearance. Roll the O-ring into the groove without twisting it. Check retention and tyre clearance as the wheel turns.
+
+Physical fit has not been tested.
+<!-- oobb-presentation:end -->
