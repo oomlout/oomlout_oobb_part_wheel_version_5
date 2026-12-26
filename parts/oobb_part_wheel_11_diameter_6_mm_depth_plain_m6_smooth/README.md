@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 11 unit smooth wheel (164 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: polemarriagerather
 bip_39_3_word_space: pole marriage rather
 bip_39_3_word_underscore: pole_marriage_rather
+bip_39_4_word_array:
+- pole
+- marriage
+- rather
+- citizen
+bip_39_4_word_no_space: polemarriagerathercitizen
+bip_39_4_word_space: pole marriage rather citizen
+bip_39_4_word_underscore: pole_marriage_rather_citizen
 bip_39_full_array:
 - pole
 - marriage
@@ -81,8 +91,9 @@ md5_10_upper: A7910AC914
 md5_5: a7910
 md5_5_upper: A7910
 md5_6: a7910a
-md5_6_alpha: 6jdhm
-md5_6_alpha_upper: 6JDHM
+md5_6_alpha: 6jdhmp
+md5_6_alpha_legacy: 6jdhm
+md5_6_alpha_upper: 6JDHMP
 md5_6_upper: A7910A
 name: Oobb Part Wheel 11 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 11 Diameter 6 Mm Depth Plain M6 Smooth

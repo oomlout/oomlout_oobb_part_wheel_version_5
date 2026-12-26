@@ -1,0 +1,11 @@
+parent: oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra
+index: 1
+role: lower
+name: Lower half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/39e3fl_1
+  bip: https://oom.lt/bip/fatal_network_story_fall_1
+  md5: https://oom.lt/md5/53929b_1
+  oomp: https://oom.lt/oomp/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra_1

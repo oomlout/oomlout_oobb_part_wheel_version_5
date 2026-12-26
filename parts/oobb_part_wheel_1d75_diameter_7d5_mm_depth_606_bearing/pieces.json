@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing",
+    "index": 1,
+    "role": "body",
+    "name": "Wheel body",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3etmgu_1",
+      "bip": "https://oom.lt/bip/first_long_chronic_busy_1",
+      "md5": "https://oom.lt/md5/577078_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing_1"
+    }
+  }
+]

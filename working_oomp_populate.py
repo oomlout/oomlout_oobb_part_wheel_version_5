@@ -122,43 +122,38 @@ def plain_wheel(**kwargs):
     }
 
 
-def ring_sizes(**kwargs):
-    # Parker O-Ring Guide PTD 5712, AS568 300 series. IDs in mm.
-    # Explicit roots on sizes 2, 3, 4 and 6 give clearance and positive stretch.
-    ddict_sizes = []
-    ddict_sizes.append(dict(diameter=2, oring_type="319", ring_id=26.34, root=27))
-    ddict_sizes.append(dict(diameter=3, oring_type="326", ring_id=40.64, root=41.5))
-    ddict_sizes.append(dict(diameter=4, oring_type="330", ring_id=53.34, root=55))
-    ddict_sizes.append(dict(diameter=5, oring_type="335", ring_id=69.22))
-    ddict_sizes.append(dict(diameter=6, oring_type="339", ring_id=81.92, root=85))
-    ddict_sizes.append(dict(diameter=7, oring_type="344", ring_id=97.79))
-    ddict_sizes.append(dict(diameter=8, oring_type="349", ring_id=113.67))
-    ddict_sizes.append(dict(diameter=9, oring_type="353", ring_id=126.37))
-    ddict_sizes.append(dict(diameter=10, oring_type="358", ring_id=142.24))
-    ddict_sizes.append(dict(diameter=11, oring_type="362", ring_id=158.12))
-    ddict_sizes.append(dict(diameter=12, oring_type="364", ring_id=170.82))
-    ddict_sizes.append(dict(diameter=13, oring_type="366", ring_id=183.52))
-    ddict_sizes.append(dict(diameter=14, oring_type="369", ring_id=202.57))
-    ddict_sizes.append(dict(diameter=15, oring_type="371", ring_id=215.27))
-    return ddict_sizes
-
-
 def catalogue(**kwargs):
     part_filter = kwargs.get("filter", "")
+    source = Path(kwargs.get("root", ROOT)) / "config/part_details"
+    by_plate = {}
+    for path in sorted(source.glob("*/working.yaml")):
+        part = yaml.safe_load(path.read_bytes())
+        number = part.pop("catalogue_plate")
+        identity = build_oomp_id(part).rstrip("_")
+        if identity != path.parent.name or type(number) is not int or number in by_plate:
+            raise ValueError(f"Check the wheel ID and catalogue plate in {path}")
+        details = part["oobb_details"]
+        if (part["taxonomy_4"] != f"{details['diameter']:g}_diameter".replace(".", "d")
+                or part["taxonomy_5"] != f"{details['depth']:g}_mm_depth".replace(".", "d")
+                or bool(details["bearing"]) != bool(part.get("assembly_required"))):
+            raise ValueError(f"Check wheel dimensions and assembly type in {path}")
+        if details.get("centred"):
+            ring = details["oring_type"]
+            if ring:
+                root = details["groove_root_mm"]
+                ratio = root / details["ring_id_mm"]
+                if not (1 < ratio <= 1.05 and round(100*(ratio-1),2)==details["stretch_percent"]):
+                    raise ValueError(f"Check tyre stretch for {identity}")
+        if details["bearing"]:
+            if (part["taxonomy_6"] != details["bearing"] + "_bearing"
+                    or len(details["printed_pieces"]) != part["bodies_per_stl"] * part["copies"]):
+                raise ValueError(f"Check bearing or piece count for {identity}")
+        by_plate[number] = part
+    if not by_plate or sorted(by_plate) != list(range(1, len(by_plate)+1)):
+        raise ValueError("Use one definition per consecutive catalogue plate")
     ddict_parts = []
-    ddict_parts.append(wheel(diameter=1, depth=6, bearing="", oring_type="314"))
-    ddict_parts.append(wheel(diameter=1.75, depth=7.5, bearing="606"))
-    ddict_parts.append(wheel(diameter=3, depth=9, bearing="606"))
-    ddict_parts.append(wheel(diameter=3, depth=9, bearing="606", extra="no_tire"))
-    ddict_parts.append(wheel(diameter=5, depth=9, bearing="606"))
-    ddict_parts.append(wheel(diameter=5, depth=9, bearing="606", extra="no_tire"))
-    ddict_parts.append(wheel(diameter=24, depth=10.2, bearing="696", extra=ROLLER))
-    ddict_parts.append(wheel(diameter=24, depth=15, bearing="606", extra=ROLLER))
-    ddict_parts.append(wheel(diameter=29, depth=15, bearing="606", extra=ROLLER))
-
-    for size in ring_sizes():
-        ddict_parts.append(plain_wheel(**dict(size, oring_type="")))
-        ddict_parts.append(plain_wheel(**size))
+    for number in sorted(by_plate):
+        ddict_parts.append(by_plate[number])
 
     manual = Path("working_manual.yaml")
     if manual.exists():

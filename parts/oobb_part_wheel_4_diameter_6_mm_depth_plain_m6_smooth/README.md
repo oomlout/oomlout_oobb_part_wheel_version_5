@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 4 unit smooth wheel (59 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: ghostshinevalve
 bip_39_3_word_space: ghost shine valve
 bip_39_3_word_underscore: ghost_shine_valve
+bip_39_4_word_array:
+- ghost
+- shine
+- valve
+- mushroom
+bip_39_4_word_no_space: ghostshinevalvemushroom
+bip_39_4_word_space: ghost shine valve mushroom
+bip_39_4_word_underscore: ghost_shine_valve_mushroom
 bip_39_full_array:
 - ghost
 - shine
@@ -81,8 +91,9 @@ md5_10_upper: 6198BFC448
 md5_5: 6198b
 md5_5_upper: 6198B
 md5_6: 6198bf
-md5_6_alpha: 3t39b
-md5_6_alpha_upper: 3T39B
+md5_6_alpha: 3t39bv
+md5_6_alpha_legacy: 3t39b
+md5_6_alpha_upper: 3T39BV
 md5_6_upper: 6198BF
 name: Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 4 Diameter 6 Mm Depth Plain M6 Smooth

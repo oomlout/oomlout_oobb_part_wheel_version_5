@@ -1,0 +1,349 @@
+{
+  "configuration_title": "29 mm roller",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 9,
+    "font_code_pt": 7.5,
+    "font_url_prefix_pt": 6,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 11
+  },
+  "book": {
+    "cover_title": "29 mm roller",
+    "cover_subtitle": "606 bearings   /   20 x 20 mm extrusion",
+    "project_name": "oomlout_oobb_part_wheel_version_5",
+    "detail_heading": "Bearing seat",
+    "detail_caption": "Check that the bearing sits squarely on its shoulder. The inner race must turn without rubbing against the printed lip.",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Take both copies from the plate. Bring the wide flat faces together. The two bearing openings face out.",
+      "Support the halves. Lower one bearing into the upper opening. Apply pressure to the outer race only.",
+      "Hold both halves together and turn them over. Seat the second bearing squarely in the remaining opening.",
+      "Keep both wide faces together on your 6 mm axle. Check that both halves roll freely before mounting on the extrusion.",
+      "Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.",
+      "Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.",
+      "606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting axle is separate.",
+      "The axle and retention hardware depend on your frame. Keep the wide faces together during mounting.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "lower": {
+      "key": "lower",
+      "id": "oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1",
+      "name": "First roller half",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "2ms89r_1",
+      "short_url": "https://oom.lt/a/2ms89r_1",
+      "short_label": "oom.lt/a/2ms89r_1",
+      "links": {
+        "a": "https://oom.lt/a/2ms89r_1",
+        "bip": "https://oom.lt/bip/drop_spy_drastic_release_1",
+        "md5": "https://oom.lt/md5/437a69_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1"
+    },
+    "upper": {
+      "key": "upper",
+      "id": "oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2",
+      "name": "Second roller half",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "2ms89r_2",
+      "short_url": "https://oom.lt/a/2ms89r_2",
+      "short_label": "oom.lt/a/2ms89r_2",
+      "links": {
+        "a": "https://oom.lt/a/2ms89r_2",
+        "bip": "https://oom.lt/bip/drop_spy_drastic_release_2",
+        "md5": "https://oom.lt/md5/437a69_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2"
+    },
+    "bearing": {
+      "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+      "material": "steel",
+      "name": "606 bearing",
+      "quantity": 2,
+      "repo": "oomp_bearing_version_5",
+      "key": "bearing",
+      "md5": "a795a1608c179f5904eb6928596eed7c",
+      "md5_6_alpha": "6jee9a",
+      "short_url": "https://oom.lt/a/6jee9a",
+      "short_label": "oom.lt/a/6jee9a",
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth"
+    }
+  },
+  "steps": [
+    {
+      "action": "Take both copies from the plate. Bring the wide flat faces together. The two bearing openings face out.",
+      "add": [
+        "lower",
+        "upper"
+      ],
+      "eye": [
+        1,
+        -1.5,
+        0.8
+      ],
+      "move": {
+        "upper": [
+          0,
+          0,
+          8
+        ]
+      },
+      "title": "Match the faces",
+      "key": "step_01",
+      "loose_parts": {
+        "lower": 1,
+        "upper": 1
+      },
+      "cumulative": [
+        "lower",
+        "upper"
+      ]
+    },
+    {
+      "action": "Support the halves. Lower one bearing into the upper opening. Apply pressure to the outer race only.",
+      "add": [
+        "bearing_1"
+      ],
+      "move": {
+        "bearing_1": [
+          0,
+          0,
+          8
+        ]
+      },
+      "title": "First bearing",
+      "key": "step_02",
+      "loose_parts": {
+        "bearing": 1
+      },
+      "cumulative": [
+        "lower",
+        "upper",
+        "bearing_1"
+      ]
+    },
+    {
+      "action": "Hold both halves together and turn them over. Seat the second bearing squarely in the remaining opening.",
+      "add": [
+        "bearing_2"
+      ],
+      "eye": [
+        1,
+        -1.45,
+        -1.2
+      ],
+      "move": {
+        "bearing_2": [
+          0,
+          0,
+          -8
+        ]
+      },
+      "title": "Second bearing",
+      "key": "step_03",
+      "loose_parts": {
+        "bearing": 1
+      },
+      "cumulative": [
+        "lower",
+        "upper",
+        "bearing_1",
+        "bearing_2"
+      ]
+    },
+    {
+      "action": "Keep both wide faces together on your 6 mm axle. Check that both halves roll freely before mounting on the extrusion.",
+      "add": [],
+      "eye": [
+        1,
+        -1.5,
+        0.3
+      ],
+      "move": {},
+      "title": "Check alignment",
+      "key": "step_04",
+      "loose_parts": {},
+      "cumulative": [
+        "lower",
+        "upper",
+        "bearing_1",
+        "bearing_2"
+      ]
+    }
+  ],
+  "placements": {
+    "lower": [
+      "lower",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "upper": [
+      "upper",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "bearing_1": [
+      "bearing",
+      [
+        0,
+        0,
+        1.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "bearing_2": [
+      "bearing",
+      [
+        0,
+        0,
+        -1.5
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "lower",
+    "upper"
+  ],
+  "physical_item_count": 4,
+  "print_layout_sha256": "d67ce23c6d165f2cf6537f8264dc5ef3ab240db2dbe28bd33efdf9ac2a76d2c0",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "lower",
+        "id": "oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1",
+        "name": "First roller half",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "2ms89r_1",
+        "short_url": "https://oom.lt/a/2ms89r_1",
+        "short_label": "oom.lt/a/2ms89r_1",
+        "links": {
+          "a": "https://oom.lt/a/2ms89r_1",
+          "bip": "https://oom.lt/bip/drop_spy_drastic_release_1",
+          "md5": "https://oom.lt/md5/437a69_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1"
+      },
+      {
+        "key": "upper",
+        "id": "oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2",
+        "name": "Second roller half",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "2ms89r_2",
+        "short_url": "https://oom.lt/a/2ms89r_2",
+        "short_label": "oom.lt/a/2ms89r_2",
+        "links": {
+          "a": "https://oom.lt/a/2ms89r_2",
+          "bip": "https://oom.lt/bip/drop_spy_drastic_release_2",
+          "md5": "https://oom.lt/md5/437a69_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+        "material": "steel",
+        "name": "606 bearing",
+        "quantity": 2,
+        "repo": "oomp_bearing_version_5",
+        "key": "bearing",
+        "md5": "a795a1608c179f5904eb6928596eed7c",
+        "md5_6_alpha": "6jee9a",
+        "short_url": "https://oom.lt/a/6jee9a",
+        "short_label": "oom.lt/a/6jee9a",
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

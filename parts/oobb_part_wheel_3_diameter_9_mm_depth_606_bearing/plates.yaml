@@ -11,9 +11,11 @@ files:
     part_id: oobb_part_wheel_3_diameter_9_mm_depth_606_bearing
     name: 44 mm grooved wheel
     source_stls:
-    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/part_1/3dpr.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/part_2/3dpr.stl
     source_sha256:
-    - 9bf5749d888f54c37b196f70b989990219f061b783f319329fe1cda1077025da
+    - f68615cf47bc562a9f235091bba54d7617ef1ca8ff2be49e1ab9cf9d493b4a00
+    - f97b3ee32045cf2ebc9422d9845ee4f81b0675ece369d1352f92aaa5df23bb3f
     objects:
     - name: 44 mm grooved wheel · 1
       filament: 2

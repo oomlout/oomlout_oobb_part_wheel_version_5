@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 11 unit grooved wheel (164 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: desertunusualwisdom
 bip_39_3_word_space: desert unusual wisdom
 bip_39_3_word_underscore: desert_unusual_wisdom
+bip_39_4_word_array:
+- desert
+- unusual
+- wisdom
+- employ
+bip_39_4_word_no_space: desertunusualwisdomemploy
+bip_39_4_word_space: desert unusual wisdom employ
+bip_39_4_word_underscore: desert_unusual_wisdom_employ
 bip_39_full_array:
 - desert
 - unusual
@@ -86,8 +96,9 @@ md5_10_upper: 3BBDCBF124
 md5_5: 3bbdc
 md5_5_upper: 3BBDC
 md5_6: 3bbdcb
-md5_6_alpha: 2bwzv
-md5_6_alpha_upper: 2BWZV
+md5_6_alpha: 2bwzvb
+md5_6_alpha_legacy: 2bwzv
+md5_6_alpha_upper: 2BWZVB
 md5_6_upper: 3BBDCB
 name: Oobb Part Wheel 11 Diameter 6 Mm Depth Plain M6 362 Oring Type
 name_no_class: Oobb Part Wheel 11 Diameter 6 Mm Depth Plain M6 362 Oring Type

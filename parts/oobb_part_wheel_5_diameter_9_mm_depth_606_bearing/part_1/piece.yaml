@@ -1,0 +1,11 @@
+parent: oobb_part_wheel_5_diameter_9_mm_depth_606_bearing
+index: 1
+role: lower
+name: Lower half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9j7uyh_1
+  bip: https://oom.lt/bip/violin_rough_online_pledge_1
+  md5: https://oom.lt/md5/f4578a_1
+  oomp: https://oom.lt/oomp/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_1

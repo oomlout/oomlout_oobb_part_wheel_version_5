@@ -11,9 +11,11 @@ files:
     part_id: oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra
     name: 44 mm plain wheel
     source_stls:
-    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2/3dpr.stl
     source_sha256:
-    - 9e8bd181568562ff94e5cf4374dee6c3cf11ee9e8a2c6e7a6ce45d6c8d7e7a7a
+    - 7ab18022bb77080e01b451ae28e4c3055a0643b011a70a01b9765276ff1dec6f
+    - 2d987355ca8c58a04a674f6a9867e137821f2a55af56803dea070355dd30d97f
     objects:
     - name: 44 mm plain wheel · 1
       filament: 2

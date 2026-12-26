@@ -1,0 +1,241 @@
+{
+  "configuration_title": "25.25 mm wheel",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 9,
+    "font_code_pt": 7.5,
+    "font_url_prefix_pt": 6,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 11
+  },
+  "book": {
+    "cover_title": "25.25 mm wheel",
+    "cover_subtitle": "606 bearing   /   6 mm axle",
+    "project_name": "oomlout_oobb_part_wheel_version_5",
+    "detail_heading": "Bearing seat",
+    "detail_caption": "Check that the bearing sits squarely on its shoulder. The inner race must turn without rubbing against the printed lip.",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Put the flat print on a level surface. The larger central opening faces up. Check the retaining shoulder below it.",
+      "Lower the 606 bearing squarely into the opening. Press only on the outer race. Stop at the shoulder.",
+      "Turn the wheel over. Check the inner race clears the lip and rotates freely. Test on your 6 mm axle.",
+      "Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.",
+      "Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.",
+      "606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting axle is separate.",
+      "The optional 5 mm round tyre is separate. Measured groove root diameter 20.25 mm. Check retention before use.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "body": {
+      "key": "body",
+      "id": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/part_1",
+      "name": "Wheel body",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "3etmgu_1",
+      "short_url": "https://oom.lt/a/3etmgu_1",
+      "short_label": "oom.lt/a/3etmgu_1",
+      "links": {
+        "a": "https://oom.lt/a/3etmgu_1",
+        "bip": "https://oom.lt/bip/first_long_chronic_busy_1",
+        "md5": "https://oom.lt/md5/577078_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/part_1"
+    },
+    "bearing": {
+      "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+      "material": "steel",
+      "name": "606 bearing",
+      "quantity": 1,
+      "repo": "oomp_bearing_version_5",
+      "key": "bearing",
+      "md5": "a795a1608c179f5904eb6928596eed7c",
+      "md5_6_alpha": "6jee9a",
+      "short_url": "https://oom.lt/a/6jee9a",
+      "short_label": "oom.lt/a/6jee9a",
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth"
+    }
+  },
+  "steps": [
+    {
+      "action": "Put the flat print on a level surface. The larger central opening faces up. Check the retaining shoulder below it.",
+      "add": [
+        "body"
+      ],
+      "move": {},
+      "title": "Find the pocket",
+      "key": "step_01",
+      "loose_parts": {
+        "body": 1
+      },
+      "cumulative": [
+        "body"
+      ]
+    },
+    {
+      "action": "Lower the 606 bearing squarely into the opening. Press only on the outer race. Stop at the shoulder.",
+      "add": [
+        "bearing"
+      ],
+      "move": {
+        "bearing": [
+          0,
+          0,
+          9
+        ]
+      },
+      "title": "Seat the bearing",
+      "key": "step_02",
+      "loose_parts": {
+        "bearing": 1
+      },
+      "cumulative": [
+        "body",
+        "bearing"
+      ]
+    },
+    {
+      "action": "Turn the wheel over. Check the inner race clears the lip and rotates freely. Test on your 6 mm axle.",
+      "add": [],
+      "eye": [
+        0.4,
+        -1.45,
+        -1.6
+      ],
+      "move": {},
+      "title": "Check the inner race",
+      "key": "step_03",
+      "loose_parts": {},
+      "cumulative": [
+        "body",
+        "bearing"
+      ]
+    }
+  ],
+  "placements": {
+    "body": [
+      "body",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "bearing": [
+      "bearing",
+      [
+        0,
+        0,
+        0.75
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "body"
+  ],
+  "physical_item_count": 2,
+  "print_layout_sha256": "eb209b2586aa65a7b82d45f03a0c564715594376c96f66755722e996f54a8039",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "body",
+        "id": "oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/part_1",
+        "name": "Wheel body",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "3etmgu_1",
+        "short_url": "https://oom.lt/a/3etmgu_1",
+        "short_label": "oom.lt/a/3etmgu_1",
+        "links": {
+          "a": "https://oom.lt/a/3etmgu_1",
+          "bip": "https://oom.lt/bip/first_long_chronic_busy_1",
+          "md5": "https://oom.lt/md5/577078_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/part_1"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+        "material": "steel",
+        "name": "606 bearing",
+        "quantity": 1,
+        "repo": "oomp_bearing_version_5",
+        "key": "bearing",
+        "md5": "a795a1608c179f5904eb6928596eed7c",
+        "md5_6_alpha": "6jee9a",
+        "short_url": "https://oom.lt/a/6jee9a",
+        "short_label": "oom.lt/a/6jee9a",
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 4
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

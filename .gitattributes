@@ -4,6 +4,11 @@
 *.3mf binary
 *.png binary
 *.blend binary
+*.pdf binary
+*.glb binary
+parts/*/assembly/*.html -text whitespace=cr-at-eol
+parts/*/part_*/*.scad -text
+parts/*/3dpr_*.scad -text
 working_hero.py text eol=crlf
 presentation/scripts/wheel_studio.py text eol=crlf
 *.step text eol=lf

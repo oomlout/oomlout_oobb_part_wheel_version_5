@@ -1,0 +1,175 @@
+catalogue_plate: 5
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 5_diameter
+taxonomy_5: 9_mm_depth
+taxonomy_6: 606_bearing
+taxonomy_7: ''
+oobb_type: wheel
+oobb_details:
+  oobb_type: wheel
+  oobb_name: wheel
+  run_scad: true
+  run_solidcraft: true
+  diameter: 5
+  outside_mm: 74
+  depth: 9
+  bearing: '606'
+  extra: ''
+  oring_type: ''
+  pitch: 15
+  groove: 5
+  split: true
+  roller: false
+  printed_pieces:
+  - index: 1
+    role: lower
+    name: Lower half
+    centre_x_mm: 0
+    slot: 2
+    plate: 1
+  - index: 2
+    role: upper
+    name: Upper half
+    centre_x_mm: 90
+    slot: 2
+    plate: 1
+name_proper: 74 mm grooved wheel
+bodies_per_stl: 2
+copies: 1
+taxonomy_8: ''
+taxonomy_9: ''
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+assembly_required: true
+cut_stock: false
+fit:
+  bearing_od: 17
+  bearing_id: 6
+  bearing_width: 6
+  shoulder: 1.5
+  seat_diameter: 17.15
+  opening_diameter: 14.575
+  evidence: Production mesh sections, working_scad.get_wheel and OOMP display models. All dimensions in mm.
+  screw_length: 10
+  head_recess: 0.45
+  nut_depth: 2.5
+  nut_thickness: 2.4
+  head_radius: 3
+  nut_across_flats: 5.5
+  printed_bore: 3.6
+  countersink_radius: 3.6
+  nut_corner_radius: 3.462
+  countersink_depth: 1.9
+guide:
+  title: 74 mm split wheel
+  subtitle: 606 bearing   /   Grooved rim
+  notes:
+  - Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.
+  - Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.
+  - 606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting axle is separate.
+  - The proposed M3 x 10 mm screws leave about 1.5 mm of exposed tip on each side. Allow space for these tips.
+  - The optional 5 mm round tyre is separate. Measured groove root diameter 69 mm. Check retention before use.
+  hardware:
+    bearing:
+      id: hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth
+      repo: oomp_bearing_version_5
+      name: 606 bearing
+      quantity: 1
+      material: steel
+    screw:
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length
+      repo: oomp_hardware_screw_version_5
+      name: M3 x 10 mm countersunk screw
+      quantity: 4
+      material: steel
+    nut:
+      id: hardware_nut_m3
+      repo: oomp_hardware_bolt_version_5
+      name: M3 hex nut
+      quantity: 4
+      material: steel
+  steps:
+  - title: Seat the 606 bearing
+    action: Lay the left print pocket up. Check the shoulder. Lower the bearing squarely into the central recess.
+    add:
+    - lower
+    - bearing
+    move:
+      bearing:
+      - 0
+      - 0
+      - 10
+  - title: Match the halves
+    action: Flip the right print over. Align its round countersinks with the hex pockets underneath. Close
+      the halves around the bearing.
+    add:
+    - upper
+    move:
+      upper:
+      - 0
+      - 0
+      - 14
+  - title: First pair
+    action: Start two screws in the countersinks on the upper face. Hold the matching nuts in the hex pockets
+      below. Leave both loose.
+    add:
+    - screw_1
+    - screw_2
+    - nut_1
+    - nut_2
+    move:
+      screw_1:
+      - 0
+      - 0
+      - 8
+      screw_2:
+      - 0
+      - 0
+      - 8
+      nut_1:
+      - 0
+      - 0
+      - -5
+      nut_2:
+      - 0
+      - 0
+      - -5
+    eye:
+    - 0.65
+    - -1.45
+    - 1.5
+  - title: Reverse pair
+    action: Turn the wheel over. Fit the other two screws and nuts in reverse. Tighten all four evenly. Check
+      the inner race turns freely.
+    add:
+    - screw_3
+    - screw_4
+    - nut_3
+    - nut_4
+    move:
+      screw_3:
+      - 0
+      - 0
+      - -8
+      screw_4:
+      - 0
+      - 0
+      - -8
+      nut_3:
+      - 0
+      - 0
+      - 5
+      nut_4:
+      - 0
+      - 0
+      - 5
+    eye:
+    - 0.65
+    - -1.45
+    - -1.5

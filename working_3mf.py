@@ -3,9 +3,8 @@ import argparse
 from pathlib import Path
 import sys
 
-import trimesh
-
 from working_oomp import records
+from working_pieces import stations, local_mesh
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
@@ -18,19 +17,23 @@ def print_plate(folder, part, **kwargs):
     filament = kwargs.get("filament", 2)  # Teal in the shared P1S template.
     large_centre = kwargs.get("large_centre", (133, 128, 0))
     source = folder / filename
-    mesh = trimesh.load_mesh(source)
-    bodies = sorted(mesh.split(only_watertight=False), key=lambda body: body.centroid[0])
-    if len(bodies) != part["bodies_per_stl"] or not all(body.is_volume for body in bodies):
-        raise ValueError(f"Unexpected body count or open mesh in {source}")
     title = part["name_proper"]
     details = part["oobb_details"]
     pieces = []
-    for _ in range(part["copies"]):
-        for body in bodies:
-            pieces.append((f"{title} · {len(pieces) + 1}", body.copy()))
+    sources = []
+    for spec, body in stations(folder, part, filename=filename):
+        path = source
+        if spec:
+            path = folder / f"part_{spec['index']}" / "3dpr.stl"
+            if local_mesh(spec, body).export(file_type="stl") != path.read_bytes():
+                raise ValueError(f"Stale wheel piece {path}")
+        sources.append(path.as_posix())
+        pieces.append((f"{title} · {len(pieces) + 1}", body))
     note = "Print one wheel with the flat face down."
     if details["roller"]:
         note = "Print both copies with the wide faces down."
+        if part.get("fit", {}).get("first_layer_mm"):
+            note = "Use bearing_shoulder.3mf from this design. The standard 0.2 mm first layer omits both 696 bearing lips."
     elif details["split"]:
         note = "Print the matched pair with the bearing pockets facing up."
     elif details["bearing"]:
@@ -43,7 +46,7 @@ def print_plate(folder, part, **kwargs):
         note += " Keep the supplied offset to clear the P1S exclusion area."
     return SummaryPlate(
         part_id=part["id"], name=title, pieces=pieces,
-        source_stls=[source.as_posix()], notes=note,
+        source_stls=sources, notes=note,
         filaments=[filament] * len(pieces), keep_layout=details["split"] or offset,
         center_layout=not offset,
     )
@@ -63,6 +66,10 @@ def main(**kwargs):
     )
     if slice_profiles:
         slice_print_projects(indexes)
+    from working_shoulder import publish
+    for folder, part in records(filter=part_filter):
+        if part.get("fit", {}).get("first_layer_mm"):
+            publish(folder, part, **kwargs)
     return indexes
 
 

@@ -1,0 +1,547 @@
+{
+  "configuration_title": "44 mm split wheel",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 9,
+    "font_code_pt": 7.5,
+    "font_url_prefix_pt": 6,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 11
+  },
+  "book": {
+    "cover_title": "44 mm split wheel",
+    "cover_subtitle": "606 bearing   /   Plain rim",
+    "project_name": "oomlout_oobb_part_wheel_version_5",
+    "detail_heading": "Fasteners at the hub",
+    "detail_caption": "Two screw heads and two nuts are visible on each side. Check that every nut sits flat in its hexagonal pocket.",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Lay the left print pocket up. Check the shoulder. Lower the bearing squarely into the central recess.",
+      "Flip the right print over. Align its round countersinks with the hex pockets underneath. Close the halves around the bearing.",
+      "Start two screws in the countersinks on the upper face. Hold the matching nuts in the hex pockets below. Leave both loose.",
+      "Turn the wheel over. Fit the other two screws and nuts in reverse. Tighten all four evenly. Check the inner race turns freely.",
+      "Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.",
+      "Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.",
+      "606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting axle is separate.",
+      "The proposed M3 x 10 mm screws leave about 1.5 mm of exposed tip on each side. Allow space for these tips.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "lower": {
+      "key": "lower",
+      "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1",
+      "name": "Lower half",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "39e3fl_1",
+      "short_url": "https://oom.lt/a/39e3fl_1",
+      "short_label": "oom.lt/a/39e3fl_1",
+      "links": {
+        "a": "https://oom.lt/a/39e3fl_1",
+        "bip": "https://oom.lt/bip/fatal_network_story_fall_1",
+        "md5": "https://oom.lt/md5/53929b_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1"
+    },
+    "upper": {
+      "key": "upper",
+      "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2",
+      "name": "Upper half",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "39e3fl_2",
+      "short_url": "https://oom.lt/a/39e3fl_2",
+      "short_label": "oom.lt/a/39e3fl_2",
+      "links": {
+        "a": "https://oom.lt/a/39e3fl_2",
+        "bip": "https://oom.lt/bip/fatal_network_story_fall_2",
+        "md5": "https://oom.lt/md5/53929b_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2"
+    },
+    "bearing": {
+      "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+      "material": "steel",
+      "name": "606 bearing",
+      "quantity": 1,
+      "repo": "oomp_bearing_version_5",
+      "key": "bearing",
+      "md5": "a795a1608c179f5904eb6928596eed7c",
+      "md5_6_alpha": "6jee9a",
+      "short_url": "https://oom.lt/a/6jee9a",
+      "short_label": "oom.lt/a/6jee9a",
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth"
+    },
+    "nut": {
+      "id": "hardware_nut_m3",
+      "material": "steel",
+      "name": "M3 hex nut",
+      "quantity": 4,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "nut",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "screw": {
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+      "material": "steel",
+      "name": "M3 x 10 mm countersunk screw",
+      "quantity": 4,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "ff9e24a040b52a97221b37f042e67107",
+      "md5_6_alpha": "9z21wl",
+      "short_url": "https://oom.lt/a/9z21wl",
+      "short_label": "oom.lt/a/9z21wl",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Lay the left print pocket up. Check the shoulder. Lower the bearing squarely into the central recess.",
+      "add": [
+        "lower",
+        "bearing"
+      ],
+      "move": {
+        "bearing": [
+          0,
+          0,
+          10
+        ]
+      },
+      "title": "Seat the 606 bearing",
+      "key": "step_01",
+      "loose_parts": {
+        "lower": 1,
+        "bearing": 1
+      },
+      "cumulative": [
+        "lower",
+        "bearing"
+      ]
+    },
+    {
+      "action": "Flip the right print over. Align its round countersinks with the hex pockets underneath. Close the halves around the bearing.",
+      "add": [
+        "upper"
+      ],
+      "move": {
+        "upper": [
+          0,
+          0,
+          14
+        ]
+      },
+      "title": "Match the halves",
+      "key": "step_02",
+      "loose_parts": {
+        "upper": 1
+      },
+      "cumulative": [
+        "lower",
+        "bearing",
+        "upper"
+      ]
+    },
+    {
+      "action": "Start two screws in the countersinks on the upper face. Hold the matching nuts in the hex pockets below. Leave both loose.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "nut_1",
+        "nut_2"
+      ],
+      "eye": [
+        0.65,
+        -1.45,
+        1.5
+      ],
+      "move": {
+        "nut_1": [
+          0,
+          0,
+          -5
+        ],
+        "nut_2": [
+          0,
+          0,
+          -5
+        ],
+        "screw_1": [
+          0,
+          0,
+          8
+        ],
+        "screw_2": [
+          0,
+          0,
+          8
+        ]
+      },
+      "title": "First pair",
+      "key": "step_03",
+      "loose_parts": {
+        "screw": 2,
+        "nut": 2
+      },
+      "cumulative": [
+        "lower",
+        "bearing",
+        "upper",
+        "screw_1",
+        "screw_2",
+        "nut_1",
+        "nut_2"
+      ],
+      "detail_image": "step_03_detail"
+    },
+    {
+      "action": "Turn the wheel over. Fit the other two screws and nuts in reverse. Tighten all four evenly. Check the inner race turns freely.",
+      "add": [
+        "screw_3",
+        "screw_4",
+        "nut_3",
+        "nut_4"
+      ],
+      "eye": [
+        0.65,
+        -1.45,
+        -1.5
+      ],
+      "move": {
+        "nut_3": [
+          0,
+          0,
+          5
+        ],
+        "nut_4": [
+          0,
+          0,
+          5
+        ],
+        "screw_3": [
+          0,
+          0,
+          -8
+        ],
+        "screw_4": [
+          0,
+          0,
+          -8
+        ]
+      },
+      "title": "Reverse pair",
+      "key": "step_04",
+      "loose_parts": {
+        "screw": 2,
+        "nut": 2
+      },
+      "cumulative": [
+        "lower",
+        "bearing",
+        "upper",
+        "screw_1",
+        "screw_2",
+        "nut_1",
+        "nut_2",
+        "screw_3",
+        "screw_4",
+        "nut_3",
+        "nut_4"
+      ],
+      "detail_image": "step_04_detail"
+    }
+  ],
+  "placements": {
+    "lower": [
+      "lower",
+      [
+        0,
+        0,
+        -4.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "upper": [
+      "upper",
+      [
+        0,
+        0,
+        4.5
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "bearing": [
+      "bearing",
+      [
+        0,
+        0,
+        -3.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        15,
+        7.5,
+        -5.95
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_1": [
+      "nut",
+      [
+        15,
+        7.5,
+        -4.4
+      ],
+      [
+        0,
+        0,
+        30
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        -15,
+        -7.5,
+        -5.95
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_2": [
+      "nut",
+      [
+        -15,
+        -7.5,
+        -4.4
+      ],
+      [
+        0,
+        0,
+        30
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        7.5,
+        -15,
+        5.95
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "nut_3": [
+      "nut",
+      [
+        7.5,
+        -15,
+        4.4
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        -7.5,
+        15,
+        5.95
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "nut_4": [
+      "nut",
+      [
+        -7.5,
+        15,
+        4.4
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "lower",
+    "upper"
+  ],
+  "physical_item_count": 11,
+  "print_layout_sha256": "9e8bd181568562ff94e5cf4374dee6c3cf11ee9e8a2c6e7a6ce45d6c8d7e7a7a",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "lower",
+        "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1",
+        "name": "Lower half",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "39e3fl_1",
+        "short_url": "https://oom.lt/a/39e3fl_1",
+        "short_label": "oom.lt/a/39e3fl_1",
+        "links": {
+          "a": "https://oom.lt/a/39e3fl_1",
+          "bip": "https://oom.lt/bip/fatal_network_story_fall_1",
+          "md5": "https://oom.lt/md5/53929b_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1"
+      },
+      {
+        "key": "upper",
+        "id": "oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2",
+        "name": "Upper half",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "39e3fl_2",
+        "short_url": "https://oom.lt/a/39e3fl_2",
+        "short_label": "oom.lt/a/39e3fl_2",
+        "links": {
+          "a": "https://oom.lt/a/39e3fl_2",
+          "bip": "https://oom.lt/bip/fatal_network_story_fall_2",
+          "md5": "https://oom.lt/md5/53929b_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/tree/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+        "material": "steel",
+        "name": "606 bearing",
+        "quantity": 1,
+        "repo": "oomp_bearing_version_5",
+        "key": "bearing",
+        "md5": "a795a1608c179f5904eb6928596eed7c",
+        "md5_6_alpha": "6jee9a",
+        "short_url": "https://oom.lt/a/6jee9a",
+        "short_label": "oom.lt/a/6jee9a",
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth"
+      },
+      {
+        "id": "hardware_nut_m3",
+        "material": "steel",
+        "name": "M3 hex nut",
+        "quantity": 4,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "nut",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+      },
+      {
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "material": "steel",
+        "name": "M3 x 10 mm countersunk screw",
+        "quantity": 4,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "ff9e24a040b52a97221b37f042e67107",
+        "md5_6_alpha": "9z21wl",
+        "short_url": "https://oom.lt/a/9z21wl",
+        "short_label": "oom.lt/a/9z21wl",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

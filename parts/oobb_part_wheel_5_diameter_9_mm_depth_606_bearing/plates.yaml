@@ -11,9 +11,11 @@ files:
     part_id: oobb_part_wheel_5_diameter_9_mm_depth_606_bearing
     name: 74 mm grooved wheel
     source_stls:
-    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/part_1/3dpr.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/part_2/3dpr.stl
     source_sha256:
-    - fce0c7004e78d0a4e9dd881565fc905f439461721ebe0dfb421590cfb230631a
+    - 07edac4dbda1362fcae919d2c86825c4cce81eba941d905c04f0666261aff828
+    - f2b8843b5367b57b4e22c84f1135f12b628b690e3a515d4b2f38e957ff4fbc7a
     objects:
     - name: 74 mm grooved wheel · 1
       filament: 2
@@ -52,6 +54,6 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6159440
+    gcode_bytes: 6159571
     warnings: ''
     pause_after_mm: []

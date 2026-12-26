@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 10 unit smooth wheel (149 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: coachbiologydish
 bip_39_3_word_space: coach biology dish
 bip_39_3_word_underscore: coach_biology_dish
+bip_39_4_word_array:
+- coach
+- biology
+- dish
+- issue
+bip_39_4_word_no_space: coachbiologydishissue
+bip_39_4_word_space: coach biology dish issue
+bip_39_4_word_underscore: coach_biology_dish_issue
 bip_39_full_array:
 - coach
 - biology
@@ -81,8 +91,9 @@ md5_10_upper: 2CA2CCFCBB
 md5_5: 2ca2c
 md5_5_upper: 2CA2C
 md5_6: 2ca2cc
-md5_6_alpha: 1qp58
-md5_6_alpha_upper: 1QP58
+md5_6_alpha: 1qp58n
+md5_6_alpha_legacy: 1qp58
+md5_6_alpha_upper: 1QP58N
 md5_6_upper: 2CA2CC
 name: Oobb Part Wheel 10 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 10 Diameter 6 Mm Depth Plain M6 Smooth

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "body": "d677aea6915b3949577cd8d3ab3c091275530a4de1f33aec94df08ed29d12410",
+    "bearing": "e762c91bd69b0d254ea36be69033d8405f5e36cb55896930918bcfd695f81c95"
+  },
+  "shoulder_mm": 0.75,
+  "diametral_clearance_mm": 0.15,
+  "scope": "CAD only. Test bearing retention, rotation and printed tolerances on the actual assembly.",
+  "overlap_mm3": {
+    "body_bearing": 0.0
+  }
+}

@@ -11,9 +11,11 @@ files:
     part_id: oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
     name: 24 mm extrusion roller (606)
     source_stls:
-    - parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2/3dpr.stl
     source_sha256:
-    - 674eb5b795e9d2d516857ce7087857e7c5fd978c4ecc470ced3705abef068eb3
+    - 2aa7b2822503765e518391fa712daadfadf013e3a8474223ff07f6b9908d1986
+    - 2aa7b2822503765e518391fa712daadfadf013e3a8474223ff07f6b9908d1986
     objects:
     - name: 24 mm extrusion roller (606) · 1
       filament: 2

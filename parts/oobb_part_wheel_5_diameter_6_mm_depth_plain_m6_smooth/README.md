@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 5 unit smooth wheel (74 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: labelhumbleverify
 bip_39_3_word_space: label humble verify
 bip_39_3_word_underscore: label_humble_verify
+bip_39_4_word_array:
+- label
+- humble
+- verify
+- crash
+bip_39_4_word_no_space: labelhumbleverifycrash
+bip_39_4_word_space: label humble verify crash
+bip_39_4_word_underscore: label_humble_verify_crash
 bip_39_full_array:
 - label
 - humble
@@ -81,8 +91,9 @@ md5_10_upper: 7C2DDFCA99
 md5_5: 7c2dd
 md5_5_upper: 7C2DD
 md5_6: 7c2ddf
-md5_6_alpha: 4ufhb
-md5_6_alpha_upper: 4UFHB
+md5_6_alpha: 4ufhbt
+md5_6_alpha_legacy: 4ufhb
+md5_6_alpha_upper: 4UFHBT
 md5_6_upper: 7C2DDF
 name: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 Smooth

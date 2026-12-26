@@ -1,0 +1,126 @@
+catalogue_plate: 8
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 24_diameter
+taxonomy_5: 15_mm_depth
+taxonomy_6: 606_bearing
+taxonomy_7: bearing_twenty_twenty_aluminium_extrusion_extra
+oobb_type: wheel
+oobb_details:
+  oobb_type: wheel
+  oobb_name: wheel
+  run_scad: true
+  run_solidcraft: true
+  diameter: 24
+  outside_mm: 24
+  depth: 15
+  bearing: '606'
+  extra: bearing_twenty_twenty_aluminium_extrusion
+  oring_type: ''
+  pitch: 15
+  groove: 0
+  split: false
+  roller: true
+  printed_pieces:
+  - index: 1
+    role: lower
+    name: First roller half
+    centre_x_mm: 0
+    slot: 2
+    plate: 1
+    source: 3dpr_half
+  - index: 2
+    role: upper
+    name: Second roller half
+    centre_x_mm: 0
+    slot: 2
+    plate: 1
+    source: 3dpr_half
+name_proper: 24 mm extrusion roller (606)
+bodies_per_stl: 1
+copies: 2
+taxonomy_8: ''
+taxonomy_9: ''
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+assembly_required: true
+cut_stock: false
+fit:
+  bearing_od: 17
+  bearing_id: 6
+  bearing_width: 6
+  shoulder: 1.5
+  seat_diameter: 17.15
+  opening_diameter: 14.575
+  evidence: Production mesh sections, working_scad.get_wheel and OOMP display models. All dimensions in mm.
+guide:
+  title: 24 mm roller
+  subtitle: 606 bearings   /   20 x 20 mm extrusion
+  notes:
+  - The taper ends about 0.65 mm short of the outer bearing face. Expect an exposed race. Check the thin edge
+    before use.
+  - Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.
+  - Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.
+  - 606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting axle is separate.
+  - The axle and retention hardware depend on your frame. Keep the wide faces together during mounting.
+  hardware:
+    bearing:
+      id: hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth
+      repo: oomp_bearing_version_5
+      name: 606 bearing
+      quantity: 2
+      material: steel
+  steps:
+  - title: Match the faces
+    action: Take both copies from the plate. Bring the wide flat faces together. The two bearing openings face
+      out.
+    add:
+    - lower
+    - upper
+    move:
+      upper:
+      - 0
+      - 0
+      - 8
+    eye:
+    - 1
+    - -1.5
+    - 0.8
+  - title: First bearing
+    action: Support the halves. Lower one bearing into the upper opening. Apply pressure to the outer race
+      only.
+    add:
+    - bearing_1
+    move:
+      bearing_1:
+      - 0
+      - 0
+      - 8
+  - title: Second bearing
+    action: Hold both halves together and turn them over. Seat the second bearing squarely in the remaining
+      opening.
+    add:
+    - bearing_2
+    move:
+      bearing_2:
+      - 0
+      - 0
+      - -8
+    eye:
+    - 1
+    - -1.45
+    - -1.2
+  - title: Check alignment
+    action: Keep both wide faces together on your 6 mm axle. Check that both halves roll freely before mounting
+      on the extrusion.
+    add: []
+    move: {}
+    eye:
+    - 1
+    - -1.5
+    - 0.3

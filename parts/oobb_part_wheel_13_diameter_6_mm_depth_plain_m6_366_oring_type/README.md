@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 13 unit grooved wheel (194 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: pantheruniverserural
 bip_39_3_word_space: panther universe rural
 bip_39_3_word_underscore: panther_universe_rural
+bip_39_4_word_array:
+- panther
+- universe
+- rural
+- beyond
+bip_39_4_word_no_space: pantheruniverseruralbeyond
+bip_39_4_word_space: panther universe rural beyond
+bip_39_4_word_underscore: panther_universe_rural_beyond
 bip_39_full_array:
 - panther
 - universe
@@ -86,8 +96,9 @@ md5_10_upper: 9FDDBAF60A
 md5_5: 9fddb
 md5_5_upper: 9FDDB
 md5_6: 9fddba
-md5_6_alpha: 68k3e
-md5_6_alpha_upper: 68K3E
+md5_6_alpha: 68k3et
+md5_6_alpha_legacy: 68k3e
+md5_6_alpha_upper: 68K3ET
 md5_6_upper: 9FDDBA
 name: Oobb Part Wheel 13 Diameter 6 Mm Depth Plain M6 366 Oring Type
 name_no_class: Oobb Part Wheel 13 Diameter 6 Mm Depth Plain M6 366 Oring Type

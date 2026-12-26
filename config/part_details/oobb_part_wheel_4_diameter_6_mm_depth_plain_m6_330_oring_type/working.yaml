@@ -1,0 +1,40 @@
+catalogue_plate: 15
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 4_diameter
+taxonomy_5: 6_mm_depth
+taxonomy_6: plain_m6
+taxonomy_7: 330_oring_type
+oobb_type: wheel
+oobb_details:
+  oobb_type: wheel
+  oobb_name: wheel
+  run_scad: true
+  run_solidcraft: true
+  diameter: 4
+  outside_mm: 59
+  depth: 6
+  bearing: ''
+  extra: plain
+  oring_type: '330'
+  pitch: 15
+  groove: 5.33
+  split: false
+  roller: false
+  centred: true
+  grid_limit_mm: 26.5
+  ring_id_mm: 53.34
+  groove_root_mm: 55
+  stretch_percent: 3.11
+name_proper: 4 unit grooved wheel (59 mm)
+bodies_per_stl: 1
+copies: 1
+taxonomy_8: ''
+taxonomy_9: ''
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''

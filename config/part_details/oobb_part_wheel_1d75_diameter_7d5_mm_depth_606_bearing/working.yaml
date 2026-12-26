@@ -1,0 +1,93 @@
+catalogue_plate: 2
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 1d75_diameter
+taxonomy_5: 7d5_mm_depth
+taxonomy_6: 606_bearing
+taxonomy_7: ''
+oobb_type: wheel
+oobb_details:
+  oobb_type: wheel
+  oobb_name: wheel
+  run_scad: true
+  run_solidcraft: true
+  diameter: 1.75
+  outside_mm: 25.25
+  depth: 7.5
+  bearing: '606'
+  extra: ''
+  oring_type: ''
+  pitch: 15
+  groove: 5
+  split: false
+  roller: false
+  printed_pieces:
+  - index: 1
+    role: body
+    name: Wheel body
+    centre_x_mm: 0
+    slot: 2
+    plate: 1
+name_proper: 25.25 mm grooved wheel
+bodies_per_stl: 1
+copies: 1
+taxonomy_8: ''
+taxonomy_9: ''
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+assembly_required: true
+cut_stock: false
+fit:
+  bearing_od: 17
+  bearing_id: 6
+  bearing_width: 6
+  shoulder: 0.75
+  seat_diameter: 17.15
+  opening_diameter: 14.575
+  evidence: Production mesh sections, working_scad.get_wheel and OOMP display models. All dimensions in mm.
+guide:
+  title: 25.25 mm wheel
+  subtitle: 606 bearing   /   6 mm axle
+  notes:
+  - Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.
+  - Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.
+  - 606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting axle is separate.
+  - The optional 5 mm round tyre is separate. Measured groove root diameter 20.25 mm. Check retention before
+    use.
+  hardware:
+    bearing:
+      id: hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth
+      repo: oomp_bearing_version_5
+      name: 606 bearing
+      quantity: 1
+      material: steel
+  steps:
+  - title: Find the pocket
+    action: Put the flat print on a level surface. The larger central opening faces up. Check the retaining
+      shoulder below it.
+    add:
+    - body
+    move: {}
+  - title: Seat the bearing
+    action: Lower the 606 bearing squarely into the opening. Press only on the outer race. Stop at the shoulder.
+    add:
+    - bearing
+    move:
+      bearing:
+      - 0
+      - 0
+      - 9
+  - title: Check the inner race
+    action: Turn the wheel over. Check the inner race clears the lip and rotates freely. Test on your 6 mm
+      axle.
+    add: []
+    move: {}
+    eye:
+    - 0.4
+    - -1.45
+    - -1.6

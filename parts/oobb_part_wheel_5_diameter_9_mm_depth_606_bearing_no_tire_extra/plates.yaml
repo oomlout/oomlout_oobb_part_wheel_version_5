@@ -11,9 +11,11 @@ files:
     part_id: oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra
     name: 74 mm plain wheel
     source_stls:
-    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2/3dpr.stl
     source_sha256:
-    - 447a74bffff4ea4ffc5b46502f4e00d412b342ac700f1a9be7320fe50d2e7ef3
+    - 8504311ba2a91f860114ffa61744089619425abcb4f171ac0dc1be804a48f16a
+    - 3c4836c4c7f355b4a70d1bdb478d9ee5250bd9109b160a9106ea86d7c8120415
     objects:
     - name: 74 mm plain wheel · 1
       filament: 2
@@ -52,6 +54,6 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5990323
+    gcode_bytes: 5990888
     warnings: ''
     pause_after_mm: []

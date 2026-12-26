@@ -1,3 +1,4 @@
+assembly_required: true
 bip_39_2_word_array:
 - crane
 - smooth
@@ -11,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: cranesmoothtobacco
 bip_39_3_word_space: crane smooth tobacco
 bip_39_3_word_underscore: crane_smooth_tobacco
+bip_39_4_word_array:
+- crane
+- smooth
+- tobacco
+- race
+bip_39_4_word_no_space: cranesmoothtobaccorace
+bip_39_4_word_space: crane smooth tobacco race
+bip_39_4_word_underscore: crane_smooth_tobacco_race
 bip_39_full_array:
 - crane
 - smooth
@@ -30,7 +39,88 @@ bip_39_full_space: crane smooth tobacco race pumpkin among tooth mosquito cigar 
 bip_39_full_underscore: crane_smooth_tobacco_race_pumpkin_among_tooth_mosquito_cigar_awesome_infant_fiscal
 bodies_per_stl: 1
 copies: 2
+cut_stock: false
 directory: parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+fit:
+  bearing_id: 6
+  bearing_od: 15
+  bearing_width: 5
+  evidence: Production mesh sections, working_scad.get_wheel and OOMP display models.
+    All dimensions in mm.
+  first_layer_mm: 0.1
+  opening_diameter: 11.55
+  seat_diameter: 15.1
+  shoulder: 0.1
+guide:
+  hardware:
+    bearing:
+      id: hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth
+      material: steel
+      name: 696 bearing
+      quantity: 2
+      repo: oomp_bearing_version_5
+  notes:
+  - Use bearing_shoulder.3mf with its 0.1 mm first layer. The standard 0.2 mm slice
+    misses both shoulders. Check both printed lips.
+  - Print one plate in teal PLA using the supplied orientation. Clear loose strands
+    from the bearing seat.
+  - Fit is based on CAD. Check clearances on a trial print. Never force a bearing
+    into a tight seat.
+  - 696 bearing. Inside diameter 6 mm, outside diameter 15 mm, width 5 mm. The mounting
+    axle is separate.
+  - The axle and retention hardware depend on your frame. Keep the wide faces together
+    during mounting.
+  steps:
+  - action: Take both copies from the plate. Bring the wide flat faces together. The
+      two bearing openings face out.
+    add:
+    - lower
+    - upper
+    eye:
+    - 1
+    - -1.5
+    - 0.8
+    move:
+      upper:
+      - 0
+      - 0
+      - 8
+    title: Match the faces
+  - action: Support the halves. Lower one bearing into the upper opening. Apply pressure
+      to the outer race only.
+    add:
+    - bearing_1
+    move:
+      bearing_1:
+      - 0
+      - 0
+      - 8
+    title: First bearing
+  - action: Hold both halves together and turn them over. Seat the second bearing
+      squarely in the remaining opening.
+    add:
+    - bearing_2
+    eye:
+    - 1
+    - -1.45
+    - -1.2
+    move:
+      bearing_2:
+      - 0
+      - 0
+      - -8
+    title: Second bearing
+  - action: Keep both wide faces together on your 6 mm axle. Check that both halves
+      roll freely before mounting on the extrusion.
+    add: []
+    eye:
+    - 1
+    - -1.5
+    - 0.3
+    move: {}
+    title: Check alignment
+  subtitle: 696 bearings   /   20 x 20 mm extrusion
+  title: 24 mm roller
 id: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
 id_no_class: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
 id_no_size: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
@@ -44,8 +134,9 @@ md5_10_upper: 32599F8CD8
 md5_5: '32599'
 md5_5_upper: '32599'
 md5_6: 32599f
-md5_6_alpha: 1yq3j
-md5_6_alpha_upper: 1YQ3J
+md5_6_alpha: 1yq3jp
+md5_6_alpha_legacy: 1yq3j
+md5_6_alpha_upper: 1YQ3JP
 md5_6_upper: 32599F
 name: Oobb Part Wheel 24 Diameter 10D2 Mm Depth 696 Bearing Bearing Twenty Twenty
   Aluminium Extrusion Extra
@@ -67,12 +158,29 @@ oobb_details:
   oring_type: ''
   outside_mm: 24
   pitch: 15
+  printed_pieces:
+  - centre_x_mm: 0
+    index: 1
+    name: First roller half
+    plate: 1
+    role: lower
+    slot: 2
+    source: 3dpr_half
+  - centre_x_mm: 0
+    index: 2
+    name: Second roller half
+    plate: 1
+    role: upper
+    slot: 2
+    source: 3dpr_half
   roller: true
   run_scad: true
   run_solidcraft: true
   split: false
 oobb_type: wheel
 oomp_key: oomp_oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+printed_alpha: 1yq3jp
+printed_bip39: crane_smooth_tobacco_race
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''

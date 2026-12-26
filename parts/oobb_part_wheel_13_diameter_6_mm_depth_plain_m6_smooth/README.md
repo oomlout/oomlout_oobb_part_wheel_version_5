@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 13 unit smooth wheel (194 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: blacktinyhybrid
 bip_39_3_word_space: black tiny hybrid
 bip_39_3_word_underscore: black_tiny_hybrid
+bip_39_4_word_array:
+- black
+- tiny
+- hybrid
+- robot
+bip_39_4_word_no_space: blacktinyhybridrobot
+bip_39_4_word_space: black tiny hybrid robot
+bip_39_4_word_underscore: black_tiny_hybrid_robot
 bip_39_full_array:
 - black
 - tiny
@@ -81,8 +91,9 @@ md5_10_upper: 16FC4DC05D
 md5_5: 16fc4
 md5_5_upper: 16FC4
 md5_6: 16fc4d
-md5_6_alpha: wabx
-md5_6_alpha_upper: WABX
+md5_6_alpha: wabxee
+md5_6_alpha_legacy: wabx
+md5_6_alpha_upper: WABXEE
 md5_6_upper: 16FC4D
 name: Oobb Part Wheel 13 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 13 Diameter 6 Mm Depth Plain M6 Smooth

@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 2 unit grooved wheel (29 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: dignitynursecollect
 bip_39_3_word_space: dignity nurse collect
 bip_39_3_word_underscore: dignity_nurse_collect
+bip_39_4_word_array:
+- dignity
+- nurse
+- collect
+- fatigue
+bip_39_4_word_no_space: dignitynursecollectfatigue
+bip_39_4_word_space: dignity nurse collect fatigue
+bip_39_4_word_underscore: dignity_nurse_collect_fatigue
 bip_39_full_array:
 - dignity
 - nurse
@@ -86,8 +96,9 @@ md5_10_upper: 3E12F0B629
 md5_5: 3e12f
 md5_5_upper: 3E12F
 md5_6: 3e12f0
-md5_6_alpha: 2f6y8
-md5_6_alpha_upper: 2F6Y8
+md5_6_alpha: 2f6y8w
+md5_6_alpha_legacy: 2f6y8
+md5_6_alpha_upper: 2F6Y8W
 md5_6_upper: 3E12F0
 name: Oobb Part Wheel 2 Diameter 6 Mm Depth Plain M6 319 Oring Type
 name_no_class: Oobb Part Wheel 2 Diameter 6 Mm Depth Plain M6 319 Oring Type

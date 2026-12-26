@@ -25,8 +25,8 @@ START = "<!-- oobb-presentation:start -->"
 END = "<!-- oobb-presentation:end -->"
 
 
-def write_page(folder, lines):
-    page = folder / "README.md"
+def write_page(folder, lines, name="README.md"):
+    page = folder / name
     old = page.read_text(encoding="utf-8") if page.exists() else ""
     body = START + "\n" + "\n".join(lines).strip() + "\n" + END
     if START in old or END in old:
@@ -54,16 +54,18 @@ def describe(part):
     d = part["oobb_details"]
     if d["roller"]:
         summary = f'A tapered roller for 20 × 20 mm aluminium extrusion. Each half takes one {d["bearing"]} bearing.'
-        hardware = f'Two {d["bearing"]} bearings and a 6 mm axle. The STL contains one half. The 3MF includes two copies.'
+        hardware = f'Two {d["bearing"]} bearings. Supply a 6 mm axle for your frame. The STL contains one half. The 3MF includes two copies.'
+        if d["bearing"] == "696":
+            hardware += " Use bearing_shoulder.3mf. The standard first layer omits both retaining lips."
         fit = "Place the wide flat faces together with the bearing seats facing out. Check the axle spacing and clearance against your extrusion."
         if d["bearing"] == "696":
-            fit += " The inner shoulder is only 0.1 mm thick per half. Check that your slicer retains this step before printing."
+            fit += " Use bearing_shoulder.3mf. Its 0.1 mm first layer preserves the inner shoulder in each half."
         if d["outside_mm"] == 24 and d["bearing"] == "606":
             fit += " The 17 mm bearing seat intersects the taper before the nominal end face. The thin edge and exposed bearing need a fit check."
     elif d["split"]:
-        rim = "A rounded groove accepts a 5 mm round-section tyre." if d["groove"] else "The plain rim has no tyre groove."
+        rim = "The rim has a groove for an optional 5 mm round-section tyre." if d["groove"] else "The plain rim has no tyre groove."
         summary = f"A split wheel with a central 606 bearing seat and mounting holes on the OOBB grid. {rim}"
-        hardware = "One 606 bearing, four M3 countersunk screws and four M3 nuts. Both wheel halves share one STL."
+        hardware = "One 606 bearing, four M3 × 10 mm countersunk screws and four M3 hex nuts. Allow about 1.5 mm of screw tip clearance on each face."
         fit = ("Set the bearing into one half. Turn the second half over and align each countersink with a hexagonal recess "
                "on the other side. Fit the nuts and screws, then check the wheel turns freely.")
     elif d.get("centred"):
@@ -121,7 +123,13 @@ def part_page(folder, part, leaf):
               "", "## Parts", "", hardware, "",
               render_part_print_summary(folder.resolve(), folder.resolve(), ROOT), "",
               "## Assembly", "", fit, "", "Physical fit has not been tested."]
+    from working_documentation import design_links, guide_section, maintenance
+    links = design_links(folder, part)
+    lines[2:2] = [links, ""]
+    if part.get("assembly_required"):
+        lines[lines.index("## Assembly"):] = guide_section(folder, part)
     write_page(folder, lines)
+    maintenance(folder, part)
 
 
 def root_page(items):
@@ -138,7 +146,9 @@ def root_page(items):
                 or (d["roller"] and d["outside_mm"] == 29)):
             path = folder.as_posix()
             examples.append(f'[![{part["name_proper"]}]({path}/thumbnail.png)]({path}/)')
-    lines = ["# OOBB wheels", "",
+    from working_documentation import guide_index, maintenance
+    banner, guides = guide_index(items)
+    lines = ["# OOBB wheels", "", banner, "",
              "[![Turquoise OOBB wheels with smooth rims, O-ring tyres and a split bearing wheel](presentation/wheels.png)](presentation/wheels.png)", "",
              f"[Browse all {len(items)} designs]({INDEX.as_posix()}/) · [Print guide](output/main/README.md) · "
              "[Editable Blender scene](presentation/wheels.blend) · [Build guide](CAD_BUILDING.md)", "",
@@ -170,9 +180,13 @@ def root_page(items):
               "The 23.75 mm wheel retains its solid centre and original 314 groove. "
               "The compact 25.25 mm wheel accepts a 606 bearing from one side. "
               "The 44 and 74 mm bearing wheels print in matched halves. The tapered rollers for 20 × 20 mm extrusion need two copies of the same half.", "",
-              " ".join(examples), "", "## 3D print", "",
+              " ".join(examples), "", "## 3D Print", "",
               "The [plate guide](output/main/README.md) lists one plate per design, including all printed pieces. "
               "The editable projects use a Bambu Lab P1S, a 0.4 mm nozzle and PLA. For other printers, use the print-adjusted STL in each part folder.", ""]
+    for folder, part in items:
+        if part.get("fit", {}).get("first_layer_mm"):
+            lines += [f"**For the 696 roller, use [the 0.1 mm first-layer project]({folder.as_posix()}/bearing_shoulder.3mf).** "
+                      "The standard slice of plate 7 omits the two bearing shoulders.", ""]
     links = []
     for volume in guide["files"]:
         plates = volume["plates"]
@@ -183,12 +197,15 @@ def root_page(items):
     lines += [" · ".join(links), "", "## Rebuild", "",
               "Run `python action_make_all.py` to regenerate the CAD, print projects, Blender scene and documentation. "
               "The [build guide](CAD_BUILDING.md) covers setup, editing and verification.", "", NOTICE, "", ORIGIN]
+    lines += ["", "## Assembly", "", *guides]
     write_page(Path("."), lines)
+    maintenance(Path("."))
 
 
 def main(**kwargs):
     part_filter = kwargs.get("filter", "")
     items = list(records(filter=part_filter))
+    from working_documentation import design_links
     for folder, part in items:
         leaf = leaf_path(part)
         leaf.mkdir(parents=True, exist_ok=True)
@@ -207,6 +224,7 @@ def main(**kwargs):
         title = part["name_proper"]
         write_page(leaf, [f"# {title}", "", f"[![{title}]({ref}/thumbnail.png)]({ref}/)", "",
                           f"[Part folder and fitting notes]({ref}/) · [Print STL]({mesh.name})", "",
+                          design_links(folder,part,leaf), "",
                           describe(part)[1], "", f'`{part["id"]}`'])
     if part_filter:
         return

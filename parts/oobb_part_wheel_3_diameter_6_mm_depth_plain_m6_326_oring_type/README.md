@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 3 unit grooved wheel (44 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: basketdisagreenose
 bip_39_3_word_space: basket disagree nose
 bip_39_3_word_underscore: basket_disagree_nose
+bip_39_4_word_array:
+- basket
+- disagree
+- nose
+- sketch
+bip_39_4_word_no_space: basketdisagreenosesketch
+bip_39_4_word_space: basket disagree nose sketch
+bip_39_4_word_underscore: basket_disagree_nose_sketch
 bip_39_full_array:
 - basket
 - disagree
@@ -86,8 +96,9 @@ md5_10_upper: 1327DA59E5
 md5_5: 1327d
 md5_5_upper: 1327D
 md5_6: 1327da
-md5_6_alpha: qwnu
-md5_6_alpha_upper: QWNU
+md5_6_alpha: qwnuwz
+md5_6_alpha_legacy: qwnu
+md5_6_alpha_upper: QWNUWZ
 md5_6_upper: 1327DA
 name: Oobb Part Wheel 3 Diameter 6 Mm Depth Plain M6 326 Oring Type
 name_no_class: Oobb Part Wheel 3 Diameter 6 Mm Depth Plain M6 326 Oring Type

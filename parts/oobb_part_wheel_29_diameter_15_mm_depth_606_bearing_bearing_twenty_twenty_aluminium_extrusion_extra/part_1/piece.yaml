@@ -1,0 +1,11 @@
+parent: oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+index: 1
+role: lower
+name: First roller half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2ms89r_1
+  bip: https://oom.lt/bip/drop_spy_drastic_release_1
+  md5: https://oom.lt/md5/437a69_1
+  oomp: https://oom.lt/oomp/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra_1

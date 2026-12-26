@@ -1,5 +1,137 @@
+assembly_required: true
 bodies_per_stl: 2
 copies: 1
+cut_stock: false
+fit:
+  bearing_id: 6
+  bearing_od: 17
+  bearing_width: 6
+  countersink_depth: 1.9
+  countersink_radius: 3.6
+  evidence: Production mesh sections, working_scad.get_wheel and OOMP display models.
+    All dimensions in mm.
+  head_radius: 3
+  head_recess: 0.45
+  nut_across_flats: 5.5
+  nut_corner_radius: 3.462
+  nut_depth: 2.5
+  nut_thickness: 2.4
+  opening_diameter: 14.575
+  printed_bore: 3.6
+  screw_length: 10
+  seat_diameter: 17.15
+  shoulder: 1.5
+guide:
+  hardware:
+    bearing:
+      id: hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth
+      material: steel
+      name: 606 bearing
+      quantity: 1
+      repo: oomp_bearing_version_5
+    nut:
+      id: hardware_nut_m3
+      material: steel
+      name: M3 hex nut
+      quantity: 4
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length
+      material: steel
+      name: M3 x 10 mm countersunk screw
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+  notes:
+  - Print one plate in teal PLA using the supplied orientation. Clear loose strands
+    from the bearing seat.
+  - Fit is based on CAD. Check clearances on a trial print. Never force a bearing
+    into a tight seat.
+  - 606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting
+    axle is separate.
+  - The proposed M3 x 10 mm screws leave about 1.5 mm of exposed tip on each side.
+    Allow space for these tips.
+  steps:
+  - action: Lay the left print pocket up. Check the shoulder. Lower the bearing squarely
+      into the central recess.
+    add:
+    - lower
+    - bearing
+    move:
+      bearing:
+      - 0
+      - 0
+      - 10
+    title: Seat the 606 bearing
+  - action: Flip the right print over. Align its round countersinks with the hex pockets
+      underneath. Close the halves around the bearing.
+    add:
+    - upper
+    move:
+      upper:
+      - 0
+      - 0
+      - 14
+    title: Match the halves
+  - action: Start two screws in the countersinks on the upper face. Hold the matching
+      nuts in the hex pockets below. Leave both loose.
+    add:
+    - screw_1
+    - screw_2
+    - nut_1
+    - nut_2
+    eye:
+    - 0.65
+    - -1.45
+    - 1.5
+    move:
+      nut_1:
+      - 0
+      - 0
+      - -5
+      nut_2:
+      - 0
+      - 0
+      - -5
+      screw_1:
+      - 0
+      - 0
+      - 8
+      screw_2:
+      - 0
+      - 0
+      - 8
+    title: First pair
+  - action: Turn the wheel over. Fit the other two screws and nuts in reverse. Tighten
+      all four evenly. Check the inner race turns freely.
+    add:
+    - screw_3
+    - screw_4
+    - nut_3
+    - nut_4
+    eye:
+    - 0.65
+    - -1.45
+    - -1.5
+    move:
+      nut_3:
+      - 0
+      - 0
+      - 5
+      nut_4:
+      - 0
+      - 0
+      - 5
+      screw_3:
+      - 0
+      - 0
+      - -8
+      screw_4:
+      - 0
+      - 0
+      - -8
+    title: Reverse pair
+  subtitle: 606 bearing   /   Plain rim
+  title: 74 mm split wheel
 name_proper: 74 mm plain wheel
 oobb_details:
   bearing: '606'
@@ -12,6 +144,19 @@ oobb_details:
   oring_type: ''
   outside_mm: 74
   pitch: 15
+  printed_pieces:
+  - centre_x_mm: 0
+    index: 1
+    name: Lower half
+    plate: 1
+    role: lower
+    slot: 2
+  - centre_x_mm: 90
+    index: 2
+    name: Upper half
+    plate: 1
+    role: upper
+    slot: 2
   roller: false
   run_scad: true
   run_solidcraft: true

@@ -24,9 +24,9 @@ files:
     part_id: oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing
     name: 25.25 mm grooved wheel
     source_stls:
-    - parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/part_1/3dpr.stl
     source_sha256:
-    - eb209b2586aa65a7b82d45f03a0c564715594376c96f66755722e996f54a8039
+    - d677aea6915b3949577cd8d3ab3c091275530a4de1f33aec94df08ed29d12410
     objects:
     - name: 25.25 mm grooved wheel · 1
       filament: 2
@@ -37,9 +37,11 @@ files:
     part_id: oobb_part_wheel_3_diameter_9_mm_depth_606_bearing
     name: 44 mm grooved wheel
     source_stls:
-    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/part_1/3dpr.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/part_2/3dpr.stl
     source_sha256:
-    - 9bf5749d888f54c37b196f70b989990219f061b783f319329fe1cda1077025da
+    - f68615cf47bc562a9f235091bba54d7617ef1ca8ff2be49e1ab9cf9d493b4a00
+    - f97b3ee32045cf2ebc9422d9845ee4f81b0675ece369d1352f92aaa5df23bb3f
     objects:
     - name: 44 mm grooved wheel · 1
       filament: 2
@@ -52,9 +54,11 @@ files:
     part_id: oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra
     name: 44 mm plain wheel
     source_stls:
-    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2/3dpr.stl
     source_sha256:
-    - 9e8bd181568562ff94e5cf4374dee6c3cf11ee9e8a2c6e7a6ce45d6c8d7e7a7a
+    - 7ab18022bb77080e01b451ae28e4c3055a0643b011a70a01b9765276ff1dec6f
+    - 2d987355ca8c58a04a674f6a9867e137821f2a55af56803dea070355dd30d97f
     objects:
     - name: 44 mm plain wheel · 1
       filament: 2
@@ -67,9 +71,11 @@ files:
     part_id: oobb_part_wheel_5_diameter_9_mm_depth_606_bearing
     name: 74 mm grooved wheel
     source_stls:
-    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/part_1/3dpr.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing/part_2/3dpr.stl
     source_sha256:
-    - fce0c7004e78d0a4e9dd881565fc905f439461721ebe0dfb421590cfb230631a
+    - 07edac4dbda1362fcae919d2c86825c4cce81eba941d905c04f0666261aff828
+    - f2b8843b5367b57b4e22c84f1135f12b628b690e3a515d4b2f38e957ff4fbc7a
     objects:
     - name: 74 mm grooved wheel · 1
       filament: 2
@@ -82,9 +88,11 @@ files:
     part_id: oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra
     name: 74 mm plain wheel
     source_stls:
-    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/part_2/3dpr.stl
     source_sha256:
-    - 447a74bffff4ea4ffc5b46502f4e00d412b342ac700f1a9be7320fe50d2e7ef3
+    - 8504311ba2a91f860114ffa61744089619425abcb4f171ac0dc1be804a48f16a
+    - 3c4836c4c7f355b4a70d1bdb478d9ee5250bd9109b160a9106ea86d7c8120415
     objects:
     - name: 74 mm plain wheel · 1
       filament: 2
@@ -97,24 +105,29 @@ files:
     part_id: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
     name: 24 mm extrusion roller (696)
     source_stls:
-    - parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2/3dpr.stl
     source_sha256:
-    - f431543fb38c7531e648626326c6e9439755e26afe174e11adff8431d2d0bd7e
+    - 8574fbf5f57d67356e537646de65d72a721bf3b5a9b66012c65f574074be7b7a
+    - 8574fbf5f57d67356e537646de65d72a721bf3b5a9b66012c65f574074be7b7a
     objects:
     - name: 24 mm extrusion roller (696) · 1
       filament: 2
     - name: 24 mm extrusion roller (696) · 2
       filament: 2
     printed_pieces: 2
-    notes: Print both copies with the wide faces down.
+    notes: Use bearing_shoulder.3mf from this design. The standard 0.2 mm first layer
+      omits both 696 bearing lips.
   - plate: 8
     catalogue_plate: 8
     part_id: oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
     name: 24 mm extrusion roller (606)
     source_stls:
-    - parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2/3dpr.stl
     source_sha256:
-    - 674eb5b795e9d2d516857ce7087857e7c5fd978c4ecc470ced3705abef068eb3
+    - 2aa7b2822503765e518391fa712daadfadf013e3a8474223ff07f6b9908d1986
+    - 2aa7b2822503765e518391fa712daadfadf013e3a8474223ff07f6b9908d1986
     objects:
     - name: 24 mm extrusion roller (606) · 1
       filament: 2
@@ -127,9 +140,11 @@ files:
     part_id: oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
     name: 29 mm extrusion roller (606)
     source_stls:
-    - parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2/3dpr.stl
     source_sha256:
-    - d67ce23c6d165f2cf6537f8264dc5ef3ab240db2dbe28bd33efdf9ac2a76d2c0
+    - 117884eae56270bcecf37c399c99d1b48e74fc46341802b0c1daf37a489c915d
+    - 117884eae56270bcecf37c399c99d1b48e74fc46341802b0c1daf37a489c915d
     objects:
     - name: 29 mm extrusion roller (606) · 1
       filament: 2
@@ -604,7 +619,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6159919
+    gcode_bytes: 6160095
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -612,7 +627,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5989514
+    gcode_bytes: 5990668
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -648,7 +663,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 500513
+    gcode_bytes: 500515
     warnings: ''
     pause_after_mm: []
   - plate: 2
@@ -656,7 +671,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 551746
+    gcode_bytes: 551480
     warnings: ''
     pause_after_mm: []
   - plate: 3
@@ -664,7 +679,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 956821
+    gcode_bytes: 956932
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -672,7 +687,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 1002306
+    gcode_bytes: 1002260
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -680,7 +695,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2301285
+    gcode_bytes: 2301361
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -688,7 +703,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2976014
+    gcode_bytes: 2976149
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -696,7 +711,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3799435
+    gcode_bytes: 3799188
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -704,7 +719,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3803969
+    gcode_bytes: 3804139
     warnings: ''
     pause_after_mm: []
   - plate: 9
@@ -712,7 +727,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5621723
+    gcode_bytes: 5622545
     warnings: ''
     pause_after_mm: []
 - file: working_3.3mf
@@ -724,7 +739,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6549587
+    gcode_bytes: 6550046
     warnings: ''
     pause_after_mm: []
   - plate: 2
@@ -732,7 +747,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 8836087
+    gcode_bytes: 8835864
     warnings: ''
     pause_after_mm: []
   - plate: 3
@@ -740,7 +755,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 8745080
+    gcode_bytes: 8745546
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -748,7 +763,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 12074858
+    gcode_bytes: 12075498
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -756,7 +771,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 12228796
+    gcode_bytes: 12228256
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -764,7 +779,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 14985361
+    gcode_bytes: 14985566
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -772,7 +787,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 15101722
+    gcode_bytes: 15103412
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -780,7 +795,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 19458803
+    gcode_bytes: 19458390
     warnings: ''
     pause_after_mm: []
   - plate: 9
@@ -788,7 +803,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 19620163
+    gcode_bytes: 19619455
     warnings: ''
     pause_after_mm: []
 - file: working_4.3mf
@@ -800,7 +815,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 23615363
+    gcode_bytes: 23612850
     warnings: ''
     pause_after_mm: []
   - plate: 2
@@ -808,7 +823,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 23855699
+    gcode_bytes: 23855410
     warnings: ''
     pause_after_mm: []
   - plate: 3
@@ -816,7 +831,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 26461762
+    gcode_bytes: 26459021
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -824,7 +839,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 26556420
+    gcode_bytes: 26555946
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -832,7 +847,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 31032084
+    gcode_bytes: 31031206
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -840,7 +855,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 18151904
+    gcode_bytes: 18150148
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -848,7 +863,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 32723863
+    gcode_bytes: 32725434
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -856,7 +871,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 21156797
+    gcode_bytes: 21156970
     warnings: ''
     pause_after_mm: []
   - plate: 9
@@ -864,7 +879,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 38972983
+    gcode_bytes: 38975365
     warnings: ''
     pause_after_mm: []
 - file: working_5.3mf
@@ -876,6 +891,6 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 25363135
+    gcode_bytes: 25361839
     warnings: ''
     pause_after_mm: []

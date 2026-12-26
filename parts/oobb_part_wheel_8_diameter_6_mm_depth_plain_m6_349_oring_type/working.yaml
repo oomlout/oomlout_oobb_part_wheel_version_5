@@ -11,6 +11,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: wallembarkfish
 bip_39_3_word_space: wall embark fish
 bip_39_3_word_underscore: wall_embark_fish
+bip_39_4_word_array:
+- wall
+- embark
+- fish
+- maximum
+bip_39_4_word_no_space: wallembarkfishmaximum
+bip_39_4_word_space: wall embark fish maximum
+bip_39_4_word_underscore: wall_embark_fish_maximum
 bip_39_full_array:
 - wall
 - embark
@@ -44,8 +52,9 @@ md5_10_upper: F6A9095EC4
 md5_5: f6a90
 md5_5_upper: F6A90
 md5_6: f6a909
-md5_6_alpha: 9mh3d
-md5_6_alpha_upper: 9MH3D
+md5_6_alpha: 9mh3dg
+md5_6_alpha_legacy: 9mh3d
+md5_6_alpha_upper: 9MH3DG
 md5_6_upper: F6A909
 name: Oobb Part Wheel 8 Diameter 6 Mm Depth Plain M6 349 Oring Type
 name_no_class: Oobb Part Wheel 8 Diameter 6 Mm Depth Plain M6 349 Oring Type

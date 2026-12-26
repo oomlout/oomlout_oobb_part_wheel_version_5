@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 15 unit grooved wheel (224 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: manbroccolitoken
 bip_39_3_word_space: man broccoli token
 bip_39_3_word_underscore: man_broccoli_token
+bip_39_4_word_array:
+- man
+- broccoli
+- token
+- twist
+bip_39_4_word_no_space: manbroccolitokentwist
+bip_39_4_word_space: man broccoli token twist
+bip_39_4_word_underscore: man_broccoli_token_twist
 bip_39_full_array:
 - man
 - broccoli
@@ -86,8 +96,9 @@ md5_10_upper: 86C38F8FF5
 md5_5: 86c38
 md5_5_upper: 86C38
 md5_6: 86c38f
-md5_6_alpha: 59aq7
-md5_6_alpha_upper: 59AQ7
+md5_6_alpha: 59aq7x
+md5_6_alpha_legacy: 59aq7
+md5_6_alpha_upper: 59AQ7X
 md5_6_upper: 86C38F
 name: Oobb Part Wheel 15 Diameter 6 Mm Depth Plain M6 371 Oring Type
 name_no_class: Oobb Part Wheel 15 Diameter 6 Mm Depth Plain M6 371 Oring Type

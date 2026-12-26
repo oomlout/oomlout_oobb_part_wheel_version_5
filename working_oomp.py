@@ -27,6 +27,9 @@ def main(**kwargs):
         if record["id"] != identity:
             raise ValueError(f"Taxonomy mismatch in {source}")
         record.pop("make_files", None)
+        if part.get("assembly_required"):
+            from oomp_labels import printed_codes
+            record["printed_alpha"], record["printed_bip39"] = printed_codes(record)
         for field in ("link_main", "link_redirect", "link_github"):
             record[field] = f"{REPOSITORY}/tree/main/parts/{identity}"
         folder = Path("parts") / identity

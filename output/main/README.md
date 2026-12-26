@@ -17,7 +17,7 @@ Open a 3MF in Bambu Studio and select the listed plate.
 | 4 | [44 mm plain wheel](../../parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra) | 2 | Print the matched pair with the bearing pockets facing up. |
 | 5 | [74 mm grooved wheel](../../parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing) | 2 | Print the matched pair with the bearing pockets facing up. |
 | 6 | [74 mm plain wheel](../../parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra) | 2 | Print the matched pair with the bearing pockets facing up. |
-| 7 | [24 mm extrusion roller (696)](../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra) | 2 | Print both copies with the wide faces down. |
+| 7 | [24 mm extrusion roller (696)](../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra) | 2 | Use bearing_shoulder.3mf from this design. The standard 0.2 mm first layer omits both 696 bearing lips. |
 | 8 | [24 mm extrusion roller (606)](../../parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra) | 2 | Print both copies with the wide faces down. |
 | 9 | [29 mm extrusion roller (606)](../../parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra) | 2 | Print both copies with the wide faces down. |
 

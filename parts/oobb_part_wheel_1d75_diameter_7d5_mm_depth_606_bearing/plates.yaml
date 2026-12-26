@@ -11,9 +11,9 @@ files:
     part_id: oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing
     name: 25.25 mm grooved wheel
     source_stls:
-    - parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/part_1/3dpr.stl
     source_sha256:
-    - eb209b2586aa65a7b82d45f03a0c564715594376c96f66755722e996f54a8039
+    - d677aea6915b3949577cd8d3ab3c091275530a4de1f33aec94df08ed29d12410
     objects:
     - name: 25.25 mm grooved wheel · 1
       filament: 2

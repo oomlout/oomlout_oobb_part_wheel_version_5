@@ -1,0 +1,35 @@
+catalogue_plate: 1
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 1_diameter
+taxonomy_5: 6_mm_depth
+taxonomy_6: 314_oring_type
+taxonomy_7: ''
+oobb_type: wheel
+oobb_details:
+  oobb_type: wheel
+  oobb_name: wheel
+  run_scad: true
+  run_solidcraft: true
+  diameter: 1
+  outside_mm: 23.75
+  depth: 6
+  bearing: ''
+  extra: ''
+  oring_type: '314'
+  pitch: 15
+  groove: 5.33
+  split: false
+  roller: false
+name_proper: 23.75 mm O-ring wheel (314)
+bodies_per_stl: 1
+copies: 1
+taxonomy_8: ''
+taxonomy_9: ''
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''

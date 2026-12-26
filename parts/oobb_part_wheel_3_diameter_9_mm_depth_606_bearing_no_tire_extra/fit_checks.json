@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "lower": "7ab18022bb77080e01b451ae28e4c3055a0643b011a70a01b9765276ff1dec6f",
+    "upper": "2d987355ca8c58a04a674f6a9867e137821f2a55af56803dea070355dd30d97f",
+    "bearing": "e762c91bd69b0d254ea36be69033d8405f5e36cb55896930918bcfd695f81c95",
+    "nut": "7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9",
+    "screw": "5dca7fefcac46ca42679a871336ed5bcb3507a1675c83776be5b141c5ea479f8"
+  },
+  "shoulder_mm": 1.5,
+  "diametral_clearance_mm": 0.15,
+  "scope": "CAD only. Test bearing retention, rotation and printed tolerances on the actual assembly.",
+  "stations": 4,
+  "tip_past_nut_mm": 1.55,
+  "tip_past_rim_mm": 1.45,
+  "overlap_mm3": {
+    "lower_bearing": 0.0,
+    "upper_bearing": 0.0,
+    "lower_nut": 3.13115457709993e-07,
+    "upper_nut": 2.483685023572472e-07,
+    "lower_screw": 0.0,
+    "upper_screw": 0.0
+  }
+}

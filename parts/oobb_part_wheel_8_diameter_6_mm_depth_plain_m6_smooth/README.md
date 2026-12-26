@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 8 unit smooth wheel (119 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: thrivechimneyheart
 bip_39_3_word_space: thrive chimney heart
 bip_39_3_word_underscore: thrive_chimney_heart
+bip_39_4_word_array:
+- thrive
+- chimney
+- heart
+- lend
+bip_39_4_word_no_space: thrivechimneyheartlend
+bip_39_4_word_space: thrive chimney heart lend
+bip_39_4_word_underscore: thrive_chimney_heart_lend
 bip_39_full_array:
 - thrive
 - chimney
@@ -81,8 +91,9 @@ md5_10_upper: E12501A93F
 md5_5: e1250
 md5_5_upper: E1250
 md5_6: e12501
-md5_6_alpha: 8s935
-md5_6_alpha_upper: 8S935
+md5_6_alpha: 8s935y
+md5_6_alpha_legacy: 8s935
+md5_6_alpha_upper: 8S935Y
 md5_6_upper: E12501
 name: Oobb Part Wheel 8 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 8 Diameter 6 Mm Depth Plain M6 Smooth

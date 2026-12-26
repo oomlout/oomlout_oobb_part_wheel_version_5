@@ -11,9 +11,11 @@ files:
     part_id: oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
     name: 29 mm extrusion roller (606)
     source_stls:
-    - parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl
+    - parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_1/3dpr.stl
+    - parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/part_2/3dpr.stl
     source_sha256:
-    - d67ce23c6d165f2cf6537f8264dc5ef3ab240db2dbe28bd33efdf9ac2a76d2c0
+    - 117884eae56270bcecf37c399c99d1b48e74fc46341802b0c1daf37a489c915d
+    - 117884eae56270bcecf37c399c99d1b48e74fc46341802b0c1daf37a489c915d
     objects:
     - name: 29 mm extrusion roller (606) · 1
       filament: 2

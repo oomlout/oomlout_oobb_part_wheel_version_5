@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 10 unit grooved wheel (149 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: dashauctionguitar
 bip_39_3_word_space: dash auction guitar
 bip_39_3_word_underscore: dash_auction_guitar
+bip_39_4_word_array:
+- dash
+- auction
+- guitar
+- blast
+bip_39_4_word_no_space: dashauctionguitarblast
+bip_39_4_word_space: dash auction guitar blast
+bip_39_4_word_underscore: dash_auction_guitar_blast
 bip_39_full_array:
 - dash
 - auction
@@ -86,8 +96,9 @@ md5_10_upper: 37A1DD9F0B
 md5_5: 37a1d
 md5_5_upper: 37A1D
 md5_6: 37a1dd
-md5_6_alpha: 2657h
-md5_6_alpha_upper: 2657H
+md5_6_alpha: 2657ha
+md5_6_alpha_legacy: 2657h
+md5_6_alpha_upper: 2657HA
 md5_6_upper: 37A1DD
 name: Oobb Part Wheel 10 Diameter 6 Mm Depth Plain M6 358 Oring Type
 name_no_class: Oobb Part Wheel 10 Diameter 6 Mm Depth Plain M6 358 Oring Type

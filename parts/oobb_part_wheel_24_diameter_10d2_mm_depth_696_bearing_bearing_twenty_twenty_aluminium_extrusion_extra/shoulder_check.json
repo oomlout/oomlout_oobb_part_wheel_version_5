@@ -1,0 +1,87 @@
+{
+  "standard": {
+    "file": "working.3mf",
+    "plate": 1,
+    "sha256": "fa06fca21f3e9107df306b7ae185b6bef28698057c95c69b55dc5f966089addf",
+    "slicer": "Bambu Studio 02.09.02.65",
+    "objects": 2,
+    "filament_slots": [
+      2
+    ],
+    "gcode_bytes": 264118,
+    "warnings": "",
+    "layers": [
+      {
+        "height_mm": 0.2,
+        "bore_wall_radius_mm": {
+          "2": 7.948,
+          "1": 7.948
+        }
+      },
+      {
+        "height_mm": 0.2,
+        "bore_wall_radius_mm": {
+          "2": 7.758,
+          "1": 7.758
+        }
+      }
+    ]
+  },
+  "recommended": {
+    "file": "bearing_shoulder.3mf",
+    "plate": 1,
+    "sha256": "cf73c7c04e1e5a14dc259389cd3dba5c0b55cd7b63a6e6ec7db4ca917ab1f5f0",
+    "slicer": "Bambu Studio 02.09.02.65",
+    "objects": 2,
+    "filament_slots": [
+      2
+    ],
+    "gcode_bytes": 277486,
+    "warnings": "",
+    "layers": [
+      {
+        "height_mm": 0.1,
+        "bore_wall_radius_mm": {
+          "2": 6.173,
+          "1": 6.173
+        }
+      },
+      {
+        "height_mm": 0.2,
+        "bore_wall_radius_mm": {
+          "2": 7.759,
+          "1": 7.759
+        }
+      }
+    ]
+  },
+  "scope": "Toolpath radii only. Check the printed shoulders before fitting the bearings.",
+  "combined": {
+    "file": "working.3mf",
+    "plate": 7,
+    "sha256": "46e38526452428a5d0ec6e9913050c0bc59a1badb03d5c56db21f3487eea107a",
+    "slicer": "Bambu Studio 02.09.02.65",
+    "objects": 2,
+    "filament_slots": [
+      2
+    ],
+    "gcode_bytes": 264372,
+    "warnings": "",
+    "layers": [
+      {
+        "height_mm": 0.2,
+        "bore_wall_radius_mm": {
+          "12": 7.948,
+          "11": 7.948
+        }
+      },
+      {
+        "height_mm": 0.2,
+        "bore_wall_radius_mm": {
+          "12": 7.758,
+          "11": 7.758
+        }
+      }
+    ]
+  }
+}

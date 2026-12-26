@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 5 unit grooved wheel (74 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: forwardrelaxperfect
 bip_39_3_word_space: forward relax perfect
 bip_39_3_word_underscore: forward_relax_perfect
+bip_39_4_word_array:
+- forward
+- relax
+- perfect
+- document
+bip_39_4_word_no_space: forwardrelaxperfectdocument
+bip_39_4_word_space: forward relax perfect document
+bip_39_4_word_underscore: forward_relax_perfect_document
 bip_39_full_array:
 - forward
 - relax
@@ -86,8 +96,9 @@ md5_10_upper: 5BD6A28C20
 md5_5: 5bd6a
 md5_5_upper: 5BD6A
 md5_6: 5bd6a2
-md5_6_alpha: 3l02q
-md5_6_alpha_upper: 3L02Q
+md5_6_alpha: 3l02qt
+md5_6_alpha_legacy: 3l02q
+md5_6_alpha_upper: 3L02QT
 md5_6_upper: 5BD6A2
 name: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 335 Oring Type
 name_no_class: Oobb Part Wheel 5 Diameter 6 Mm Depth Plain M6 335 Oring Type

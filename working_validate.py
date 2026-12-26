@@ -15,6 +15,7 @@ import yaml
 
 from working_navigation import leaf_path
 from working_oomp import records
+from working_oomp_populate import catalogue
 from working_scad import centred_grid
 
 
@@ -79,6 +80,13 @@ def check_index(folder, expected, **kwargs):
         with ZipFile(file) as archive:
             if archive.testzip():
                 raise ValueError(f"Corrupt 3MF {file}")
+            model = ElementTree.fromstring(archive.read("Metadata/model_settings.config"))
+            names = {o.get("id"): o.find("metadata[@key='name']").get("value")
+                     for o in model.findall("object")}
+            saved = [sorted(names[v.get("value")] for v in p.findall("model_instance/metadata[@key='object_id']"))
+                     for p in model.findall("plate")]
+            if saved != [sorted(v["name"] for v in p["objects"]) for p in volume["plates"]]:
+                raise ValueError(f"Wrong physical objects in {file}")
         check = checks.get(file.name)
         if sliced and not check:
             raise ValueError(f"No slice results for {file}")
@@ -90,14 +98,21 @@ def check_index(folder, expected, **kwargs):
             count = expected[identity]
             if number != plate["plate"] or count != len(plate["objects"]) or count != plate["printed_pieces"]:
                 raise ValueError(f"Wrong plate or quantity in {file} for {identity}")
-            source = Path("parts") / identity / "3dpr_solidcraft.stl"
-            if plate["source_stls"] != [source.as_posix()]:
+            design = Path("parts") / identity
+            record = yaml.safe_load((design / "working.yaml").read_bytes())
+            sources = [design / "3dpr_solidcraft.stl"]
+            if record.get("assembly_required"):
+                sources = [design / f"part_{s['index']}" / "3dpr.stl"
+                           for s in record["oobb_details"]["printed_pieces"]]
+            if (plate["source_stls"] != [p.as_posix() for p in sources]
+                    or any(o["filament"] != 2 for o in plate["objects"])):
                 raise ValueError(f"Wrong source for {identity}")
-            verify_hash(source, plate["source_sha256"][0])
+            for source, checksum in zip(sources, plate["source_sha256"], strict=True):
+                verify_hash(source, checksum)
             if check:
                 result = check["plates"][number - 1]
                 if (result["objects"] != count or result["warnings"] or result["plate"] != number
-                        or result["gcode_bytes"] <= 0 or result["filament_slots"] != [2]):
+                        or result["gcode_bytes"] <= 0 or result["filament_slots"] != [2] or result["filament_changes"]):
                     raise ValueError(f"Review slice results for {identity}")
     if seen != list(expected) or len(seen) != data["total_plates"]:
         raise ValueError(f"Plate order or selection differs from populate in {folder}")
@@ -106,16 +121,29 @@ def check_index(folder, expected, **kwargs):
 def main(**kwargs):
     part_filter = kwargs.get("filter", "")
     expected = {}
+    definitions = catalogue(filter=part_filter)
     renders = json.loads(Path("presentation/catalogue.json").read_bytes())["renders"]
     images = {(render["id"], render["variant"]): render for render in renders}
     pages = []
     for folder, part in records(filter=part_filter):
         identity = part["id"]
+        source_record = yaml.safe_load((Path("parts_source")/identity/"working.yaml").read_bytes())
+        if source_record != definitions[identity] or any(part.get(key)!=v for key,v in source_record.items()):
+            raise ValueError(f"Repopulate and materialise {identity}")
+        if bool(part["oobb_details"]["bearing"]) != bool(part.get("assembly_required")):
+            raise ValueError(f"Check bearing guide declaration for {identity}")
         expected[identity] = part["copies"] * part["bodies_per_stl"]
         check_index(folder, {identity: expected[identity]}, **kwargs)
         ElementTree.parse(folder / "label_oomp.svg")
         leaf = leaf_path(part)
-        pages.extend((folder / "README.md", leaf / "README.md"))
+        pages.extend((folder / "README.md", folder / "README_AI.md", leaf / "README.md"))
+        if part.get("assembly_required"):
+            from working_verify import check_guide
+            check_guide(folder.resolve(), part, **kwargs)
+            pages.extend(folder.glob("part_*/README.md"))
+        if part.get("fit", {}).get("first_layer_mm"):
+            from working_shoulder import check
+            check(folder, part, **kwargs)
         if (leaf / "oomp_id.txt").read_text().strip() != identity:
             raise ValueError(f"Wrong navigation ID at {leaf}")
         for mode in ("true", "3dpr"):
@@ -141,13 +169,14 @@ def main(**kwargs):
     if not part_filter:
         check_studio()
         check_index(Path("output/main"), expected, **kwargs)
-        pages.extend((Path("README.md"), Path("output/main/README.md")))
+        pages.extend((Path("README.md"), Path("README_AI.md"), Path("output/main/README.md")))
         pages.extend(Path("navigation_oobb").rglob("README.md"))
         ids = [p.read_text().strip() for p in Path("navigation_oobb").rglob("oomp_id.txt")]
         if sorted(ids) != sorted(expected):
             raise ValueError("Navigation leaves differ from the active catalogue")
     for page in set(pages):
-        for link in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
+        text = page.read_text(encoding="utf-8")
+        for link in re.findall(r'\]\(([^)]+)\)', text) + re.findall(r'src="([^"]+)"', text):
             if not link.startswith(("https://", "#")) and not (page.parent / unquote(link.split("#", 1)[0])).exists():
                 raise ValueError(f"Broken link in {page}: {link}")
     print(f"Validated {len(expected)} designs, {sum(expected.values())} pieces and {len(set(pages))} pages.")
@@ -157,4 +186,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--slice", action="store_true", dest="slice_profiles", help="Require saved slice results")
     parser.add_argument("--filter", default="")
+    parser.add_argument("--scad", action="store_true", help="Recompile each isolated wheel piece")
+    parser.add_argument("--browser", action="store_true", help="Check all offline guide pages at both widths")
     main(**vars(parser.parse_args()))

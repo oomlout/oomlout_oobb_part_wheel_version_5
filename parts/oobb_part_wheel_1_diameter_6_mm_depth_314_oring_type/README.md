@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 23.75 mm O-ring wheel (314)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -44,6 +46,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: flipchoicebanner
 bip_39_3_word_space: flip choice banner
 bip_39_3_word_underscore: flip_choice_banner
+bip_39_4_word_array:
+- flip
+- choice
+- banner
+- steak
+bip_39_4_word_no_space: flipchoicebannersteak
+bip_39_4_word_space: flip choice banner steak
+bip_39_4_word_underscore: flip_choice_banner_steak
 bip_39_full_array:
 - flip
 - choice
@@ -77,8 +87,9 @@ md5_10_upper: 590504496A
 md5_5: '59050'
 md5_5_upper: '59050'
 md5_6: '590504'
-md5_6_alpha: 3h1j8
-md5_6_alpha_upper: 3H1J8
+md5_6_alpha: 3h1j8x
+md5_6_alpha_legacy: 3h1j8
+md5_6_alpha_upper: 3H1J8X
 md5_6_upper: '590504'
 name: Oobb Part Wheel 1 Diameter 6 Mm Depth 314 Oring Type
 name_no_class: Oobb Part Wheel 1 Diameter 6 Mm Depth 314 Oring Type

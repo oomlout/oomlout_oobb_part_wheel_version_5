@@ -176,3 +176,5 @@ cython_debug/
 /output/tmp*/
 /parts/*/true.stl
 /parts/*/3dpr.stl
+!presentation/scripts/lib/
+!presentation/scripts/lib/*.py

@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 14 unit smooth wheel (209 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: peaceproudclaim
 bip_39_3_word_space: peace proud claim
 bip_39_3_word_underscore: peace_proud_claim
+bip_39_4_word_array:
+- peace
+- proud
+- claim
+- dish
+bip_39_4_word_no_space: peaceproudclaimdish
+bip_39_4_word_space: peace proud claim dish
+bip_39_4_word_underscore: peace_proud_claim_dish
 bip_39_full_array:
 - peace
 - proud
@@ -81,8 +91,9 @@ md5_10_upper: A1D598A69F
 md5_5: a1d59
 md5_5_upper: A1D59
 md5_6: a1d598
-md5_6_alpha: 6bbmg
-md5_6_alpha_upper: 6BBMG
+md5_6_alpha: 6bbmgb
+md5_6_alpha_legacy: 6bbmg
+md5_6_alpha_upper: 6BBMGB
 md5_6_upper: A1D598
 name: Oobb Part Wheel 14 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 14 Diameter 6 Mm Depth Plain M6 Smooth

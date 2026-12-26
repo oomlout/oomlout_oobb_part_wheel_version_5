@@ -1,6 +1,12 @@
 <!-- oobb-presentation:start -->
 # 24 mm extrusion roller (696)
 
+**[Print with 0.1 mm first layer](bearing_shoulder.3mf)** · [Toolpath comparison](shoulder_check.json)
+
+The 0.2 mm standard slice omits both bearing shoulders. Use the project above.
+
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Standard project for comparison](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -30,6 +36,7 @@ Use the [print-adjusted STL](3dpr_solidcraft.stl) for printing. The [nominal mod
 <summary>Full OOMP metadata</summary>
 
 ```yaml
+assembly_required: true
 bip_39_2_word_array:
 - crane
 - smooth
@@ -43,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: cranesmoothtobacco
 bip_39_3_word_space: crane smooth tobacco
 bip_39_3_word_underscore: crane_smooth_tobacco
+bip_39_4_word_array:
+- crane
+- smooth
+- tobacco
+- race
+bip_39_4_word_no_space: cranesmoothtobaccorace
+bip_39_4_word_space: crane smooth tobacco race
+bip_39_4_word_underscore: crane_smooth_tobacco_race
 bip_39_full_array:
 - crane
 - smooth
@@ -62,7 +77,88 @@ bip_39_full_space: crane smooth tobacco race pumpkin among tooth mosquito cigar 
 bip_39_full_underscore: crane_smooth_tobacco_race_pumpkin_among_tooth_mosquito_cigar_awesome_infant_fiscal
 bodies_per_stl: 1
 copies: 2
+cut_stock: false
 directory: parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+fit:
+  bearing_id: 6
+  bearing_od: 15
+  bearing_width: 5
+  evidence: Production mesh sections, working_scad.get_wheel and OOMP display models.
+    All dimensions in mm.
+  first_layer_mm: 0.1
+  opening_diameter: 11.55
+  seat_diameter: 15.1
+  shoulder: 0.1
+guide:
+  hardware:
+    bearing:
+      id: hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth
+      material: steel
+      name: 696 bearing
+      quantity: 2
+      repo: oomp_bearing_version_5
+  notes:
+  - Use bearing_shoulder.3mf with its 0.1 mm first layer. The standard 0.2 mm slice
+    misses both shoulders. Check both printed lips.
+  - Print one plate in teal PLA using the supplied orientation. Clear loose strands
+    from the bearing seat.
+  - Fit is based on CAD. Check clearances on a trial print. Never force a bearing
+    into a tight seat.
+  - 696 bearing. Inside diameter 6 mm, outside diameter 15 mm, width 5 mm. The mounting
+    axle is separate.
+  - The axle and retention hardware depend on your frame. Keep the wide faces together
+    during mounting.
+  steps:
+  - action: Take both copies from the plate. Bring the wide flat faces together. The
+      two bearing openings face out.
+    add:
+    - lower
+    - upper
+    eye:
+    - 1
+    - -1.5
+    - 0.8
+    move:
+      upper:
+      - 0
+      - 0
+      - 8
+    title: Match the faces
+  - action: Support the halves. Lower one bearing into the upper opening. Apply pressure
+      to the outer race only.
+    add:
+    - bearing_1
+    move:
+      bearing_1:
+      - 0
+      - 0
+      - 8
+    title: First bearing
+  - action: Hold both halves together and turn them over. Seat the second bearing
+      squarely in the remaining opening.
+    add:
+    - bearing_2
+    eye:
+    - 1
+    - -1.45
+    - -1.2
+    move:
+      bearing_2:
+      - 0
+      - 0
+      - -8
+    title: Second bearing
+  - action: Keep both wide faces together on your 6 mm axle. Check that both halves
+      roll freely before mounting on the extrusion.
+    add: []
+    eye:
+    - 1
+    - -1.5
+    - 0.3
+    move: {}
+    title: Check alignment
+  subtitle: 696 bearings   /   20 x 20 mm extrusion
+  title: 24 mm roller
 id: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
 id_no_class: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
 id_no_size: oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
@@ -76,8 +172,9 @@ md5_10_upper: 32599F8CD8
 md5_5: '32599'
 md5_5_upper: '32599'
 md5_6: 32599f
-md5_6_alpha: 1yq3j
-md5_6_alpha_upper: 1YQ3J
+md5_6_alpha: 1yq3jp
+md5_6_alpha_legacy: 1yq3j
+md5_6_alpha_upper: 1YQ3JP
 md5_6_upper: 32599F
 name: Oobb Part Wheel 24 Diameter 10D2 Mm Depth 696 Bearing Bearing Twenty Twenty
   Aluminium Extrusion Extra
@@ -99,12 +196,29 @@ oobb_details:
   oring_type: ''
   outside_mm: 24
   pitch: 15
+  printed_pieces:
+  - centre_x_mm: 0
+    index: 1
+    name: First roller half
+    plate: 1
+    role: lower
+    slot: 2
+    source: 3dpr_half
+  - centre_x_mm: 0
+    index: 2
+    name: Second roller half
+    plate: 1
+    role: upper
+    slot: 2
+    source: 3dpr_half
   roller: true
   run_scad: true
   run_solidcraft: true
   split: false
 oobb_type: wheel
 oomp_key: oomp_oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+printed_alpha: 1yq3jp
+printed_bip39: crane_smooth_tobacco_race
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -224,7 +338,7 @@ taxonomy_9: ''
 
 ## Parts
 
-Two 696 bearings and a 6 mm axle. The STL contains one half. The 3MF includes two copies.
+Two 696 bearings. Supply a 6 mm axle for your frame. The STL contains one half. The 3MF includes two copies. Use bearing_shoulder.3mf. The standard first layer omits both retaining lips.
 
 ### Print plates
 
@@ -234,13 +348,66 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | 24 mm extrusion roller (696) | 2 | Print both copies with the wide faces down. |
+| 1 | 24 mm extrusion roller (696) | 2 | Use bearing_shoulder.3mf from this design. The standard 0.2 mm first layer omits both 696 bearing lips. |
 
 [Plate details (YAML)](plates.yaml)
 
+### Individual prints
+
+| Preview | Piece | Plate | Code | Files |
+| --- | --- | --- | --- | --- |
+| [<img src="part_1/3dpr.png" alt="First roller half" width="104">](part_1/) | [First roller half](part_1/) | 1 | [1yq3jp_1](https://oom.lt/a/1yq3jp_1) | [STL](part_1/3dpr.stl) · [SCAD](part_1/3dpr.scad) · [PNG](part_1/3dpr.png) |
+| [<img src="part_2/3dpr.png" alt="Second roller half" width="104">](part_2/) | [Second roller half](part_2/) | 1 | [1yq3jp_2](https://oom.lt/a/1yq3jp_2) | [STL](part_2/3dpr.stl) · [SCAD](part_2/3dpr.scad) · [PNG](part_2/3dpr.png) |
+
+### Purchased hardware
+
+- 2 × [696 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth)
+
+Use the part names for direct links if a short code is unavailable.
+
 ## Assembly
 
-Place the wide flat faces together with the bearing seats facing out. Check the axle spacing and clearance against your extrusion. The inner shoulder is only 0.1 mm thick per half. Check that your slicer retains this step before printing.
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
 
-Physical fit has not been tested.
+[<img src="assembly/assembled.png" width="480" alt="Assembled wheel">](assembly/assembled.png)
+
+- Use bearing_shoulder.3mf with its 0.1 mm first layer. The standard 0.2 mm slice misses both shoulders. Check both printed lips.
+- Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.
+- Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.
+- 696 bearing. Inside diameter 6 mm, outside diameter 15 mm, width 5 mm. The mounting axle is separate.
+- The axle and retention hardware depend on your frame. Keep the wide faces together during mounting.
+
+### 1. Match the faces
+
+Take both copies from the plate. Bring the wide flat faces together. The two bearing openings face out.
+
+- 1 × [First roller half](part_1/) ([1yq3jp_1](https://oom.lt/a/1yq3jp_1))
+- 1 × [Second roller half](part_2/) ([1yq3jp_2](https://oom.lt/a/1yq3jp_2))
+
+[<img src="assembly/cards/step_01.png" width="500" alt="Match the faces">](assembly/cards/step_01.png)
+
+### 2. First bearing
+
+Support the halves. Lower one bearing into the upper opening. Apply pressure to the outer race only.
+
+- 1 × [696 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth) ([4vgiyx](https://oom.lt/a/4vgiyx))
+
+[<img src="assembly/cards/step_02.png" width="500" alt="First bearing">](assembly/cards/step_02.png)
+
+### 3. Second bearing
+
+Hold both halves together and turn them over. Seat the second bearing squarely in the remaining opening.
+
+- 1 × [696 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth) ([4vgiyx](https://oom.lt/a/4vgiyx))
+
+[<img src="assembly/cards/step_03.png" width="500" alt="Second bearing">](assembly/cards/step_03.png)
+
+### 4. Check alignment
+
+Keep both wide faces together on your 6 mm axle. Check that both halves roll freely before mounting on the extrusion.
+
+
+[<img src="assembly/cards/step_04.png" width="500" alt="Check alignment">](assembly/cards/step_04.png)
+
+Physical fit has not been tested. [CAD clearance report](fit_checks.json) · [Assembly record](assembly/assembly_manifest.json) · [Printed piece codes](pieces.json)
 <!-- oobb-presentation:end -->

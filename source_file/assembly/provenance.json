@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hardware_nut_m3",
+    "repo": "oomp_hardware_bolt_version_5",
+    "file": "hardware_nut_m3.glb",
+    "sha256": "7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9",
+    "source": "parts/hardware_nut_m3/three_d_model/model_display.glb",
+    "revision": "579e4fe20b197dc501669f77a2bb3c4fe687ffaa"
+  },
+  {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+    "repo": "oomp_hardware_screw_version_5",
+    "file": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length.glb",
+    "sha256": "5dca7fefcac46ca42679a871336ed5bcb3507a1675c83776be5b141c5ea479f8",
+    "source": "parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length/three_d_model/model_display.glb",
+    "revision": "cba2473b02256e729036d76c8e88e193b1c0158c"
+  },
+  {
+    "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+    "file": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth.glb",
+    "repo": "oomp_bearing_version_5",
+    "source": "parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth/three_d_model/model_display.glb",
+    "sha256": "e762c91bd69b0d254ea36be69033d8405f5e36cb55896930918bcfd695f81c95",
+    "revision": "070eefa74429bc97f13f63909f7ea78a860446fb"
+  },
+  {
+    "id": "hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth",
+    "file": "hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth.glb",
+    "repo": "oomp_bearing_version_5",
+    "source": "parts/hardware_bearing_600_series_696_size_6_mm_id_15_mm_od_5_mm_depth/three_d_model/model_display.glb",
+    "sha256": "ce98927c58be688dbb5261f2d4b9502b639480088719c610d04cea3dd832cd62",
+    "revision": "070eefa74429bc97f13f63909f7ea78a860446fb"
+  }
+]

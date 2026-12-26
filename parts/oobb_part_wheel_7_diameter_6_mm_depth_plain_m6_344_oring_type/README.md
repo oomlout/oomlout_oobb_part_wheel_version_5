@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 7 unit grooved wheel (104 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: immunegaragederive
 bip_39_3_word_space: immune garage derive
 bip_39_3_word_underscore: immune_garage_derive
+bip_39_4_word_array:
+- immune
+- garage
+- derive
+- remove
+bip_39_4_word_no_space: immunegaragederiveremove
+bip_39_4_word_space: immune garage derive remove
+bip_39_4_word_underscore: immune_garage_derive_remove
 bip_39_full_array:
 - immune
 - garage
@@ -86,8 +96,9 @@ md5_10_upper: 71ABECEDDA
 md5_5: 71abe
 md5_5_upper: 71ABE
 md5_6: 71abec
-md5_6_alpha: 4fo4s
-md5_6_alpha_upper: 4FO4S
+md5_6_alpha: 4fo4sa
+md5_6_alpha_legacy: 4fo4s
+md5_6_alpha_upper: 4FO4SA
 md5_6_upper: 71ABEC
 name: Oobb Part Wheel 7 Diameter 6 Mm Depth Plain M6 344 Oring Type
 name_no_class: Oobb Part Wheel 7 Diameter 6 Mm Depth Plain M6 344 Oring Type

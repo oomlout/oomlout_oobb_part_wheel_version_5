@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 14 unit grooved wheel (209 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -53,6 +55,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: cameraisolatefiber
 bip_39_3_word_space: camera isolate fiber
 bip_39_3_word_underscore: camera_isolate_fiber
+bip_39_4_word_array:
+- camera
+- isolate
+- fiber
+- pyramid
+bip_39_4_word_no_space: cameraisolatefiberpyramid
+bip_39_4_word_space: camera isolate fiber pyramid
+bip_39_4_word_underscore: camera_isolate_fiber_pyramid
 bip_39_full_array:
 - camera
 - isolate
@@ -86,8 +96,9 @@ md5_10_upper: 20AED156D7
 md5_5: 20aed
 md5_5_upper: 20AED
 md5_6: 20aed1
-md5_6_alpha: 19wpd
-md5_6_alpha_upper: 19WPD
+md5_6_alpha: 19wpdb
+md5_6_alpha_legacy: 19wpd
+md5_6_alpha_upper: 19WPDB
 md5_6_upper: 20AED1
 name: Oobb Part Wheel 14 Diameter 6 Mm Depth Plain M6 369 Oring Type
 name_no_class: Oobb Part Wheel 14 Diameter 6 Mm Depth Plain M6 369 Oring Type

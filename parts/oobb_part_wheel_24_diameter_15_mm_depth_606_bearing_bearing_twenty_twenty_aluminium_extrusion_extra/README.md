@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 24 mm extrusion roller (606)
 
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -30,6 +32,7 @@ Use the [print-adjusted STL](3dpr_solidcraft.stl) for printing. The [nominal mod
 <summary>Full OOMP metadata</summary>
 
 ```yaml
+assembly_required: true
 bip_39_2_word_array:
 - paddle
 - mix
@@ -43,6 +46,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: paddlemixfatal
 bip_39_3_word_space: paddle mix fatal
 bip_39_3_word_underscore: paddle_mix_fatal
+bip_39_4_word_array:
+- paddle
+- mix
+- fatal
+- fiber
+bip_39_4_word_no_space: paddlemixfatalfiber
+bip_39_4_word_space: paddle mix fatal fiber
+bip_39_4_word_underscore: paddle_mix_fatal_fiber
 bip_39_full_array:
 - paddle
 - mix
@@ -61,7 +72,87 @@ bip_39_full_space: paddle mix fatal fiber adapt mean knee frame jar young mammal
 bip_39_full_underscore: paddle_mix_fatal_fiber_adapt_mean_knee_frame_jar_young_mammal_nature
 bodies_per_stl: 1
 copies: 2
+cut_stock: false
 directory: parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+fit:
+  bearing_id: 6
+  bearing_od: 17
+  bearing_width: 6
+  evidence: Production mesh sections, working_scad.get_wheel and OOMP display models.
+    All dimensions in mm.
+  opening_diameter: 14.575
+  seat_diameter: 17.15
+  shoulder: 1.5
+guide:
+  hardware:
+    bearing:
+      id: hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth
+      material: steel
+      name: 606 bearing
+      quantity: 2
+      repo: oomp_bearing_version_5
+  notes:
+  - The taper ends about 0.65 mm short of the outer bearing face. Expect an exposed
+    race. Check the thin edge before use.
+  - Print one plate in teal PLA using the supplied orientation. Clear loose strands
+    from the bearing seat.
+  - Fit is based on CAD. Check clearances on a trial print. Never force a bearing
+    into a tight seat.
+  - 606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting
+    axle is separate.
+  - The axle and retention hardware depend on your frame. Keep the wide faces together
+    during mounting.
+  steps:
+  - action: Take both copies from the plate. Bring the wide flat faces together. The
+      two bearing openings face out.
+    add:
+    - lower
+    - upper
+    eye:
+    - 1
+    - -1.5
+    - 0.8
+    move:
+      upper:
+      - 0
+      - 0
+      - 8
+    title: Match the faces
+  - action: Support the halves. Lower one bearing into the upper opening. Apply pressure
+      to the outer race only.
+    add:
+    - bearing_1
+    move:
+      bearing_1:
+      - 0
+      - 0
+      - 8
+    title: First bearing
+  - action: Hold both halves together and turn them over. Seat the second bearing
+      squarely in the remaining opening.
+    add:
+    - bearing_2
+    eye:
+    - 1
+    - -1.45
+    - -1.2
+    move:
+      bearing_2:
+      - 0
+      - 0
+      - -8
+    title: Second bearing
+  - action: Keep both wide faces together on your 6 mm axle. Check that both halves
+      roll freely before mounting on the extrusion.
+    add: []
+    eye:
+    - 1
+    - -1.5
+    - 0.3
+    move: {}
+    title: Check alignment
+  subtitle: 606 bearings   /   20 x 20 mm extrusion
+  title: 24 mm roller
 id: oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
 id_no_class: oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
 id_no_size: oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
@@ -75,8 +166,9 @@ md5_10_upper: 9ED1C14E2A
 md5_5: 9ed1c
 md5_5_upper: 9ED1C
 md5_6: 9ed1c1
-md5_6_alpha: 6735t
-md5_6_alpha_upper: 6735T
+md5_6_alpha: 6735tf
+md5_6_alpha_legacy: 6735t
+md5_6_alpha_upper: 6735TF
 md5_6_upper: 9ED1C1
 name: Oobb Part Wheel 24 Diameter 15 Mm Depth 606 Bearing Bearing Twenty Twenty Aluminium
   Extrusion Extra
@@ -98,12 +190,29 @@ oobb_details:
   oring_type: ''
   outside_mm: 24
   pitch: 15
+  printed_pieces:
+  - centre_x_mm: 0
+    index: 1
+    name: First roller half
+    plate: 1
+    role: lower
+    slot: 2
+    source: 3dpr_half
+  - centre_x_mm: 0
+    index: 2
+    name: Second roller half
+    plate: 1
+    role: upper
+    slot: 2
+    source: 3dpr_half
   roller: true
   run_scad: true
   run_solidcraft: true
   split: false
 oobb_type: wheel
 oomp_key: oomp_oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra
+printed_alpha: 6735tf
+printed_bip39: paddle_mix_fatal_fiber
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -223,7 +332,7 @@ taxonomy_9: ''
 
 ## Parts
 
-Two 606 bearings and a 6 mm axle. The STL contains one half. The 3MF includes two copies.
+Two 606 bearings. Supply a 6 mm axle for your frame. The STL contains one half. The 3MF includes two copies.
 
 ### Print plates
 
@@ -237,9 +346,62 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 [Plate details (YAML)](plates.yaml)
 
+### Individual prints
+
+| Preview | Piece | Plate | Code | Files |
+| --- | --- | --- | --- | --- |
+| [<img src="part_1/3dpr.png" alt="First roller half" width="104">](part_1/) | [First roller half](part_1/) | 1 | [6735tf_1](https://oom.lt/a/6735tf_1) | [STL](part_1/3dpr.stl) · [SCAD](part_1/3dpr.scad) · [PNG](part_1/3dpr.png) |
+| [<img src="part_2/3dpr.png" alt="Second roller half" width="104">](part_2/) | [Second roller half](part_2/) | 1 | [6735tf_2](https://oom.lt/a/6735tf_2) | [STL](part_2/3dpr.stl) · [SCAD](part_2/3dpr.scad) · [PNG](part_2/3dpr.png) |
+
+### Purchased hardware
+
+- 2 × [606 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth)
+
+Use the part names for direct links if a short code is unavailable.
+
 ## Assembly
 
-Place the wide flat faces together with the bearing seats facing out. Check the axle spacing and clearance against your extrusion. The 17 mm bearing seat intersects the taper before the nominal end face. The thin edge and exposed bearing need a fit check.
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
 
-Physical fit has not been tested.
+[<img src="assembly/assembled.png" width="480" alt="Assembled wheel">](assembly/assembled.png)
+
+- The taper ends about 0.65 mm short of the outer bearing face. Expect an exposed race. Check the thin edge before use.
+- Print one plate in teal PLA using the supplied orientation. Clear loose strands from the bearing seat.
+- Fit is based on CAD. Check clearances on a trial print. Never force a bearing into a tight seat.
+- 606 bearing. Inside diameter 6 mm, outside diameter 17 mm, width 6 mm. The mounting axle is separate.
+- The axle and retention hardware depend on your frame. Keep the wide faces together during mounting.
+
+### 1. Match the faces
+
+Take both copies from the plate. Bring the wide flat faces together. The two bearing openings face out.
+
+- 1 × [First roller half](part_1/) ([6735tf_1](https://oom.lt/a/6735tf_1))
+- 1 × [Second roller half](part_2/) ([6735tf_2](https://oom.lt/a/6735tf_2))
+
+[<img src="assembly/cards/step_01.png" width="500" alt="Match the faces">](assembly/cards/step_01.png)
+
+### 2. First bearing
+
+Support the halves. Lower one bearing into the upper opening. Apply pressure to the outer race only.
+
+- 1 × [606 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth) ([6jee9a](https://oom.lt/a/6jee9a))
+
+[<img src="assembly/cards/step_02.png" width="500" alt="First bearing">](assembly/cards/step_02.png)
+
+### 3. Second bearing
+
+Hold both halves together and turn them over. Seat the second bearing squarely in the remaining opening.
+
+- 1 × [606 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth) ([6jee9a](https://oom.lt/a/6jee9a))
+
+[<img src="assembly/cards/step_03.png" width="500" alt="Second bearing">](assembly/cards/step_03.png)
+
+### 4. Check alignment
+
+Keep both wide faces together on your 6 mm axle. Check that both halves roll freely before mounting on the extrusion.
+
+
+[<img src="assembly/cards/step_04.png" width="500" alt="Check alignment">](assembly/cards/step_04.png)
+
+Physical fit has not been tested. [CAD clearance report](fit_checks.json) · [Assembly record](assembly/assembly_manifest.json) · [Printed piece codes](pieces.json)
 <!-- oobb-presentation:end -->

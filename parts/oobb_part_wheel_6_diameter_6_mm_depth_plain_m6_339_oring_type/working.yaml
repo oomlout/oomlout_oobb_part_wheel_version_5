@@ -11,6 +11,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: drivesurgetrain
 bip_39_3_word_space: drive surge train
 bip_39_3_word_underscore: drive_surge_train
+bip_39_4_word_array:
+- drive
+- surge
+- train
+- detail
+bip_39_4_word_no_space: drivesurgetraindetail
+bip_39_4_word_space: drive surge train detail
+bip_39_4_word_underscore: drive_surge_train_detail
 bip_39_full_array:
 - drive
 - surge
@@ -44,8 +52,9 @@ md5_10_upper: 435B4B9C1E
 md5_5: 435b4
 md5_5_upper: 435B4
 md5_6: 435b4b
-md5_6_alpha: 2mm2z
-md5_6_alpha_upper: 2MM2Z
+md5_6_alpha: 2mm2zh
+md5_6_alpha_legacy: 2mm2z
+md5_6_alpha_upper: 2MM2ZH
 md5_6_upper: 435B4B
 name: Oobb Part Wheel 6 Diameter 6 Mm Depth Plain M6 339 Oring Type
 name_no_class: Oobb Part Wheel 6 Diameter 6 Mm Depth Plain M6 339 Oring Type

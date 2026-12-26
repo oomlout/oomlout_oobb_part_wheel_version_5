@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # 9 unit smooth wheel (134 mm)
 
+[Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -48,6 +50,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: sugardollfault
 bip_39_3_word_space: sugar doll fault
 bip_39_3_word_underscore: sugar_doll_fault
+bip_39_4_word_array:
+- sugar
+- doll
+- fault
+- model
+bip_39_4_word_no_space: sugardollfaultmodel
+bip_39_4_word_space: sugar doll fault model
+bip_39_4_word_underscore: sugar_doll_fault_model
 bip_39_full_array:
 - sugar
 - doll
@@ -81,8 +91,9 @@ md5_10_upper: D8C8154FC7
 md5_5: d8c81
 md5_5_upper: D8C81
 md5_6: d8c815
-md5_6_alpha: 8gi6t
-md5_6_alpha_upper: 8GI6T
+md5_6_alpha: 8gi6tn
+md5_6_alpha_legacy: 8gi6t
+md5_6_alpha_upper: 8GI6TN
 md5_6_upper: D8C815
 name: Oobb Part Wheel 9 Diameter 6 Mm Depth Plain M6 Smooth
 name_no_class: Oobb Part Wheel 9 Diameter 6 Mm Depth Plain M6 Smooth

@@ -1,0 +1,40 @@
+catalogue_plate: 21
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: wheel
+taxonomy_4: 7_diameter
+taxonomy_5: 6_mm_depth
+taxonomy_6: plain_m6
+taxonomy_7: 344_oring_type
+oobb_type: wheel
+oobb_details:
+  oobb_type: wheel
+  oobb_name: wheel
+  run_scad: true
+  run_solidcraft: true
+  diameter: 7
+  outside_mm: 104
+  depth: 6
+  bearing: ''
+  extra: plain
+  oring_type: '344'
+  pitch: 15
+  groove: 5.33
+  split: false
+  roller: false
+  centred: true
+  grid_limit_mm: 49.335
+  ring_id_mm: 97.79
+  groove_root_mm: 100.67
+  stretch_percent: 2.95
+name_proper: 7 unit grooved wheel (104 mm)
+bodies_per_stl: 1
+copies: 1
+taxonomy_8: ''
+taxonomy_9: ''
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
