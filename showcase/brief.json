@@ -1,36 +1,6 @@
 {
   "home": "README.md",
-  "id": "oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth",
-  "example": "a four-wheel chassis",
-  "purpose": "Choose wheels by outside diameter, axle and tyre profile. Compare a plain M6 bore with a bearing seat before choosing the hub.",
-  "caption": "Four 44 mm smooth wheels sit on two M6 × 65 mm OOMP hex bolts. The chassis is an illustration of axle spacing.",
-  "check": "Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.",
-  "verify": "Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present. Use the native STL for production.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
-  "photo": "",
-  "photo_path": null,
-  "links": [
-    [
-      "parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/",
-      "Example design"
-    ],
-    [
-      "parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl",
-      "Native STL"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "design",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -43,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }

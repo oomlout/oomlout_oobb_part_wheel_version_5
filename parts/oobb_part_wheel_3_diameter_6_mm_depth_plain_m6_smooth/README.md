@@ -2,6 +2,10 @@
 # 3 unit smooth wheel (44 mm)
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+
+**Before you print** — Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

@@ -48,13 +48,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present. Use the native STL for production.
+**Check the result** — Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present. Use the native STL for production. Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
 
 [Layout SCAD](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/3dpr.scad) · [Native print mesh](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl) · [Printer project](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/working.3mf) · [Plate assignments](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/plates.yaml)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.

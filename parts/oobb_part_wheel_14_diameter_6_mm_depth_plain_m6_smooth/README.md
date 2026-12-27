@@ -2,6 +2,8 @@
 # 14 unit smooth wheel (209 mm)
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

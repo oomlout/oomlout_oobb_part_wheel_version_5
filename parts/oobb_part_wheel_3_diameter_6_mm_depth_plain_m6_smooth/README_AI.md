@@ -48,7 +48,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present. Use the native STL for production.
+**Check the result** — Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present. Use the native STL for production. Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
 
 [Layout SCAD](3dpr.scad) · [Native print mesh](3dpr_solidcraft.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml)
 <!-- workshop:end -->
