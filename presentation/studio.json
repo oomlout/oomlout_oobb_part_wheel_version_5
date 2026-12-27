@@ -15,6 +15,24 @@
           "oring_type": "",
           "outside_mm": 74,
           "pitch": 15,
+          "printed_pieces": [
+            {
+              "centre_x_mm": 0,
+              "index": 1,
+              "name": "Lower half",
+              "plate": 1,
+              "role": "lower",
+              "slot": 2
+            },
+            {
+              "centre_x_mm": 90,
+              "index": 2,
+              "name": "Upper half",
+              "plate": 1,
+              "role": "upper",
+              "slot": 2
+            }
+          ],
           "roller": false,
           "run_scad": true,
           "run_solidcraft": true,
@@ -35,6 +53,26 @@
           "oring_type": "",
           "outside_mm": 29,
           "pitch": 15,
+          "printed_pieces": [
+            {
+              "centre_x_mm": 0,
+              "index": 1,
+              "name": "First roller half",
+              "plate": 1,
+              "role": "lower",
+              "slot": 2,
+              "source": "3dpr_half"
+            },
+            {
+              "centre_x_mm": 0,
+              "index": 2,
+              "name": "Second roller half",
+              "plate": 1,
+              "role": "upper",
+              "slot": 2,
+              "source": "3dpr_half"
+            }
+          ],
           "roller": true,
           "run_scad": true,
           "run_solidcraft": true,
@@ -213,6 +251,6 @@
     "script_sha256": "497f58e230cfc479f82fdc0499bc0e19ba454b25f1dcb2ee45d7f6c38d93f38a",
     "adapter_sha256": "5e23311accd208f1c8fd07935130c4411d2db1c89d464b318b95e2ea491064ba"
   },
-  "scene": "96f8f13991253aad8d7ea46cb6fa544ac842c6959715e42fe43180c3d56aab17",
-  "image": "8c923b501ad2d9d44adc22a16f454fd5afe34410072186c8885ac35abcf37161"
+  "scene": "934de64c69bcd818402f23438128e8c9a2a263ed544e61008c995a716e3d2aef",
+  "image": "124c2aec709c2381275ac4bf96d4d28c31ae00017c9d429a8f671640636a6ab1"
 }

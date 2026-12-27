@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempt_id": "f8e202637f9a",
+  "attempt_id": "25db66ab151c",
   "part_id": "oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra",
   "backend": "solidcraft",
   "mode": "true",
@@ -9,7 +9,7 @@
   "artifacts": [
     {
       "path": "parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true.solidcraft",
-      "sha256": "a1bc71b49025e25c60a5242a8a778a5f19b26e7abfe3169a7d74d06e76d5d535",
+      "sha256": "99f4b0aad312c6dac034c3da5f4eaccccf666194f7c159761fdb0d31853a8d4b",
       "format": "solidcraft",
       "units": "mm",
       "mode": "true",
@@ -37,7 +37,7 @@
   "provenance": {
     "source_state": {},
     "input_path": "parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/working.yaml",
-    "input_sha256": "20fbc891ef547a5ab7fbd3dc8dec120c8a20965f4eb1575cfed703572dc56a6e",
+    "input_sha256": "69e67533a248a5d4fefc00e2da095c5b066833bb5e1c4e5e8b030c9b2d01073b",
     "units": "mm",
     "catalog": {
       "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
@@ -51,7 +51,7 @@
     },
     "builder": {
       "path": "working_scad.py",
-      "sha256": "198bdc44f64b80ac36262a12f9146d74c32b0a7c3259aea0eab3b3302712030f",
+      "sha256": "b9a403ad942e2104d166388031fbdb79d12541da32b333bf5b39323def2a1932",
       "function": "get_wheel",
       "api": "solidcraft",
       "recipe_source": "working_scad"
@@ -384,12 +384,12 @@
     "status": "not_requested"
   },
   "reference_scad": "not_requested",
-  "build_key": "1aea4db479b240801280bac0f6db15815090b8dab83465c23443c7e1f8b45b5c",
+  "build_key": "1e4f49eef140b1417fc177ef2fcd37de83a5f42d5134f13ed5734c6c3ea302d1",
   "manifest": "parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/true_solidcraft_manifest.json",
   "published_files": [
     {
       "file": "true.solidcraft",
-      "sha256": "a1bc71b49025e25c60a5242a8a778a5f19b26e7abfe3169a7d74d06e76d5d535"
+      "sha256": "99f4b0aad312c6dac034c3da5f4eaccccf666194f7c159761fdb0d31853a8d4b"
     },
     {
       "file": "true.step",
@@ -409,7 +409,7 @@
     },
     {
       "file": "true_solidcraft_definition.json",
-      "sha256": "790a18efeee0e1ba00f4b65018c54c9606076868f7bec109e90f642a03316e7a"
+      "sha256": "f29fe94bbded324c87809f0ff0d177a4ce9bbf18ee0b834ed59aefe87bfebb75"
     },
     {
       "file": "true_solidcraft_structure.json",

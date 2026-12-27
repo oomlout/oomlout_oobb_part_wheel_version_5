@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempt_id": "45f0b40377b1",
+  "attempt_id": "ceff8abf2fb3",
   "part_id": "oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type",
   "backend": "solidcraft",
   "mode": "true",
@@ -9,7 +9,7 @@
   "artifacts": [
     {
       "path": "parts/oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type/true.solidcraft",
-      "sha256": "0928eb669320e4816ec793aeae43490bc2fb2ad1693f3ab2e82bbb7a553dfc20",
+      "sha256": "eda913c4e61451425cc9176b94a2b9b81a6fc40d82eb157642423e9fb4d75e0e",
       "format": "solidcraft",
       "units": "mm",
       "mode": "true",
@@ -37,7 +37,7 @@
   "provenance": {
     "source_state": {},
     "input_path": "parts/oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type/working.yaml",
-    "input_sha256": "43da747e17482a61961e5e99aa9b5a9f3abb5babf05fbf7160e189a76f6b6277",
+    "input_sha256": "76c06c0b5bb5fa60987c5baba80a8f79f8a9c8d39a9debc2c4531f37a2c380b7",
     "units": "mm",
     "catalog": {
       "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
@@ -384,12 +384,12 @@
     "status": "not_requested"
   },
   "reference_scad": "not_requested",
-  "build_key": "b3c2872d1db013700a8ea4052abbfe7a4b857fa84db9e58191a74ed04d400edd",
+  "build_key": "7e61c678b1728d94fdd8f7e7e32f47c8f108c710304be95eef3d6329ff078ba0",
   "manifest": "parts/oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type/true_solidcraft_manifest.json",
   "published_files": [
     {
       "file": "true.solidcraft",
-      "sha256": "0928eb669320e4816ec793aeae43490bc2fb2ad1693f3ab2e82bbb7a553dfc20"
+      "sha256": "eda913c4e61451425cc9176b94a2b9b81a6fc40d82eb157642423e9fb4d75e0e"
     },
     {
       "file": "true.step",
@@ -409,7 +409,7 @@
     },
     {
       "file": "true_solidcraft_definition.json",
-      "sha256": "7ecf0387cd107198d81a074337e4d9d2c00e81cca0e687304022fc5b4a3e3b53"
+      "sha256": "4a9fd61754ea55e33e34a27f9988b9e46ebfec0a68459e61081e1662fba0d594"
     },
     {
       "file": "true_solidcraft_structure.json",

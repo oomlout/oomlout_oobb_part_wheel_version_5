@@ -3,7 +3,7 @@
 
 [![24 mm extrusion roller (696)](../../../../../../../../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/thumbnail.png)](../../../../../../../../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/)
 
-[Part folder and fitting notes](../../../../../../../../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/) · [Print STL](../../../../../../../../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/3dpr_solidcraft.stl)
+[Part folder and fitting notes](../../../../../../../../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/) · [Print STL](3dpr_solidcraft.stl)
 
 **[Print with 0.1 mm first layer](../../../../../../../../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/bearing_shoulder.3mf)** · [Toolpath comparison](../../../../../../../../../parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/shoulder_check.json)
 

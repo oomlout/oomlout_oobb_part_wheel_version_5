@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempt_id": "a36170e1a44e",
+  "attempt_id": "8c2ecb3b3314",
   "part_id": "oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type",
   "backend": "solidcraft",
   "mode": "3dpr",
@@ -9,7 +9,7 @@
   "artifacts": [
     {
       "path": "parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/3dpr.solidcraft",
-      "sha256": "ecabe89dfac642a399947d9762c87b8e3459238231d5d44dd3663fd030da991b",
+      "sha256": "c96a3b96d92f9551ba9789f68b560f3a60f09006972f8903c8a38411f3151832",
       "format": "solidcraft",
       "units": "mm",
       "mode": "3dpr",
@@ -37,7 +37,7 @@
   "provenance": {
     "source_state": {},
     "input_path": "parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/working.yaml",
-    "input_sha256": "016a40f64f860d561c22f8c16fee077c7220ef9044e63e4079375053d77f455d",
+    "input_sha256": "50d6130d34834b2ae7dbb2c5a6572807cb8bbb5bca75ac42d0b8153101dc4a07",
     "units": "mm",
     "catalog": {
       "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
@@ -51,7 +51,7 @@
     },
     "builder": {
       "path": "working_scad.py",
-      "sha256": "198bdc44f64b80ac36262a12f9146d74c32b0a7c3259aea0eab3b3302712030f",
+      "sha256": "b9a403ad942e2104d166388031fbdb79d12541da32b333bf5b39323def2a1932",
       "function": "get_wheel",
       "api": "solidcraft",
       "recipe_source": "working_scad"
@@ -384,12 +384,12 @@
     "status": "not_requested"
   },
   "reference_scad": "not_requested",
-  "build_key": "17c2c3bba67ec6ae8cc11c87a87e2483a5708ec144dcb016b5bd8ea0dd548f5a",
+  "build_key": "0b06519c489855500d61808ad49bde841903042b99da34af740f0438d256f1eb",
   "manifest": "parts/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/3dpr_solidcraft_manifest.json",
   "published_files": [
     {
       "file": "3dpr.solidcraft",
-      "sha256": "ecabe89dfac642a399947d9762c87b8e3459238231d5d44dd3663fd030da991b"
+      "sha256": "c96a3b96d92f9551ba9789f68b560f3a60f09006972f8903c8a38411f3151832"
     },
     {
       "file": "3dpr.step",
@@ -409,7 +409,7 @@
     },
     {
       "file": "3dpr_solidcraft_definition.json",
-      "sha256": "1bc58cd297bf51602d2210be700ac7912fd7325c86b9cf346b39ba9b8fac8944"
+      "sha256": "51b21ee2621615509d1fb9850f1a2d65b1e961e63c38db8f9a9ee52493af60ef"
     },
     {
       "file": "3dpr_solidcraft_structure.json",

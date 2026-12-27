@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempt_id": "fc68879c1d35",
+  "attempt_id": "1e43638e884e",
   "part_id": "oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type",
   "backend": "solidcraft",
   "mode": "3dpr",
@@ -9,7 +9,7 @@
   "artifacts": [
     {
       "path": "parts/oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type/3dpr.solidcraft",
-      "sha256": "4bc40d3eee603cb1a20818de22fb5b76161ef9795fe801d65617dd5b9b0ec281",
+      "sha256": "2e58fb150be3567ceeb1899b5ba41a13216b0f81c5c23c3475db6694bb1f2531",
       "format": "solidcraft",
       "units": "mm",
       "mode": "3dpr",
@@ -37,7 +37,7 @@
   "provenance": {
     "source_state": {},
     "input_path": "parts/oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type/working.yaml",
-    "input_sha256": "87069147439026ec14f85f728fd16a94df0b7ac8db30603eff8331d768bacc8c",
+    "input_sha256": "f3ec12a22c94c10372f852de23fe606fb4a955a7e8c6b417479ed9fa0ec5700f",
     "units": "mm",
     "catalog": {
       "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
@@ -384,12 +384,12 @@
     "status": "not_requested"
   },
   "reference_scad": "not_requested",
-  "build_key": "98d38b84acd43cdb54db8e0d4d8b09e35505a8e8615e8b9f1c3fbc47410a65ef",
+  "build_key": "7045bbb908616ff2123b5712e63d98cd37b189d07bc64a6485a1a7d8d9469b01",
   "manifest": "parts/oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type/3dpr_solidcraft_manifest.json",
   "published_files": [
     {
       "file": "3dpr.solidcraft",
-      "sha256": "4bc40d3eee603cb1a20818de22fb5b76161ef9795fe801d65617dd5b9b0ec281"
+      "sha256": "2e58fb150be3567ceeb1899b5ba41a13216b0f81c5c23c3475db6694bb1f2531"
     },
     {
       "file": "3dpr.step",
@@ -409,7 +409,7 @@
     },
     {
       "file": "3dpr_solidcraft_definition.json",
-      "sha256": "3c1b25217d0f1fc7cccde5c48bd460eec1c31a3cd5e65442dc364410269ab2f3"
+      "sha256": "c56d767336a07fd808f0d92889b3b316322ce2335076d83e5fe8b27d5f109619"
     },
     {
       "file": "3dpr_solidcraft_structure.json",

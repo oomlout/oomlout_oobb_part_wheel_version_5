@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempt_id": "fcc57db8312d",
+  "attempt_id": "dc5b9bb4686c",
   "part_id": "oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth",
   "backend": "solidcraft",
   "mode": "true",
@@ -9,7 +9,7 @@
   "artifacts": [
     {
       "path": "parts/oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth/true.solidcraft",
-      "sha256": "c657ef48b7c140350a1bad0f646d2aedbf1f816e43aa9127a140ec1bbd0d14d0",
+      "sha256": "2373d8d22bf8835f01d3a5ef5cf914d3c3c361d20380552c46ded77abd1788a0",
       "format": "solidcraft",
       "units": "mm",
       "mode": "true",
@@ -37,7 +37,7 @@
   "provenance": {
     "source_state": {},
     "input_path": "parts/oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth/working.yaml",
-    "input_sha256": "a06fa83d291051a045f51472040a26b27bf3868e334677136e2ac9631fb15bbd",
+    "input_sha256": "6f54f55c55cc41b42950025db283c176e22fcc6b93fdf4f0c37d4a86db106944",
     "units": "mm",
     "catalog": {
       "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
@@ -384,12 +384,12 @@
     "status": "not_requested"
   },
   "reference_scad": "not_requested",
-  "build_key": "4ab654a5ae6b3d11134c7a02a96a0bd077ea85aa6fe992aa97b2235dd7b0ee62",
+  "build_key": "c118a77372cf90787c7d70a51bc17a9d0da70bfde9b1e6eb31c15e71fb83b2f5",
   "manifest": "parts/oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth/true_solidcraft_manifest.json",
   "published_files": [
     {
       "file": "true.solidcraft",
-      "sha256": "c657ef48b7c140350a1bad0f646d2aedbf1f816e43aa9127a140ec1bbd0d14d0"
+      "sha256": "2373d8d22bf8835f01d3a5ef5cf914d3c3c361d20380552c46ded77abd1788a0"
     },
     {
       "file": "true.step",
@@ -409,7 +409,7 @@
     },
     {
       "file": "true_solidcraft_definition.json",
-      "sha256": "a2bb1e71abc8e4fb62910a813255c27d6f337375311259a1ae75e7deacf11494"
+      "sha256": "72eac082591e6201ae7138a2b01ec940e9e8071f8796a1c9bf8a954370393e28"
     },
     {
       "file": "true_solidcraft_structure.json",

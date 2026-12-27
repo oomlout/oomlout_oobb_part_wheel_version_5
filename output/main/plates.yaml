@@ -619,7 +619,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6160095
+    gcode_bytes: 6159588
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -627,7 +627,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5990668
+    gcode_bytes: 5990153
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -679,7 +679,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 956932
+    gcode_bytes: 956738
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -687,7 +687,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 1002260
+    gcode_bytes: 1002357
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -695,7 +695,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2301361
+    gcode_bytes: 2302034
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -703,7 +703,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2976149
+    gcode_bytes: 2976749
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -711,7 +711,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3799188
+    gcode_bytes: 3799505
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -719,7 +719,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 3804139
+    gcode_bytes: 3804252
     warnings: ''
     pause_after_mm: []
   - plate: 9
@@ -727,7 +727,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5622545
+    gcode_bytes: 5623494
     warnings: ''
     pause_after_mm: []
 - file: working_3.3mf
@@ -739,7 +739,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6550046
+    gcode_bytes: 6549567
     warnings: ''
     pause_after_mm: []
   - plate: 2
@@ -747,7 +747,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 8835864
+    gcode_bytes: 8835605
     warnings: ''
     pause_after_mm: []
   - plate: 3
@@ -755,7 +755,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 8745546
+    gcode_bytes: 8745115
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -763,7 +763,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 12075498
+    gcode_bytes: 12075205
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -771,7 +771,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 12228256
+    gcode_bytes: 12228409
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -779,7 +779,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 14985566
+    gcode_bytes: 14984920
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -787,7 +787,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 15103412
+    gcode_bytes: 15102810
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -795,7 +795,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 19458390
+    gcode_bytes: 19458693
     warnings: ''
     pause_after_mm: []
   - plate: 9
@@ -803,7 +803,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 19619455
+    gcode_bytes: 19616477
     warnings: ''
     pause_after_mm: []
 - file: working_4.3mf
@@ -815,7 +815,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 23612850
+    gcode_bytes: 23614262
     warnings: ''
     pause_after_mm: []
   - plate: 2
@@ -823,7 +823,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 23855410
+    gcode_bytes: 23855842
     warnings: ''
     pause_after_mm: []
   - plate: 3
@@ -831,7 +831,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 26459021
+    gcode_bytes: 26462393
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -839,7 +839,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 26555946
+    gcode_bytes: 26557615
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -847,7 +847,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 31031206
+    gcode_bytes: 31031876
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -855,7 +855,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 18150148
+    gcode_bytes: 18151328
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -863,7 +863,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 32725434
+    gcode_bytes: 32725935
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -871,7 +871,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 21156970
+    gcode_bytes: 21155616
     warnings: ''
     pause_after_mm: []
   - plate: 9
@@ -879,7 +879,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 38975365
+    gcode_bytes: 38972454
     warnings: ''
     pause_after_mm: []
 - file: working_5.3mf
@@ -891,6 +891,6 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 25361839
+    gcode_bytes: 25362177
     warnings: ''
     pause_after_mm: []

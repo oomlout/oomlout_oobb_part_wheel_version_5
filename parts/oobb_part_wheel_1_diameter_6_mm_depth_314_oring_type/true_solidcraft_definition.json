@@ -89,6 +89,15 @@
   "bip_39_3_word_no_space": "flipchoicebanner",
   "bip_39_3_word_space": "flip choice banner",
   "bip_39_3_word_underscore": "flip_choice_banner",
+  "bip_39_4_word_array": [
+    "flip",
+    "choice",
+    "banner",
+    "steak"
+  ],
+  "bip_39_4_word_no_space": "flipchoicebannersteak",
+  "bip_39_4_word_space": "flip choice banner steak",
+  "bip_39_4_word_underscore": "flip_choice_banner_steak",
   "bip_39_full_array": [
     "flip",
     "choice",
@@ -121,8 +130,9 @@
   "md5_5": "59050",
   "md5_5_upper": "59050",
   "md5_6": "590504",
-  "md5_6_alpha": "3h1j8",
-  "md5_6_alpha_upper": "3H1J8",
+  "md5_6_alpha": "3h1j8x",
+  "md5_6_alpha_legacy": "3h1j8",
+  "md5_6_alpha_upper": "3H1J8X",
   "md5_6_upper": "590504",
   "name": "Oobb Part Wheel 1 Diameter 6 Mm Depth 314 Oring Type",
   "name_no_class": "Oobb Part Wheel 1 Diameter 6 Mm Depth 314 Oring Type",
@@ -262,6 +272,15 @@
     "bip_39_3_word_no_space": "flipchoicebanner",
     "bip_39_3_word_space": "flip choice banner",
     "bip_39_3_word_underscore": "flip_choice_banner",
+    "bip_39_4_word_array": [
+      "flip",
+      "choice",
+      "banner",
+      "steak"
+    ],
+    "bip_39_4_word_no_space": "flipchoicebannersteak",
+    "bip_39_4_word_space": "flip choice banner steak",
+    "bip_39_4_word_underscore": "flip_choice_banner_steak",
     "bip_39_full_array": [
       "flip",
       "choice",
@@ -295,8 +314,9 @@
     "md5_5": "59050",
     "md5_5_upper": "59050",
     "md5_6": "590504",
-    "md5_6_alpha": "3h1j8",
-    "md5_6_alpha_upper": "3H1J8",
+    "md5_6_alpha": "3h1j8x",
+    "md5_6_alpha_legacy": "3h1j8",
+    "md5_6_alpha_upper": "3H1J8X",
     "md5_6_upper": "590504",
     "name": "Oobb Part Wheel 1 Diameter 6 Mm Depth 314 Oring Type",
     "name_no_class": "Oobb Part Wheel 1 Diameter 6 Mm Depth 314 Oring Type",
@@ -508,7 +528,7 @@
   },
   "builder": {
     "path": "working_scad.py",
-    "sha256": "198bdc44f64b80ac36262a12f9146d74c32b0a7c3259aea0eab3b3302712030f",
+    "sha256": "b9a403ad942e2104d166388031fbdb79d12541da32b333bf5b39323def2a1932",
     "function": "get_wheel",
     "api": "solidcraft",
     "recipe_source": "working_scad"
