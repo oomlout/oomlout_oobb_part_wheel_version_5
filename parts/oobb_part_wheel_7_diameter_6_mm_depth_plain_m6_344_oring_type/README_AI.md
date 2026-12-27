@@ -25,7 +25,7 @@ Input | Value
 `oobb_details.grid_limit_mm` | `49.335`
 `oobb_details.ring_id_mm` | `97.79`
 
-Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+Run this OpenSCAD comparison from the repository root with Python 3.12 and OpenSCAD on PATH. It writes to `build/recreate/`. Print from the verified SolidCraft mesh linked below.
 
 ```python
 from pathlib import Path
@@ -46,11 +46,45 @@ for name in files:
     assert dst.stat().st_size > 84, dst
 ```
 
-To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type` from the repository root. This updates published files and can also refresh shared indexes.
+### Native CAD and print project
 
-**Check the result** — Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present. Use the native STL for production.
+After editing the full-ID definition, rebuild the native models and slice the print project from the repository root.
 
-[Layout SCAD](3dpr.scad) · [Native print mesh](3dpr_solidcraft.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml)
+```powershell
+python action_make_all.py --filter oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type --slice
+```
+
+The wheel filter matches substrings. An ID ending in `606_bearing` can also match its smooth companion. Use `true.step` for nominal geometry and `3dpr_solidcraft.stl` for printing.
+
+Run this check with PyYAML installed to confirm the saved print project matches the recorded mesh and inspect the final export.
+
+```python
+from hashlib import sha256
+import json
+from pathlib import Path
+import yaml
+
+folder = Path("parts") / "oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type"
+job = yaml.safe_load((folder / "plates.yaml").read_bytes())["files"][0]
+plate = job["plates"][0]
+assert plate["part_id"] == folder.name
+assert sha256((folder / job["file"]).read_bytes()).hexdigest() == job["sha256"]
+for file, digest in zip(plate["source_stls"], plate["source_sha256"], strict=True):
+    assert sha256(Path(file).read_bytes()).hexdigest() == digest
+report = json.loads((folder / "3dpr_solidcraft_measurements.json").read_bytes())
+mesh = report["stl_export"]["final_mesh"]
+assert mesh["watertight"] and mesh["positive_volume"]
+print(mesh["bounds_mm"], mesh["solid_count"])
+comparison = folder / "shoulder_check.json"
+if comparison.exists():
+    recommended = json.loads(comparison.read_bytes())["recommended"]
+    assert sha256((folder / recommended["file"]).read_bytes()).hexdigest() == recommended["sha256"]
+    print("Use", recommended["file"])
+```
+
+**Check the result** — Compare the print orientation and number of bodies with the plate assignment. Check the rim or taper in the assembled orientation. The groove root is 100.67 mm across. The calculated ring stretch is 2.95%. Check tyre clearance with the ring seated evenly.
+
+[Standard 3MF](working.3mf) · [Layout SCAD](3dpr.scad) · [Native print mesh](3dpr_solidcraft.stl) · [Plate assignments](plates.yaml) · [Nominal STEP](true.step) · [SolidCraft print model](3dpr.solidcraft) · [Print measurements](3dpr_solidcraft_measurements.json) · [Nominal measurements](true_solidcraft_measurements.json)
 <!-- workshop:end -->
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.

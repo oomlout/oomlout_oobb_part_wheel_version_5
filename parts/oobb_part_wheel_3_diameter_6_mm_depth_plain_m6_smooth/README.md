@@ -2,9 +2,11 @@
 # 3 unit smooth wheel (44 mm)
 
 <!-- workshop:start -->
-[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+This 44 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
 
-**Before you print** — Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
+[Standard 3MF](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Nominal STEP](true.step)
+
+**Before you print** — Allow at least 22 mm from the axle centre to the running surface. Leave clearance for the wheel to turn beside the frame.
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->

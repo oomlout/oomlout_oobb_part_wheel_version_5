@@ -2,12 +2,16 @@
 # 44 mm plain wheel
 
 <!-- workshop:start -->
-[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+This 44 mm split rim captures a 606 bearing between two halves. The smooth rim runs directly on its printed edge.
+
+[Standard 3MF](working.3mf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Native STL](3dpr_solidcraft.stl) · [Nominal STEP](true.step)
+
+**Before you print** — Turn one half over and align each countersink with a nut pocket. Allow about 1.5 mm beyond each face for the tips of the four M3 × 10 mm countersunk screws.
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
-[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Download offline HTML](https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/raw/refs/heads/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
 
 AI-generated CAD images and instructions. Errors possible.
 
@@ -415,7 +419,7 @@ Use the part names for direct links if a short code is unavailable.
 
 ## Assembly
 
-[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Download offline HTML](https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/raw/refs/heads/main/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
 
 [<img src="assembly/assembled.png" width="480" alt="Assembled wheel">](assembly/assembled.png)
 

@@ -2,7 +2,11 @@
 # 23.75 mm O-ring wheel (314)
 
 <!-- workshop:start -->
-[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+Use the solid centre as a blank for a custom hub. The rim takes a 314 O-ring.
+
+[Standard 3MF](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Nominal STEP](true.step)
+
+**Before you print** — This wheel has no axle hole. Add the required mounting feature to the definition before using it on a shaft.
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->

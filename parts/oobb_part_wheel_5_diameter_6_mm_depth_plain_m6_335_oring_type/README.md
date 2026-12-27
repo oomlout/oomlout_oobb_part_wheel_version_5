@@ -2,7 +2,11 @@
 # 5 unit grooved wheel (74 mm)
 
 <!-- workshop:start -->
-[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+Fit an AS568-335 O-ring to this 74 mm M6 wheel. The specified ring has a 69.22 mm inside diameter and a 5.33 mm section.
+
+[Standard 3MF](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Nominal STEP](true.step)
+
+**Before you print** — The groove root is 70.67 mm across. The calculated ring stretch is 2.09%. Check tyre clearance with the ring seated evenly.
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->

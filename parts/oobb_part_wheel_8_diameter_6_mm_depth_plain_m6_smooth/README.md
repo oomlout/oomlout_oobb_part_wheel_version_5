@@ -2,7 +2,11 @@
 # 8 unit smooth wheel (119 mm)
 
 <!-- workshop:start -->
-[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+This 119 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+
+[Standard 3MF](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Nominal STEP](true.step)
+
+**Before you print** — Allow at least 59.5 mm from the axle centre to the running surface. Leave clearance for the wheel to turn beside the frame.
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->

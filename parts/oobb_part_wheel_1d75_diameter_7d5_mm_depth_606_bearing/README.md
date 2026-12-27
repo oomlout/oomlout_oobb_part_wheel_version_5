@@ -2,12 +2,16 @@
 # 25.25 mm grooved wheel
 
 <!-- workshop:start -->
-[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+The 25.25 mm wheel accepts a 606 bearing from one side and a 5 mm round-section tyre.
+
+[Standard 3MF](working.3mf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Native STL](3dpr_solidcraft.stl) · [Nominal STEP](true.step)
+
+**Before you print** — Insert the bearing through the larger opening. Check that the inner race clears the retaining lip.
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
-[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Download offline HTML](https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/raw/refs/heads/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
 
 AI-generated CAD images and instructions. Errors possible.
 
@@ -317,7 +321,7 @@ Use the part names for direct links if a short code is unavailable.
 
 ## Assembly
 
-[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Download offline HTML](https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/raw/refs/heads/main/parts/oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
 
 [<img src="assembly/assembled.png" width="480" alt="Assembled wheel">](assembly/assembled.png)
 

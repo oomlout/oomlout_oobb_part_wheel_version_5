@@ -13,8 +13,9 @@ def viewer(folder):
 
 def guide_links(folder, base):
     target = relative(folder / "assembly", base)
+    download = f"https://github.com/oomlout/oomlout_oobb_part_wheel_version_5/raw/refs/heads/main/parts/{folder.name}/assembly/assembly_instructions.html"
     return (f"[Interactive guide]({viewer(folder)}) · [Full assembly guide (PDF)]({target}/assembly_instructions.pdf) · "
-            f"[Offline assembly guide (HTML)]({target}/assembly_instructions.html) · [Parts CSV]({target}/parts.csv)")
+            f"[Download offline HTML]({download}) · [Parts CSV]({target}/parts.csv)")
 
 
 def design_links(folder, part, base=None):

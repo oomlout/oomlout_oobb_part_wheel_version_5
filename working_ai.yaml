@@ -13,7 +13,8 @@ project:
     file: showcase/workshop.blend
     caption: Two 90° OOBB beams carry the axles under a 3 × 5 deck. Each M6 × 65 mm hex bolt passes through two
       44 mm wheels and both rails. The vertical deck bolts use different holes.
-  check: Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
+  check: For the pictured wheels, check the 6 mm hub width and leave room for the retaining nut. For the 696 roller,
+    use the 0.1 mm first-layer project to retain both bearing shoulders.
   links:
     - label: Example design
       path: parts/{id}/
@@ -23,6 +24,10 @@ project:
       path: parts/{id}/3dpr_solidcraft.stl
     - label: Browse sizes
       path: navigation_oobb/
+    - label: Nominal STEP
+      path: parts/{id}/true.step
+    - label: 696 roller with bearing shoulders
+      path: parts/oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/bearing_shoulder.3mf
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
@@ -32,6 +37,14 @@ project:
 
 part:
   links:
+    - label: Print with 0.1 mm first layer
+      path: bearing_shoulder.3mf
+      optional: true
+    - label: Compare shoulder slices
+      path: shoulder_check.json
+      optional: true
+    - label: Standard 3MF
+      path: working.3mf
     - label: Offline assembly guide (HTML)
       path: assembly_instructions.html
       optional: true
@@ -50,27 +63,68 @@ part:
     - label: Cut list (CSV)
       path: cut_list.csv
       optional: true
-    - label: Print project
-      path: working.3mf
-      optional: true
     - label: Native STL
       path: 3dpr_solidcraft.stl
       optional: true
     - label: Print layout
       path: 3dpr.stl
       optional: true
+    - label: Nominal STEP
+      path: true.step
 
 ai:
   edit: Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
-  verify: Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present.
-    Use the native STL for production.
-  source: To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository
-    root. This updates published files and can also refresh shared indexes.
+  verify: Compare the print orientation and number of bodies with the plate assignment. Check the rim or taper in
+    the assembled orientation.
+  source: |-
+    ### Native CAD and print project
+
+    After editing the full-ID definition, rebuild the native models and slice the print project from the repository root.
+
+    ```powershell
+    python action_make_all.py --filter {id} --slice
+    ```
+
+    The wheel filter matches substrings. An ID ending in `606_bearing` can also match its smooth companion. Use `true.step` for nominal geometry and `3dpr_solidcraft.stl` for printing.
+
+    Run this check with PyYAML installed to confirm the saved print project matches the recorded mesh and inspect the final export.
+
+    ```python
+    from hashlib import sha256
+    import json
+    from pathlib import Path
+    import yaml
+
+    folder = Path("parts") / "{id}"
+    job = yaml.safe_load((folder / "plates.yaml").read_bytes())["files"][0]
+    plate = job["plates"][0]
+    assert plate["part_id"] == folder.name
+    assert sha256((folder / job["file"]).read_bytes()).hexdigest() == job["sha256"]
+    for file, digest in zip(plate["source_stls"], plate["source_sha256"], strict=True):
+        assert sha256(Path(file).read_bytes()).hexdigest() == digest
+    report = json.loads((folder / "3dpr_solidcraft_measurements.json").read_bytes())
+    mesh = report["stl_export"]["final_mesh"]
+    assert mesh["watertight"] and mesh["positive_volume"]
+    print(mesh["bounds_mm"], mesh["solid_count"])
+    comparison = folder / "shoulder_check.json"
+    if comparison.exists():
+        recommended = json.loads(comparison.read_bytes())["recommended"]
+        assert sha256((folder / recommended["file"]).read_bytes()).hexdigest() == recommended["sha256"]
+        print("Use", recommended["file"])
+    ```
   instructions:
-    scad: Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/`
-      under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+    scad: Run this OpenSCAD comparison from the repository root with Python 3.12 and OpenSCAD on PATH. It writes
+      to `build/recreate/`. Print from the verified SolidCraft mesh linked below.
     assembly: This is an assembled view. Use the separate cutting and bracket files for fabrication.
   links:
+    - label: Print with 0.1 mm first layer
+      path: bearing_shoulder.3mf
+      optional: true
+    - label: Compare shoulder slices
+      path: shoulder_check.json
+      optional: true
+    - label: Standard 3MF
+      path: working.3mf
     - label: Layout SCAD
       path: 3dpr.scad
       optional: true
@@ -79,9 +133,6 @@ ai:
       optional: true
     - label: Native print mesh
       path: 3dpr_solidcraft.stl
-      optional: true
-    - label: Printer project
-      path: working.3mf
       optional: true
     - label: Plate assignments
       path: plates.yaml
@@ -95,8 +146,182 @@ ai:
     - label: Assembly PDF
       path: assembly/assembly_instructions.pdf
       optional: true
+    - label: Nominal STEP
+      path: true.step
+    - label: SolidCraft print model
+      path: 3dpr.solidcraft
+    - label: Print measurements
+      path: 3dpr_solidcraft_measurements.json
+    - label: Nominal measurements
+      path: true_solidcraft_measurements.json
 
-# Optional full-ID fields include use, check, verify, source, links and ai_links.
+# Check these fit notes when changing a design or its print profile.
 overrides:
+  oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_358_oring_type:
+    use: Fit an AS568-358 O-ring to this 149 mm M6 wheel. The specified ring has a 142.24 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 145.67 mm across. The calculated ring stretch is 2.41%. Check tyre clearance with
+      the ring seated evenly.
+  oobb_part_wheel_10_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 149 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 74.5 mm from the axle centre to the running surface. Leave clearance for the wheel to
+      turn beside the frame.
+  oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_362_oring_type:
+    use: Fit an AS568-362 O-ring to this 164 mm M6 wheel. The specified ring has a 158.12 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 160.67 mm across. The calculated ring stretch is 1.61%. Check tyre clearance with
+      the ring seated evenly.
+  oobb_part_wheel_11_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 164 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 82 mm from the axle centre to the running surface. Leave clearance for the wheel to turn
+      beside the frame.
+  oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_364_oring_type:
+    use: Fit an AS568-364 O-ring to this 179 mm M6 wheel. The specified ring has a 170.82 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 175.67 mm across. The calculated ring stretch is 2.84%. Check tyre clearance with
+      the ring seated evenly.
+  oobb_part_wheel_12_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 179 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 89.5 mm from the axle centre to the running surface. Leave clearance for the wheel to
+      turn beside the frame.
+  oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_366_oring_type:
+    use: Fit an AS568-366 O-ring to this 194 mm M6 wheel. The specified ring has a 183.52 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 190.67 mm across. The calculated ring stretch is 3.9%. Check tyre clearance with the
+      ring seated evenly.
+  oobb_part_wheel_13_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 194 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 97 mm from the axle centre to the running surface. Leave clearance for the wheel to turn
+      beside the frame.
+  oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_369_oring_type:
+    use: Fit an AS568-369 O-ring to this 209 mm M6 wheel. The specified ring has a 202.57 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 205.67 mm across. The calculated ring stretch is 1.53%. Check tyre clearance with
+      the ring seated evenly.
+  oobb_part_wheel_14_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 209 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 104.5 mm from the axle centre to the running surface. Leave clearance for the wheel to
+      turn beside the frame.
+  oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_371_oring_type:
+    use: Fit an AS568-371 O-ring to this 224 mm M6 wheel. The specified ring has a 215.27 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 220.67 mm across. The calculated ring stretch is 2.51%. Check tyre clearance with
+      the ring seated evenly.
+  oobb_part_wheel_15_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 224 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 112 mm from the axle centre to the running surface. Leave clearance for the wheel to turn
+      beside the frame.
+  oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type:
+    use: Use the solid centre as a blank for a custom hub. The rim takes a 314 O-ring.
+    check: This wheel has no axle hole. Add the required mounting feature to the definition before using it on a
+      shaft.
+  oobb_part_wheel_1d75_diameter_7d5_mm_depth_606_bearing:
+    use: The 25.25 mm wheel accepts a 606 bearing from one side and a 5 mm round-section tyre.
+    check: Insert the bearing through the larger opening. Check that the inner race clears the retaining lip.
+  oobb_part_wheel_24_diameter_10d2_mm_depth_696_bearing_bearing_twenty_twenty_aluminium_extrusion_extra:
+    use: Use two halves and two 696 bearings for this 24 mm roller on 20 × 20 mm extrusion. The STL models one half.
+      The print project supplies both.
+    check: Print bearing_shoulder.3mf. Its 0.1 mm first layer retains both shoulders. The standard 0.2 mm slice
+      loses them. Inspect both inner lips before fitting the bearings.
+  oobb_part_wheel_24_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra:
+    use: Use two halves and two 606 bearings for this 24 mm roller on 20 × 20 mm extrusion. The STL models one half.
+      The print project supplies both.
+    check: The 17 mm bearing seat meets the taper before the end face. Test the thin edge and exposed bearing against
+      the rail before printing a set.
+  oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra:
+    use: Use two halves and two 606 bearings for this 29 mm roller on 20 × 20 mm extrusion. The STL models one half.
+      The print project supplies both.
+    check: Place the flat faces together with the bearing seats outwards. Check the 29 mm roller clears the rail
+      over its full travel on a 6 mm axle.
+  oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_319_oring_type:
+    use: Fit an AS568-319 O-ring to this 29 mm M6 wheel. The specified ring has a 26.34 mm inside diameter and a
+      5.33 mm section.
+    check: The groove root is 27 mm across. The calculated ring stretch is 2.51%. Check tyre clearance with the
+      ring seated evenly.
+  oobb_part_wheel_2_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 29 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 14.5 mm from the axle centre to the running surface. Leave clearance for the wheel to
+      turn beside the frame.
+  oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_326_oring_type:
+    use: Fit an AS568-326 O-ring to this 44 mm M6 wheel. The specified ring has a 40.64 mm inside diameter and a
+      5.33 mm section.
+    check: The groove root is 41.5 mm across. The calculated ring stretch is 2.12%. Check tyre clearance with the
+      ring seated evenly.
   oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth:
-    check: Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
+    use: This 44 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 22 mm from the axle centre to the running surface. Leave clearance for the wheel to turn
+      beside the frame.
+  oobb_part_wheel_3_diameter_9_mm_depth_606_bearing:
+    use: This 44 mm split rim captures a 606 bearing between two halves. Allow extra clearance for the optional
+      5 mm round-section tyre.
+    check: Turn one half over and align each countersink with a nut pocket. Allow about 1.5 mm beyond each face
+      for the tips of the four M3 × 10 mm countersunk screws.
+  oobb_part_wheel_3_diameter_9_mm_depth_606_bearing_no_tire_extra:
+    use: This 44 mm split rim captures a 606 bearing between two halves. The smooth rim runs directly on its printed
+      edge.
+    check: Turn one half over and align each countersink with a nut pocket. Allow about 1.5 mm beyond each face
+      for the tips of the four M3 × 10 mm countersunk screws.
+  oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_330_oring_type:
+    use: Fit an AS568-330 O-ring to this 59 mm M6 wheel. The specified ring has a 53.34 mm inside diameter and a
+      5.33 mm section.
+    check: The groove root is 55 mm across. The calculated ring stretch is 3.11%. Check tyre clearance with the
+      ring seated evenly.
+  oobb_part_wheel_4_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 59 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 29.5 mm from the axle centre to the running surface. Leave clearance for the wheel to
+      turn beside the frame.
+  oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_335_oring_type:
+    use: Fit an AS568-335 O-ring to this 74 mm M6 wheel. The specified ring has a 69.22 mm inside diameter and a
+      5.33 mm section.
+    check: The groove root is 70.67 mm across. The calculated ring stretch is 2.09%. Check tyre clearance with the
+      ring seated evenly.
+  oobb_part_wheel_5_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 74 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 37 mm from the axle centre to the running surface. Leave clearance for the wheel to turn
+      beside the frame.
+  oobb_part_wheel_5_diameter_9_mm_depth_606_bearing:
+    use: This 74 mm split rim captures a 606 bearing between two halves. Allow extra clearance for the optional
+      5 mm round-section tyre.
+    check: Turn one half over and align each countersink with a nut pocket. Allow about 1.5 mm beyond each face
+      for the tips of the four M3 × 10 mm countersunk screws.
+  oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra:
+    use: This 74 mm split rim captures a 606 bearing between two halves. The smooth rim runs directly on its printed
+      edge.
+    check: Turn one half over and align each countersink with a nut pocket. Allow about 1.5 mm beyond each face
+      for the tips of the four M3 × 10 mm countersunk screws.
+  oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_339_oring_type:
+    use: Fit an AS568-339 O-ring to this 89 mm M6 wheel. The specified ring has a 81.92 mm inside diameter and a
+      5.33 mm section.
+    check: The groove root is 85 mm across. The calculated ring stretch is 3.76%. Check tyre clearance with the
+      ring seated evenly.
+  oobb_part_wheel_6_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 89 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 44.5 mm from the axle centre to the running surface. Leave clearance for the wheel to
+      turn beside the frame.
+  oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_344_oring_type:
+    use: Fit an AS568-344 O-ring to this 104 mm M6 wheel. The specified ring has a 97.79 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 100.67 mm across. The calculated ring stretch is 2.95%. Check tyre clearance with
+      the ring seated evenly.
+  oobb_part_wheel_7_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 104 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 52 mm from the axle centre to the running surface. Leave clearance for the wheel to turn
+      beside the frame.
+  oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_349_oring_type:
+    use: Fit an AS568-349 O-ring to this 119 mm M6 wheel. The specified ring has a 113.67 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 115.67 mm across. The calculated ring stretch is 1.76%. Check tyre clearance with
+      the ring seated evenly.
+  oobb_part_wheel_8_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 119 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 59.5 mm from the axle centre to the running surface. Leave clearance for the wheel to
+      turn beside the frame.
+  oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_353_oring_type:
+    use: Fit an AS568-353 O-ring to this 134 mm M6 wheel. The specified ring has a 126.37 mm inside diameter and
+      a 5.33 mm section.
+    check: The groove root is 130.67 mm across. The calculated ring stretch is 3.4%. Check tyre clearance with the
+      ring seated evenly.
+  oobb_part_wheel_9_diameter_6_mm_depth_plain_m6_smooth:
+    use: This 134 mm smooth wheel runs directly on an M6 axle. Each wheel occupies 6 mm along the axle.
+    check: Allow at least 67 mm from the axle centre to the running surface. Leave clearance for the wheel to turn
+      beside the frame.
