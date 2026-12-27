@@ -2,12 +2,12 @@
 # 74 mm plain wheel
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
-[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
 
 AI-generated CAD images and instructions. Errors possible.
 
@@ -415,7 +415,7 @@ Use the part names for direct links if a short code is unavailable.
 
 ## Assembly
 
-[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
+[Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_5_diameter_9_mm_depth_606_bearing_no_tire_extra/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
 
 [<img src="assembly/assembled.png" width="480" alt="Assembled wheel">](assembly/assembled.png)
 

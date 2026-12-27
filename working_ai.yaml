@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/
   title: OOBB wheels
   featured: oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth
   purpose: Choose wheels by outside diameter, axle and tyre profile. Compare a plain M6 bore with a bearing seat
@@ -10,8 +11,8 @@ project:
     alt: a four-wheel chassis
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    caption: Four 44 mm smooth wheels sit on two M6 × 65 mm OOMP hex bolts. The chassis is an illustration of axle
-      spacing.
+    caption: Two 90° OOBB beams carry the axles under a 3 × 5 deck. Each M6 × 65 mm hex bolt passes through two
+      44 mm wheels and both rails. The vertical deck bolts use different holes.
   check: Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
   links:
     - label: Example design
@@ -25,7 +26,7 @@ project:
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
-    - label: OOMP hardware sources
+    - label: Scene models and hardware
       path: showcase/SOURCES.md
   notice: AI-generated CAD illustration. Check physical fit before use.
 
