@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # 29 mm extrusion roller (606)
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_29_diameter_15_mm_depth_606_bearing_bearing_twenty_twenty_aluminium_extrusion_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv) · [Print project](working.3mf) · [STL](3dpr_solidcraft.stl) · [STEP](3dpr.step) · [SolidCraft](3dpr.solidcraft) · [OpenSCAD](3dpr.scad) · [Build notes](README_AI.md)
 
 AI-generated CAD images and instructions. Errors possible.

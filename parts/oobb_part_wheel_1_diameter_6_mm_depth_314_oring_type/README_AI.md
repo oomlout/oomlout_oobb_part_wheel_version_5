@@ -1,6 +1,58 @@
 <!-- oobb-presentation:start -->
 # Rebuilding 23.75 mm O-ring wheel (314)
 
+<!-- workshop:start -->
+## Recreate this design
+
+[Design](README.md) · [Edit inputs](../../config/part_details/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/working.yaml) · [Resolved record](working.yaml) · [Populated record](../../parts_source/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/working.yaml) · [Project workflow](../../README_AI.md)
+
+Full ID `oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type`
+
+Input | Value
+---|---
+`oobb_details.oobb_name` | `wheel`
+`oobb_details.diameter` | `1`
+`oobb_details.outside_mm` | `23.75`
+`oobb_details.depth` | `6`
+`oobb_details.bearing` | ``
+`oobb_details.extra` | ``
+`oobb_details.oring_type` | `314`
+`oobb_details.pitch` | `15`
+`oobb_details.groove` | `5.33`
+`oobb_details.split` | `False`
+`oobb_details.roller` | `False`
+`name_proper` | `23.75 mm O-ring wheel (314)`
+`bodies_per_stl` | `1`
+`copies` | `1`
+
+Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+
+```python
+from pathlib import Path
+import subprocess
+import shutil
+
+part = Path("parts") / "oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type"
+output = Path("build") / "recreate" / part.name
+output.mkdir(parents=True, exist_ok=True)
+cad = shutil.which("openscad")
+if not cad:
+    raise FileNotFoundError("OpenSCAD")
+files = ['3dpr.scad']
+for name in files:
+    dst = output / Path(name).with_suffix(".stl")
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([cad, "-o", str(dst), str(part / name)], check=True)
+    assert dst.stat().st_size > 84, dst
+```
+
+To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type` from the repository root. This updates published files and can also refresh shared indexes.
+
+**Check the result** — Measure the rim diameter and axle bore on the exported mesh. Check the bearing lip or groove where present. Use the native STL for production.
+
+[Layout SCAD](3dpr.scad) · [Native print mesh](3dpr_solidcraft.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml)
+<!-- workshop:end -->
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 Edit the [source definition](../../config/part_details/oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type/working.yaml) and run `python action_make_all.py --slice --filter oobb_part_wheel_1_diameter_6_mm_depth_314_oring_type` from the checkout root. Filters match ID substrings. A filtered run leaves combined printer projects and the cover alone.

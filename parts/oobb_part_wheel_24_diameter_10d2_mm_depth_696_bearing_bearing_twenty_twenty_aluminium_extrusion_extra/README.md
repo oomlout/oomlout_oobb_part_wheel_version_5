@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # 24 mm extrusion roller (696)
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 **[Print with 0.1 mm first layer](bearing_shoulder.3mf)** · [Toolpath comparison](shoulder_check.json)
 
 The 0.2 mm standard slice omits both bearing shoulders. Use the project above.

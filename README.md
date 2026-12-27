@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB wheels
 
+<!-- workshop:start -->
+Choose wheels by outside diameter, axle and tyre profile. Compare a plain M6 bore with a bearing seat before choosing the hub.
+
+[Example design](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/) · [Print project](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/working.3mf) · [Native STL](parts/oobb_part_wheel_3_diameter_6_mm_depth_plain_m6_smooth/3dpr_solidcraft.stl) · [Browse sizes](navigation_oobb/)
+
+[![a four-wheel chassis](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*Four 44 mm smooth wheels sit on two M6 × 65 mm OOMP hex bolts. The chassis is an illustration of axle spacing.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check hub width and allow room for each nut. A smooth rim and an O-ring groove use different tyre arrangements.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Choose a smooth wheel, an O-ring rim, a split bearing wheel or a roller for 20 × 20 mm extrusion. [Compare wheels](#bearing-free-wheels) · [All bearing guides](#assembly) · [Maintenance](README_AI.md)
 
 **44 mm split wheel** · [Interactive guide](https://oomlout.github.io/oomlout_oobb_part_wheel_version_5/parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/assembly/assembly_instructions.pdf) · [Offline assembly guide (HTML)](parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/assembly/assembly_instructions.html) · [Parts CSV](parts/oobb_part_wheel_3_diameter_9_mm_depth_606_bearing/assembly/parts.csv)
